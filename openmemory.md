@@ -46,7 +46,8 @@ Owner-canonical professional profile (2026-07-24): **Ayush Rai**, Bhopal; roles 
 - Minimal document UI; denser vertical rhythm; use width for lists/panels on home, keep prose measure readable
 - No em dashes; evidence over marketing copy
 - Prefer structured entities over resume keyword stuffing; merge similar content; do not invent metrics
-- Canonical public portfolio for this repo is `life.ayushrai.site`. Do not republish private links hubs, alternate Vercel portfolio/skills clones, Notion portfolio dumps, or unchecked profile directories onto the site. Status labels beat broken live links: RevenueRoles and AGENYRA are not claimed live while their domains 402; Open Framework and AGENYRA are postponed; REVENUE-INTELLIGENCE-ENGINE is synthetic-demo only
+- Canonical public portfolio for this repo is `life.ayushrai.site`. Do not republish private links hubs, alternate Vercel portfolio/skills clones, Notion portfolio dumps, or unchecked profile directories onto the site. Status labels beat broken live links: RevenueRoles, AGENYRA, Shiksha-Mitra Vercel, and Open Framework hosts that return 402 are not claimed live; REVENUE-INTELLIGENCE-ENGINE is synthetic-demo only
+- Performance and security: see `docs/PERFORMANCE_AND_SECURITY.md`. Homepage hero uses WebP srcset. Security headers (CSP, Permissions-Policy) live in `vercel.json`. Public contact links: `/sites/contact/`; source entities in `knowledge/contact/` and `knowledge/social/`
 - RLHF orgs (Scale AI, Outlier, Turing, Snorkel AI, Airdawgs Labs) → one expertise entity, not duplicated employment pages
 - **Contact surfaces:** Booking (Calendly + Cal.com) and Support (Buy Me a Coffee) live on `sites/contact`; Topmate mentoring on Career + Contact; never homepage hero/CTA
 - New pages: root-absolute links only (relative `../` links resolve wrongly on slashless clean URLs like `/sites/fitness`)

@@ -4,7 +4,7 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Privacy; Ayush Rai</title>
-  <meta name="description" content="What life.ayushrai.site stores: a theme choice in your browser, and nothing else on our side.">
+  <meta name="description" content="Privacy notes for life.ayushrai.site: theme preference on your device, deferred first-party analytics, no accounts or advertising cookies.">
   <meta name="author" content="Ayush Rai">
   <meta name="theme-color" content="#ffffff">
   <meta property="og:title" content="Privacy; Ayush Rai">
@@ -15,19 +15,38 @@
   <link rel="canonical" href="https://life.ayushrai.site/privacy">
   <link rel="alternate" type="text/markdown" href="https://life.ayushrai.site/privacy/index.md">
   <link rel="icon" href="/assets/icons/favicon.svg" type="image/svg+xml">
-  <link rel="stylesheet" href="/styles/site.css?v=20261016">
+  <link rel="stylesheet" href="/styles/site.css?v=20261208p">
   <script defer src="/_vercel/insights/script.js"></script>
 </head>
 <body>
   <a class="skip-link" href="#content">Skip to content</a>
   <main id="content" class="page knowledge-page">
     <h1>Privacy</h1>
-    <p>life.ayushrai.site is a static website. It does not have accounts, a login, or a database of visitors. Pages are HTML, CSS, and a small script for the theme toggle.</p>
-    <p>The theme control stores the word <code>light</code> or <code>dark</code> in <code>localStorage</code> on your device under the key <code>theme</code>. That value stays in your browser. Clearing site data removes it. The site does not run its own analytics product and does not set advertising cookies.</p>
-    <p>If you email ayushrai0211@gmail.com or call the published phone number, that message is a normal email or phone call. It is not submitted through a form on this site. Booking links (Calendly, Cal.com), mentoring (Topmate), code hosting (GitHub), and support (Buy Me a Coffee) are other companies. Their pages have their own policies, and following those links leaves this site.</p>
-    <p>Public pages repeat contact details Ayush has chosen to publish: email, phone, city, and profile links. They do not include a street or residential address. The read API and the sandbox return those same public facts. They do not accept uploads and they do not write personal data.</p>
-    <p>Questions about this page can go to the email above. The <a href="/sites/contact/">contact page</a> lists the same address.</p>
-    <p class="foot"><a href="/sites/www/">Home</a> · <a href="/about/">About</a></p>
+    <p>life.ayushrai.site is a static website. It does not have accounts, a login, or a database of visitors. Pages are HTML, CSS, and a small deferred script for the theme toggle.</p>
+
+    <section aria-labelledby="device">
+      <h2 id="device">On your device</h2>
+      <p>The theme control stores the word <code>light</code> or <code>dark</code> in <code>localStorage</code> under the key <code>theme</code>. That value stays in your browser. Clearing site data removes it.</p>
+    </section>
+
+    <section aria-labelledby="analytics">
+      <h2 id="analytics">Request analytics</h2>
+      <p>Pages load Vercel Web Analytics from <code>/_vercel/insights/script.js</code> with <code>defer</code>, so it does not block first paint. It is first-party on this host. It is used for aggregated page views and performance, not for advertising profiles. This site does not set advertising cookies and does not sell visitor data.</p>
+      <p>Hosting infrastructure may retain standard server logs (time, path, status, coarse user-agent, approximate network region) for security and reliability. Those logs are not used to build marketing audiences.</p>
+    </section>
+
+    <section aria-labelledby="offsite">
+      <h2 id="offsite">Leaving this site</h2>
+      <p>If you email ayushrai0211@gmail.com or call the published phone number, that message is a normal email or phone call. It is not submitted through a form on this site. Booking (Cal.com, Calendly), mentoring (Topmate), code hosting (GitHub), social profiles, and support (Buy Me a Coffee) are other companies. Their pages have their own policies.</p>
+    </section>
+
+    <section aria-labelledby="published">
+      <h2 id="published">What is published</h2>
+      <p>Public pages repeat contact details Ayush has chosen to publish: email, phone, city, and profile links. They do not include a street or residential address. The read API and the sandbox return those same public facts. They do not accept uploads and they do not write personal data.</p>
+    </section>
+
+    <p>Questions about this page can go to the email above. The <a href="/sites/contact/">contact page</a> lists the same address and public links.</p>
+    <p class="foot"><a href="/">Home</a> · <a href="/about/">About</a></p>
   </main>
   <script src="/scripts/site-chrome.js" defer></script>
 </body>

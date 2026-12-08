@@ -320,7 +320,7 @@ profiles:
     bucket: contact
     category: scheduling
     status: active
-    url: https://cal.com/ayush-rai-02
+    url: https://cal.com/ayush-rai-02/15min
   - id: contact.email-gmail
     path: D:/COde/knowledge/contact/email-gmail.yaml
     bucket: contact
@@ -437,11 +437,11 @@ profiles:
     status: active
     url: https://huntr.com/users/ayushrai-hub
   - id: social.instagram
-    path: D:/COde/knowledge/social/instagram.yaml
+    path: knowledge/social/instagram.yaml
     bucket: social
     category: other
     status: active
-    url: https://www.instagram.com/ayush_rai02
+    url: https://www.instagram.com/ayush_rai02/
   - id: social.intigriti
     path: D:/COde/knowledge/social/intigriti.yaml
     bucket: social

@@ -7,7 +7,7 @@ last-updated: 2026-12-08
 
 # Ayush Rai
 
-life.ayushrai.site personal website. Indie Builder (Engineer) shipping products, services, then AI Engineer designing and shipping production LLM applications, RAG systems, and evaluation pipelines.
+Life and Work Blog Website. Indie Builder (Engineer) shipping products, services, then AI Engineer designing and shipping production LLM applications, RAG systems, and evaluation pipelines.
 
 Personal knowledge site for Ayush Rai, an AI Engineer in Bhopal, Madhya Pradesh, India.
 

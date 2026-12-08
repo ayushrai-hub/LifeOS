@@ -64,7 +64,7 @@ function main() {
     );
     assert.ok(!html.includes('href="../projects/'), "homepage must not use ../projects relative links");
     assert.ok(title.length <= 60, `title too long for search results: ${title.length}`);
-    assert.match(title, /personal website/i, "title names the site type for brand searches");
+    assert.match(title, /Life and Work Blog Website/i, "title names the site type for brand searches");
     assert.match(desc, /life\.ayushrai\.site/, "description names the domain");
     assert.match(html, /property="og:site_name" content="life\.ayushrai\.site"/);
     assert.match(html, /<h1[^>]*>Ayush Rai<\/h1>/, "visible H1 unchanged");

@@ -6,28 +6,28 @@ slug: cal-com
 platform: Cal.com
 username: "ayush-rai-02"
 display_name: "Ayush Rai"
-url: https://cal.com/ayush-rai-02
+url: https://cal.com/ayush-rai-02/15min
 category: scheduling
-purpose: "Book a meeting"
-description: "Book a meeting using Cal.com."
+purpose: "Book a call"
+description: "Book a 15-minute call using Cal.com."
 primary_audience: "clients collaborators"
 visibility: public
 verified: true
 priority: 80
 status: active
-notes: "Canonical booking URL confirmed by owner 2026-07-24. Publish on Contact only; not on homepage."
+notes: "Canonical booking URL confirmed by owner 2026-12-08 (15-minute event). Publish on Contact only; not on homepage."
 tags: ["contact", "scheduling", "booking"]
 aliases: ["calcom", "cal.com"]
-last_updated: 2026-07-24
+last_updated: 2026-12-08
 related_skills: []
 related_projects: []
 related_companies: []
 related_technologies: []
 created: 2026-07-24
-updated: 2026-07-24
+updated: 2026-12-08
 author: person.owner
-version: 0.1.0
-last_verified: 2026-07-24
+version: 0.2.0
+last_verified: 2026-12-08
 provenance:
-  source: owner-canonical-2026-07-24
+  source: owner-canonical-2026-12-08
   imported_at: 2026-07-24

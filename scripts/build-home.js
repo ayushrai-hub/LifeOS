@@ -604,6 +604,11 @@ function renderHtml(home) {
   const pageDescription = home.seo_description || home.tagline;
   const ogImage =
     "https://life.ayushrai.site/assets/images/portraits/ayush-rai--workspace-2024.jpg";
+  const portraitWebpSrcset = [
+    "/assets/images/portraits/ayush-rai--workspace-2024-800.webp 800w",
+    "/assets/images/portraits/ayush-rai--workspace-2024-1200.webp 1200w",
+    "/assets/images/portraits/ayush-rai--workspace-2024-1600.webp 1600w",
+  ].join(", ");
 
   return `<!DOCTYPE html>
 <html lang="en">
@@ -629,6 +634,7 @@ function renderHtml(home) {
   <meta property="og:image:height" content="1067">
   <meta property="og:image:alt" content="Ayush Rai at a workspace">
   <meta name="twitter:image" content="${ogImage}">
+  <link rel="preload" as="image" type="image/webp" imagesrcset="${portraitWebpSrcset}" imagesizes="(max-width: 720px) 92vw, (max-width: 1100px) 38vw, 26rem" fetchpriority="high">
   <script>
     (function () {
       try {
@@ -639,29 +645,38 @@ function renderHtml(home) {
     })();
   </script>
   <link rel="icon" href="/assets/icons/favicon.svg" type="image/svg+xml">
-  <link rel="stylesheet" href="/styles/site.css?v=20260724c">
+  <link rel="stylesheet" href="/styles/site.css?v=20261208p">
 ${schemaHtml}
-  <script defer src="/_vercel/insights/script.js"></script>
+  <script defer src="/_vercel/insights/script.js" data-deferred="insights"></script>
 </head>
 <body>
   <a class="skip-link" href="#content">Skip to content</a>
   <main id="content" class="page home">
     <div class="home-hero">
       <figure class="home-photo">
-        <img
-          src="/assets/images/portraits/ayush-rai--workspace-2024.jpg"
-          width="1600"
-          height="1067"
-          alt="Ayush Rai working on a laptop in a workspace, with a whiteboard of notes behind him."
-          decoding="async"
-          fetchpriority="high"
-        >
+        <picture>
+          <source
+            type="image/webp"
+            srcset="${portraitWebpSrcset}"
+            sizes="(max-width: 720px) 92vw, (max-width: 1100px) 38vw, 26rem"
+          >
+          <img
+            src="/assets/images/portraits/ayush-rai--workspace-2024-800.jpg"
+            srcset="/assets/images/portraits/ayush-rai--workspace-2024-800.jpg 800w, /assets/images/portraits/ayush-rai--workspace-2024.jpg 1600w"
+            sizes="(max-width: 720px) 92vw, (max-width: 1100px) 38vw, 26rem"
+            width="1600"
+            height="1067"
+            alt="Ayush Rai working on a laptop in a workspace, with a whiteboard of notes behind him."
+            decoding="async"
+            fetchpriority="high"
+          >
+        </picture>
       </figure>
 
       <div class="home-lede">
         <header>
           <h1>${escapeHtml(home.name)}</h1>
-          <p class="home-brand">life.ayushrai.site personal website</p>
+          <p class="home-brand">${escapeHtml(home.brand || "Life and Work Blog Website.")}</p>
           <p class="tagline">${escapeHtml(home.tagline)}</p>
         </header>
 
@@ -762,7 +777,7 @@ last-updated: ${home.generated_at}
 
 # ${home.name}
 
-life.ayushrai.site personal website. ${home.tagline}
+${home.brand || "Life and Work Blog Website."} ${home.tagline}
 
 Personal knowledge site for Ayush Rai, an AI Engineer in Bhopal, Madhya Pradesh, India.
 
@@ -865,6 +880,7 @@ function main() {
   const home = {
     generated_at: new Date().toISOString().slice(0, 10),
     name,
+    brand: editorial.brand || "Life and Work Blog Website.",
     tagline,
     seo_title: editorial.seo_title || "",
     seo_description: editorial.seo_description || "",

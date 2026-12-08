@@ -203,7 +203,7 @@ async function main() {
     assert.match(read("scripts/site-chrome.js"), /navigator\.modelContext/);
     assert.match(read("scripts/webmcp.js"), /document\.modelContext\.registerTool|ctx\.registerTool/);
     assert.match(home, /src="\/scripts\/webmcp\.js"/);
-    assert.match(home, /life\.ayushrai\.site personal website/);
+    assert.match(home, /Life and Work Blog Website/);
     assert.match(home, /smithery\.ai\/servers\/ayushrai0211\/life-ayushrai/);
     assert.match(home, /href="\/openapi\.json"/);
     assert.match(home, /href="\/auth\.md"/);

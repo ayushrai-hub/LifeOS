@@ -9,11 +9,14 @@ Contact Ayush Rai through the public channels listed on this page. Use them for 
 - Location published on the site: Bhopal, Madhya Pradesh, India
 - GitHub: https://github.com/ayushrai-hub
 - LinkedIn: https://www.linkedin.com/in/ayushrai02
+- X: https://x.com/AyushRai0211
+- Instagram: https://www.instagram.com/ayush_rai02/
+- Linktree: https://linktr.ee/ayush_rai02
 
 ## Booking
 
+- Book a call (Cal.com, 15 min): https://cal.com/ayush-rai-02/15min
 - Calendly: https://calendly.com/ayushrai0211
-- Cal.com: https://cal.com/ayush-rai-02
 - Mentoring on Topmate: https://topmate.io/ayush_rai02
 
 Do not invent other email addresses or street addresses. HTML reading view: https://life.ayushrai.site/sites/contact/

@@ -4,18 +4,19 @@ title: Instagram
 slug: instagram
 platform: Instagram
 username: "ayush_rai02"
-url: https://www.instagram.com/ayush_rai02
+url: https://www.instagram.com/ayush_rai02/
 category: other
 purpose: "Instagram profile"
 visibility: public
-priority: 50
+verified: true
+priority: 70
 status: active
-notes: ""
+notes: "Publish on Contact with other public social links."
 created: 2026-07-23
-updated: 2026-07-23
+updated: 2026-12-08
 author: person.owner
-version: 0.1.0
-last_verified: 2026-07-23
+version: 0.2.0
+last_verified: 2026-12-08
 provenance:
   source: owner-provided-link-list
   source_file: data/imports/2026-07-23-identity-links.txt
