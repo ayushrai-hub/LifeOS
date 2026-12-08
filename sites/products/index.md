@@ -4,7 +4,7 @@ Product work by Ayush Rai. Case studies: [Projects and Learning](https://life.ay
 
 ## Building
 
-- [Shiksha-Mitra](https://life.ayushrai.site/sites/projects-and-learning/shiksha-mitra) (live)
+- [Shiksha-Mitra](https://life.ayushrai.site/sites/projects-and-learning/shiksha-mitra) (public code)
 - [RevenueRoles](https://life.ayushrai.site/sites/projects-and-learning/revenueroles) (public code)
 - [GTM-Strato](https://life.ayushrai.site/sites/projects-and-learning/gtm-strato) (prototype)
 - [Massify](https://life.ayushrai.site/sites/projects-and-learning/massify) (public code)

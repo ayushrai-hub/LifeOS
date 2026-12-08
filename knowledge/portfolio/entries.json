@@ -62,12 +62,27 @@
       "contributions": "Product definition, URL safety, website fetch, NVIDIA drafting path, local scoring, FastAPI deploy on Vercel, Streamlit workspace, and the public repository.",
       "learned": "The useful split is facts versus guesses. A score that cannot be explained is not a GTM tool.",
       "next": "Keep the public page aligned with the repository. Treat every run as a starting point, not as finished research.",
-      "stack": ["Python", "FastAPI", "Streamlit", "SQLite", "NVIDIA Build API"],
-      "links": [
-        { "label": "Prototype", "href": "https://gtm-strato.vercel.app/" },
-        { "label": "GitHub", "href": "https://github.com/ayushrai-hub/GTM-Strato" }
+      "stack": [
+        "Python",
+        "FastAPI",
+        "Streamlit",
+        "SQLite",
+        "NVIDIA Build API"
       ],
-      "related": ["revenueroles", "massify"]
+      "links": [
+        {
+          "label": "Prototype",
+          "href": "https://gtm-icp-finder.vercel.app/"
+        },
+        {
+          "label": "GitHub",
+          "href": "https://github.com/ayushrai-hub/GTM-Strato"
+        }
+      ],
+      "related": [
+        "revenueroles",
+        "massify"
+      ]
     },
     {
       "id": "massify",
@@ -85,11 +100,26 @@
       "contributions": "Product definition, the data engine, adapters, ingestion, ICP scoring, research and campaign modules, the 16-view web app, the Vercel handler, and the public repository.",
       "learned": "A GTM system is useful when ingest, scoring, research, send, and analytics share one record of companies and contacts. A veto gate that can stop a send is more honest than a dashboard that only reports after the fact.",
       "next": "Keep the public case study aligned with the repository. Add a live URL here only when one exists.",
-      "stack": ["Python", "SQLite", "Postgres-portable schema", "Vercel", "Google Sheets", "CSV", "XLSX"],
-      "links": [
-        { "label": "GitHub", "href": "https://github.com/ayushrai-hub/massify" }
+      "stack": [
+        "Python",
+        "SQLite",
+        "Postgres-portable schema",
+        "Vercel",
+        "Google Sheets",
+        "CSV",
+        "XLSX"
       ],
-      "related": ["gtm-strato", "revenueroles", "revenue-intelligence-engine"]
+      "links": [
+        {
+          "label": "GitHub",
+          "href": "https://github.com/ayushrai-hub/massify"
+        }
+      ],
+      "related": [
+        "gtm-strato",
+        "revenueroles",
+        "revenue-intelligence-engine"
+      ]
     },
     {
       "id": "revenue-intelligence-engine",
@@ -106,11 +136,20 @@
       "contributions": "Prototype workflow, dashboard surface, and the public repository.",
       "learned": "Synthetic demos are useful when the label is visible. They are misleading when they read like production.",
       "next": "Keep the case study aligned with the repository. Do not claim production readiness.",
-      "stack": ["Python"],
-      "links": [
-        { "label": "GitHub", "href": "https://github.com/ayushrai-hub/REVENUE-INTELLIGENCE-ENGINE" }
+      "stack": [
+        "Python"
       ],
-      "related": ["massify", "gtm-strato", "revenueroles"]
+      "links": [
+        {
+          "label": "GitHub",
+          "href": "https://github.com/ayushrai-hub/REVENUE-INTELLIGENCE-ENGINE"
+        }
+      ],
+      "related": [
+        "massify",
+        "gtm-strato",
+        "revenueroles"
+      ]
     },
     {
       "id": "revenueroles",
@@ -129,35 +168,54 @@
       "contributions": "Product definition, taxonomy, and the public web app in the monorepo.",
       "learned": "Specialized boards only help if the classification is honest about the work.",
       "next": "Add a live URL here only when the public board is confirmed open.",
-      "stack": ["TypeScript", "web app in a monorepo"],
-      "links": [
-        { "label": "GitHub", "href": "https://github.com/ayushrai-hub/RevenueRoles" }
+      "stack": [
+        "TypeScript",
+        "web app in a monorepo"
       ],
-      "related": ["mailu", "gtm-strato", "massify"]
+      "links": [
+        {
+          "label": "GitHub",
+          "href": "https://github.com/ayushrai-hub/RevenueRoles"
+        }
+      ],
+      "related": [
+        "mailu",
+        "gtm-strato",
+        "massify"
+      ]
     },
     {
       "id": "shiksha-mitra",
       "kind": "product",
       "title": "Shiksha-Mitra",
-      "summary": "A collaborative learning platform where peers share resources, acknowledge progress, and support each other's career and education journeys.",
-      "status": "live",
+      "summary": "A collaborative learning platform where peers share resources, acknowledge progress, and support each other's career and education journeys. Public code; the former Vercel deploy is not claimed live while it returns errors.",
+      "status": "public-code",
       "date": "2024",
       "role": "Builder",
       "featured": true,
       "canonical": "/sites/products/shiksha-mitra",
       "problem": "Personal growth is often solitary. People looking for a growth companion, rather than a casual chat app, need a way to share check-ins, goals, and support with a paired counterpart.",
-      "built": "A live marketing and app surface on Vercel, with a public GitHub repository: React and Vite TypeScript frontend, landing sections, and dashboard feature UIs.",
-      "approach": "The product frames paired accountability (Mitra) so two people share check-ins, goals, a journal, and shared tasks. Backend pairing infrastructure is not claimed here beyond what the repository and live site show.",
+      "built": "A public GitHub repository: React and Vite TypeScript frontend, landing sections, and dashboard feature UIs. A prior Vercel deploy is not claimed live while it fails.",
+      "approach": "The product frames paired accountability (Mitra) so two people share check-ins, goals, a journal, and shared tasks. Backend pairing infrastructure is not claimed here beyond what the repository shows.",
       "howItWorks": "The public surface is a TypeScript frontend. Pairing, check-ins, and shared tasks are described in the product notes; this page does not invent a backend architecture that is not in the repository.",
       "contributions": "Product framing and the public frontend.",
-      "learned": "A growth companion is a relationship, not a feed. I do not publish user counts or pairing metrics.",
-      "next": "Keep claims inside what the live site and repository show.",
-      "stack": ["React", "TypeScript", "Vite", "Tailwind CSS"],
-      "links": [
-        { "label": "Live site", "href": "https://shiksha-mitra.vercel.app/" },
-        { "label": "GitHub", "href": "https://github.com/ayushrai-hub/Shiksha-Mitra" }
+      "learned": "A growth companion is a relationship, not a feed. I do not publish user counts or pairing metrics. A broken deploy is not a live product.",
+      "next": "Add a live URL here only when a public deploy is confirmed open again.",
+      "stack": [
+        "React",
+        "TypeScript",
+        "Vite",
+        "Tailwind CSS"
       ],
-      "related": ["my-learning"]
+      "links": [
+        {
+          "label": "GitHub",
+          "href": "https://github.com/ayushrai-hub/Shiksha-Mitra"
+        }
+      ],
+      "related": [
+        "my-learning"
+      ]
     },
     {
       "id": "the-open-framework",
@@ -167,16 +225,23 @@
       "status": "public-code",
       "date": "2025",
       "problem": "Civil-society coordination often lacks a shared digital surface. This work explores that gap as a prototype, not as deployed national infrastructure.",
-      "built": "A public front-end demo build and repository. A longer write-up lives on ayushrai.site. Further work is postponed.",
+      "built": "A public repository for an early front-end prototype. A longer write-up lives on ayushrai.site. Further work is postponed. No working public deploy is claimed while prior hosts fail.",
       "approach": "Ship a readable prototype first. Do not describe it as live public infrastructure.",
       "contributions": "Concept and front-end prototype.",
       "learned": "Prototype language has to stay exact. Calling a demo national infrastructure would be false.",
       "next": "Resume only when the demo is ready to be an active product again.",
-      "stack": ["front-end prototype"],
+      "stack": [
+        "front-end prototype"
+      ],
       "links": [
-        { "label": "Prototype", "href": "https://the-open-frameworks.vercel.app/" },
-        { "label": "GitHub", "href": "https://github.com/ayushrai-hub/the-open-framework" },
-        { "label": "Write-up", "href": "https://www.ayushrai.site/work/the-open-framework" }
+        {
+          "label": "GitHub",
+          "href": "https://github.com/ayushrai-hub/the-open-framework"
+        },
+        {
+          "label": "Write-up",
+          "href": "https://www.ayushrai.site/work/the-open-framework"
+        }
       ]
     },
     {
@@ -193,8 +258,14 @@
       "learned": "Name the stage honestly. Onboarding is not discovery. Postponed is clearer than a broken live link.",
       "next": "Resume when the product surface is ready to be public again.",
       "links": [
-        { "label": "GitHub", "href": "https://github.com/ayushrai-hub/AGENYRA_product" },
-        { "label": "Write-up", "href": "https://www.ayushrai.site/work/agenyra" }
+        {
+          "label": "GitHub",
+          "href": "https://github.com/ayushrai-hub/AGENYRA_product"
+        },
+        {
+          "label": "Write-up",
+          "href": "https://www.ayushrai.site/work/agenyra"
+        }
       ]
     },
     {
@@ -211,8 +282,14 @@
       "contributions": "Workflow design and public code.",
       "learned": "Voice is useful as input. Billing still needs rules.",
       "links": [
-        { "label": "GitHub", "href": "https://github.com/ayushrai-hub/MedVoiceERP" },
-        { "label": "Write-up", "href": "https://www.ayushrai.site/work/medvoice" }
+        {
+          "label": "GitHub",
+          "href": "https://github.com/ayushrai-hub/MedVoiceERP"
+        },
+        {
+          "label": "Write-up",
+          "href": "https://www.ayushrai.site/work/medvoice"
+        }
       ]
     },
     {
@@ -228,11 +305,21 @@
       "approach": "Every number is a count over rows from the export. Inferences stay inside a small, labelled set of relationship signals. This is not a scrape of other people's accounts.",
       "contributions": "Import pipeline, entity merge, and the public repository.",
       "next": "Keep the public page aligned with the repository. No hosted URL is claimed here.",
-      "stack": ["data import", "entity resolution", "graph views"],
-      "links": [
-        { "label": "GitHub", "href": "https://github.com/ayushrai-hub/SpiderWeb" }
+      "stack": [
+        "data import",
+        "entity resolution",
+        "graph views"
       ],
-      "related": ["mailu", "massify"]
+      "links": [
+        {
+          "label": "GitHub",
+          "href": "https://github.com/ayushrai-hub/SpiderWeb"
+        }
+      ],
+      "related": [
+        "mailu",
+        "massify"
+      ]
     },
     {
       "id": "adaptive-rag",
@@ -250,11 +337,22 @@
       "contributions": "Architecture, LangGraph workflow, API, and retrieval loop.",
       "learned": "Routing is the product. A single retrieve-then-generate path is not enough when query types mix.",
       "next": "Keep the public page aligned with the repository. Offline evaluation sets are not published here.",
-      "stack": ["Python", "LangGraph", "FastAPI", "Qdrant", "MongoDB"],
-      "links": [
-        { "label": "GitHub", "href": "https://github.com/ayushrai-hub/adaptive-rag" }
+      "stack": [
+        "Python",
+        "LangGraph",
+        "FastAPI",
+        "Qdrant",
+        "MongoDB"
       ],
-      "related": ["mailu"]
+      "links": [
+        {
+          "label": "GitHub",
+          "href": "https://github.com/ayushrai-hub/adaptive-rag"
+        }
+      ],
+      "related": [
+        "mailu"
+      ]
     },
     {
       "id": "mailu",
@@ -271,11 +369,24 @@
       "howItWorks": "Mail is synced through the Gmail API, stored locally, embedded for semantic search, and queried through RAG on a local model.",
       "contributions": "Ingestion, local RAG path, and the public repository.",
       "learned": "Local inference is a product decision, not a demo flourish. Privacy constraints shape the stack.",
-      "stack": ["Python", "FastAPI", "SQLite", "ChromaDB", "Docker", "Ollama"],
-      "links": [
-        { "label": "GitHub", "href": "https://github.com/ayushrai-hub/MailU" }
+      "stack": [
+        "Python",
+        "FastAPI",
+        "SQLite",
+        "ChromaDB",
+        "Docker",
+        "Ollama"
       ],
-      "related": ["revenueroles", "adaptive-rag"]
+      "links": [
+        {
+          "label": "GitHub",
+          "href": "https://github.com/ayushrai-hub/MailU"
+        }
+      ],
+      "related": [
+        "revenueroles",
+        "adaptive-rag"
+      ]
     },
     {
       "id": "openai-rlhf",
@@ -293,11 +404,18 @@
       "contributions": "Corpus tooling, generator, runner, and documentation.",
       "learned": "Repository names leak. The page has to say what the code does, not what the folder is called.",
       "next": "Keep trainer language off this page unless the repository itself documents training.",
-      "stack": ["Python"],
-      "links": [
-        { "label": "GitHub", "href": "https://github.com/ayushrai-hub/OpenAI-RLHF" }
+      "stack": [
+        "Python"
       ],
-      "related": ["rlhf-tasks"]
+      "links": [
+        {
+          "label": "GitHub",
+          "href": "https://github.com/ayushrai-hub/OpenAI-RLHF"
+        }
+      ],
+      "related": [
+        "rlhf-tasks"
+      ]
     },
     {
       "id": "rlhf-tasks",
@@ -312,11 +430,21 @@
       "howItWorks": "A CLI validates, audits, reviews, runs oracle and agent loops, and packages tasks. Docker holds the task environment.",
       "contributions": "Toolchain, task packaging, and review flow.",
       "learned": "Evaluation work is mostly packaging and review, not a leaderboard screenshot.",
-      "stack": ["Python", "Docker", "Harbor", "Terminus"],
-      "links": [
-        { "label": "GitHub", "href": "https://github.com/ayushrai-hub/RLHF-tasks" }
+      "stack": [
+        "Python",
+        "Docker",
+        "Harbor",
+        "Terminus"
       ],
-      "related": ["openai-rlhf"]
+      "links": [
+        {
+          "label": "GitHub",
+          "href": "https://github.com/ayushrai-hub/RLHF-tasks"
+        }
+      ],
+      "related": [
+        "openai-rlhf"
+      ]
     },
     {
       "id": "security-audit",
@@ -331,9 +459,15 @@
       "howItWorks": "Collectors inventory the host and emit findings. The safety model is read-only.",
       "contributions": "Toolkit design and public code.",
       "learned": "Read-only is a product requirement, not a footnote.",
-      "stack": ["Python", "Shell"],
+      "stack": [
+        "Python",
+        "Shell"
+      ],
       "links": [
-        { "label": "GitHub", "href": "https://github.com/ayushrai-hub/security-audit" }
+        {
+          "label": "GitHub",
+          "href": "https://github.com/ayushrai-hub/security-audit"
+        }
       ]
     },
     {
@@ -349,11 +483,20 @@
       "howItWorks": "A case file is scored against SOP steps. Extraction is verbatim. The log is an audit trail, not a chat.",
       "contributions": "Rule engine, API, frontend, and documentation.",
       "learned": "Deterministic systems are the right default when the cost of a made-up step is high.",
-      "stack": ["Python", "FastAPI", "React"],
-      "links": [
-        { "label": "GitHub", "href": "https://github.com/ayushrai-hub/SoPia" }
+      "stack": [
+        "Python",
+        "FastAPI",
+        "React"
       ],
-      "related": ["ias-system"]
+      "links": [
+        {
+          "label": "GitHub",
+          "href": "https://github.com/ayushrai-hub/SoPia"
+        }
+      ],
+      "related": [
+        "ias-system"
+      ]
     },
     {
       "id": "ias-system",
@@ -368,11 +511,20 @@
       "howItWorks": "Documents are OCR'd, checked against SOP steps, and scored. A LangGraph pipeline orders the passes.",
       "contributions": "Pipeline design and public code.",
       "learned": "OCR quality bounds everything downstream.",
-      "stack": ["Python", "FastAPI", "LangGraph"],
-      "links": [
-        { "label": "GitHub", "href": "https://github.com/ayushrai-hub/IAS-system" }
+      "stack": [
+        "Python",
+        "FastAPI",
+        "LangGraph"
       ],
-      "related": ["sopia"]
+      "links": [
+        {
+          "label": "GitHub",
+          "href": "https://github.com/ayushrai-hub/IAS-system"
+        }
+      ],
+      "related": [
+        "sopia"
+      ]
     },
     {
       "id": "my-learning",
@@ -388,10 +540,18 @@
       "contributions": "Curriculum structure and public notes.",
       "learned": "A learning path is a document. It is not proof that I taught a cohort.",
       "links": [
-        { "label": "GitHub", "href": "https://github.com/ayushrai-hub/my-learning" },
-        { "label": "On this site", "href": "/sites/projects/my-learning" }
+        {
+          "label": "GitHub",
+          "href": "https://github.com/ayushrai-hub/my-learning"
+        },
+        {
+          "label": "On this site",
+          "href": "/sites/projects/my-learning"
+        }
       ],
-      "related": ["shiksha-mitra"]
+      "related": [
+        "shiksha-mitra"
+      ]
     },
     {
       "id": "amex",
@@ -406,9 +566,14 @@
       "howItWorks": "A batch pipeline computes an interpretable score and writes a submission. An optional flag skips EDA.",
       "contributions": "Scoring design and the public pipeline.",
       "learned": "When the constraint is interpretability, the model is the equation.",
-      "stack": ["Python"],
+      "stack": [
+        "Python"
+      ],
       "links": [
-        { "label": "GitHub", "href": "https://github.com/ayushrai-hub/amex" }
+        {
+          "label": "GitHub",
+          "href": "https://github.com/ayushrai-hub/amex"
+        }
       ]
     },
     {
@@ -424,7 +589,10 @@
       "contributions": "Drafting.",
       "next": "Publish the subject when it is ready.",
       "links": [
-        { "label": "Interests", "href": "/sites/interests#book" }
+        {
+          "label": "Interests",
+          "href": "/sites/interests#book"
+        }
       ]
     },
     {
@@ -440,7 +608,10 @@
       "contributions": "Ongoing design and implementation.",
       "next": "Share it when it is public.",
       "links": [
-        { "label": "Interests", "href": "/sites/interests#application" }
+        {
+          "label": "Interests",
+          "href": "/sites/interests#application"
+        }
       ]
     }
   ],
@@ -450,8 +621,16 @@
       "title": "AI coding-agent evaluation",
       "stage": "Applying",
       "summary": "Harbor and Terminus task systems, Dockerized oracles, and review CLIs. Formal RLHF training is not claimed.",
-      "tools": ["Harbor", "Terminus", "Docker", "Python"],
-      "related": ["rlhf-tasks", "openai-rlhf"],
+      "tools": [
+        "Harbor",
+        "Terminus",
+        "Docker",
+        "Python"
+      ],
+      "related": [
+        "rlhf-tasks",
+        "openai-rlhf"
+      ],
       "href": "/sites/learning"
     },
     {
@@ -459,8 +638,14 @@
       "title": "Host security auditing",
       "stage": "Practicing",
       "summary": "Read-only, DFIR-style host inventory with MITRE-mapped findings.",
-      "tools": ["Python", "Shell", "MITRE ATT&CK"],
-      "related": ["security-audit"],
+      "tools": [
+        "Python",
+        "Shell",
+        "MITRE ATT&CK"
+      ],
+      "related": [
+        "security-audit"
+      ],
       "href": "/sites/learning"
     },
     {
@@ -468,8 +653,12 @@
       "title": "Interpretable business analytics",
       "stage": "Applying",
       "summary": "Constrained profit-and-loss scoring instead of proxy-target machine learning.",
-      "tools": ["Python"],
-      "related": ["amex"],
+      "tools": [
+        "Python"
+      ],
+      "related": [
+        "amex"
+      ],
       "href": "/sites/learning"
     },
     {
@@ -477,8 +666,17 @@
       "title": "Autonomous agents and small language models",
       "stage": "Exploring",
       "summary": "Grokbot, Hermes Agent harnesses, OpenClaw, and small language models. Retrieval is agentic. Notes are public for other agents to read.",
-      "tools": ["Grokbot", "Hermes Agent", "OpenClaw", "Ollama"],
-      "related": ["adaptive-rag", "mailu", "rlhf-tasks"],
+      "tools": [
+        "Grokbot",
+        "Hermes Agent",
+        "OpenClaw",
+        "Ollama"
+      ],
+      "related": [
+        "adaptive-rag",
+        "mailu",
+        "rlhf-tasks"
+      ],
       "href": "/sites/autonomous-ai"
     },
     {
@@ -486,8 +684,14 @@
       "title": "MCP and multi-agent orchestration",
       "stage": "Exploring",
       "summary": "Product and docs MCP on LifeOS. Multi-agent routing and harness loops show up in Adaptive RAG and the Autonomous AI notes.",
-      "tools": ["MCP", "LangGraph"],
-      "related": ["adaptive-rag", "mailu"],
+      "tools": [
+        "MCP",
+        "LangGraph"
+      ],
+      "related": [
+        "adaptive-rag",
+        "mailu"
+      ],
       "href": "/developers/"
     },
     {
@@ -495,8 +699,16 @@
       "title": "RAG and agentic LLM applications",
       "stage": "Practicing",
       "summary": "Routing, retrieval, and local-first experiment systems. Not claimed as expertise.",
-      "tools": ["LangGraph", "FastAPI", "Qdrant", "Ollama"],
-      "related": ["adaptive-rag", "mailu"],
+      "tools": [
+        "LangGraph",
+        "FastAPI",
+        "Qdrant",
+        "Ollama"
+      ],
+      "related": [
+        "adaptive-rag",
+        "mailu"
+      ],
       "href": "/sites/learning"
     },
     {
@@ -504,8 +716,14 @@
       "title": "Compliance and audit automation",
       "stage": "Practicing",
       "summary": "SOP scoring and case-file pipelines, including designs that stay non-generative on purpose.",
-      "tools": ["Python", "FastAPI"],
-      "related": ["sopia", "ias-system"],
+      "tools": [
+        "Python",
+        "FastAPI"
+      ],
+      "related": [
+        "sopia",
+        "ias-system"
+      ],
       "href": "/sites/learning"
     },
     {
@@ -513,8 +731,15 @@
       "title": "When to use rules instead of a generative model",
       "stage": "Exploring",
       "summary": "Investigation theme: hallucination and auditability constraints. Evidenced by systems, not by a paper.",
-      "tools": ["rule engines", "LangGraph"],
-      "related": ["sopia", "adaptive-rag", "medvoice"],
+      "tools": [
+        "rule engines",
+        "LangGraph"
+      ],
+      "related": [
+        "sopia",
+        "adaptive-rag",
+        "medvoice"
+      ],
       "href": "/sites/research"
     }
   ]

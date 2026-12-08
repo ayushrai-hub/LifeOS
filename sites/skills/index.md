@@ -61,7 +61,7 @@ This markdown twin is for agents. The HTML page is the reading view. Agents may 
 
 ## Product Development and Systems Design
 
-- **Shipping a public product**: [Shiksha-Mitra](/sites/projects-and-learning/shiksha-mitra) is live. [RevenueRoles](/sites/projects-and-learning/revenueroles) is public code. [AGENYRA](/sites/projects-and-learning/agenyra) and [The Open Framework](/sites/projects-and-learning/the-open-framework) are postponed prototypes.
+- **Shipping a public product**: [Shiksha-Mitra](/sites/projects-and-learning/shiksha-mitra), [RevenueRoles](/sites/projects-and-learning/revenueroles), [AGENYRA](/sites/projects-and-learning/agenyra), and [The Open Framework](/sites/projects-and-learning/the-open-framework) are public code or postponed prototypes. Live URLs are claimed only when a deploy answers.
 - **Deterministic control around models**: Speech proposes a line; rules post it in [MedVoice](/sites/projects-and-learning/medvoice). Compliance veto in [Massify](/sites/projects-and-learning/massify); non-generative audit in [SoPia](/sites/projects-and-learning/sopia).
 - **Public knowledge systems**: This site ([Life of Ayush](/)) is generated from `knowledge/` in [LifeOS](https://github.com/ayushrai-hub/LifeOS).
 - **Prototype civic tooling**: Front-end prototype for [The Open Framework](/sites/projects-and-learning/the-open-framework), not live national infrastructure.

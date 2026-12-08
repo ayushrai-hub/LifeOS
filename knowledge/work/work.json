@@ -123,10 +123,21 @@
       "role": "Builder",
       "href": "/sites/projects-and-learning/gtm-strato",
       "links": [
-        { "label": "Prototype", "href": "https://gtm-strato.vercel.app/" },
-        { "label": "GitHub", "href": "https://github.com/ayushrai-hub/GTM-Strato" }
+        {
+          "label": "Prototype",
+          "href": "https://gtm-icp-finder.vercel.app/"
+        },
+        {
+          "label": "GitHub",
+          "href": "https://github.com/ayushrai-hub/GTM-Strato"
+        }
       ],
-      "related": ["revenueroles", "massify", "gtm-engineering", "revenue-intelligence-engine"],
+      "related": [
+        "revenueroles",
+        "massify",
+        "gtm-engineering",
+        "revenue-intelligence-engine"
+      ],
       "featured": true
     },
     {
@@ -140,9 +151,17 @@
       "role": "Builder",
       "href": "/sites/projects-and-learning/massify",
       "links": [
-        { "label": "GitHub", "href": "https://github.com/ayushrai-hub/massify" }
+        {
+          "label": "GitHub",
+          "href": "https://github.com/ayushrai-hub/massify"
+        }
       ],
-      "related": ["gtm-strato", "revenueroles", "gtm-engineering", "spiderweb"]
+      "related": [
+        "gtm-strato",
+        "revenueroles",
+        "gtm-engineering",
+        "spiderweb"
+      ]
     },
     {
       "id": "spiderweb",
@@ -155,9 +174,16 @@
       "role": "Builder",
       "href": "/sites/projects-and-learning/spiderweb",
       "links": [
-        { "label": "GitHub", "href": "https://github.com/ayushrai-hub/SpiderWeb" }
+        {
+          "label": "GitHub",
+          "href": "https://github.com/ayushrai-hub/SpiderWeb"
+        }
       ],
-      "related": ["mailu", "massify", "gtm-engineering"]
+      "related": [
+        "mailu",
+        "massify",
+        "gtm-engineering"
+      ]
     },
     {
       "id": "revenueroles",
@@ -170,10 +196,20 @@
       "role": "Builder",
       "href": "/sites/projects-and-learning/revenueroles",
       "links": [
-        { "label": "GitHub", "href": "https://github.com/ayushrai-hub/RevenueRoles" },
-        { "label": "Product page", "href": "/sites/products/revenueroles" }
+        {
+          "label": "GitHub",
+          "href": "https://github.com/ayushrai-hub/RevenueRoles"
+        },
+        {
+          "label": "Product page",
+          "href": "/sites/products/revenueroles"
+        }
       ],
-      "related": ["gtm-engineering", "massify", "gtm-strato"],
+      "related": [
+        "gtm-engineering",
+        "massify",
+        "gtm-strato"
+      ],
       "featured": true
     },
     {
@@ -187,23 +223,36 @@
       "role": "Builder",
       "href": "/sites/projects-and-learning/revenue-intelligence-engine",
       "links": [
-        { "label": "GitHub", "href": "https://github.com/ayushrai-hub/REVENUE-INTELLIGENCE-ENGINE" }
+        {
+          "label": "GitHub",
+          "href": "https://github.com/ayushrai-hub/REVENUE-INTELLIGENCE-ENGINE"
+        }
       ],
-      "related": ["massify", "gtm-strato", "revenueroles"],
+      "related": [
+        "massify",
+        "gtm-strato",
+        "revenueroles"
+      ],
       "featured": true
     },
     {
       "id": "shiksha-mitra",
       "title": "Shiksha-Mitra",
-      "summary": "A collaborative learning platform where peers share resources, acknowledge progress, and support each other's career and education journeys.",
+      "summary": "A collaborative learning platform for paired accountability. Public code; no live deploy claimed while the former Vercel URL fails.",
       "category": "products",
-      "status": "live",
+      "status": "public-code",
       "date": "2024",
       "role": "Builder",
-      "href": "/sites/products/shiksha-mitra",
+      "href": "/sites/projects-and-learning/shiksha-mitra",
       "links": [
-        { "label": "Live site", "href": "https://shiksha-mitra.vercel.app/" },
-        { "label": "GitHub", "href": "https://github.com/ayushrai-hub/Shiksha-Mitra" }
+        {
+          "label": "GitHub",
+          "href": "https://github.com/ayushrai-hub/Shiksha-Mitra"
+        },
+        {
+          "label": "Product note",
+          "href": "/sites/products/shiksha-mitra.html"
+        }
       ]
     },
     {
@@ -216,11 +265,18 @@
       "date": "2025",
       "href": "/sites/projects-and-learning/the-open-framework",
       "links": [
-        { "label": "Prototype", "href": "https://the-open-frameworks.vercel.app/" },
-        { "label": "GitHub", "href": "https://github.com/ayushrai-hub/the-open-framework" },
-        { "label": "Write-up", "href": "https://www.ayushrai.site/work/the-open-framework" }
+        {
+          "label": "GitHub",
+          "href": "https://github.com/ayushrai-hub/the-open-framework"
+        },
+        {
+          "label": "Write-up",
+          "href": "https://www.ayushrai.site/work/the-open-framework"
+        }
       ],
-      "related": ["public-policy"]
+      "related": [
+        "public-policy"
+      ]
     },
     {
       "id": "agenyra",
@@ -232,8 +288,14 @@
       "date": "2026",
       "href": "/sites/projects-and-learning/agenyra",
       "links": [
-        { "label": "GitHub", "href": "https://github.com/ayushrai-hub/AGENYRA_product" },
-        { "label": "Write-up", "href": "https://www.ayushrai.site/work/agenyra" }
+        {
+          "label": "GitHub",
+          "href": "https://github.com/ayushrai-hub/AGENYRA_product"
+        },
+        {
+          "label": "Write-up",
+          "href": "https://www.ayushrai.site/work/agenyra"
+        }
       ]
     },
     {
@@ -246,8 +308,14 @@
       "date": "2026",
       "href": "/sites/projects-and-learning/medvoice",
       "links": [
-        { "label": "GitHub", "href": "https://github.com/ayushrai-hub/MedVoiceERP" },
-        { "label": "Write-up", "href": "https://www.ayushrai.site/work/medvoice" }
+        {
+          "label": "GitHub",
+          "href": "https://github.com/ayushrai-hub/MedVoiceERP"
+        },
+        {
+          "label": "Write-up",
+          "href": "https://www.ayushrai.site/work/medvoice"
+        }
       ]
     },
     {
@@ -259,8 +327,14 @@
       "pow": "agentic-ai",
       "date": "2026",
       "role": "Author and engineer",
-      "href": "https://github.com/ayushrai-hub/adaptive-rag",
-      "featured": true
+      "href": "/sites/projects-and-learning/adaptive-rag",
+      "featured": true,
+      "links": [
+        {
+          "label": "GitHub",
+          "href": "https://github.com/ayushrai-hub/adaptive-rag"
+        }
+      ]
     },
     {
       "id": "mailu",
@@ -271,7 +345,13 @@
       "pow": "gtm",
       "date": "2026",
       "role": "Author and engineer",
-      "href": "https://github.com/ayushrai-hub/MailU"
+      "href": "/sites/projects-and-learning/mailu",
+      "links": [
+        {
+          "label": "GitHub",
+          "href": "https://github.com/ayushrai-hub/MailU"
+        }
+      ]
     },
     {
       "id": "openai-rlhf",
@@ -282,7 +362,13 @@
       "pow": "ai-benchmark",
       "date": "2025",
       "role": "Author and engineer",
-      "href": "https://github.com/ayushrai-hub/OpenAI-RLHF"
+      "href": "/sites/projects-and-learning/openai-rlhf",
+      "links": [
+        {
+          "label": "GitHub",
+          "href": "https://github.com/ayushrai-hub/OpenAI-RLHF"
+        }
+      ]
     },
     {
       "id": "rlhf-tasks",
@@ -292,7 +378,13 @@
       "status": "public-code",
       "pow": "ai-benchmark",
       "date": "2026",
-      "href": "https://github.com/ayushrai-hub/RLHF-tasks"
+      "href": "/sites/projects-and-learning/rlhf-tasks",
+      "links": [
+        {
+          "label": "GitHub",
+          "href": "https://github.com/ayushrai-hub/RLHF-tasks"
+        }
+      ]
     },
     {
       "id": "gtm-engineering",
@@ -302,7 +394,13 @@
       "status": "live",
       "pow": "gtm",
       "date": "2026",
-      "related": ["revenueroles", "mailu", "gtm-strato", "massify", "spiderweb"],
+      "related": [
+        "revenueroles",
+        "mailu",
+        "gtm-strato",
+        "massify",
+        "spiderweb"
+      ],
       "featured": true
     },
     {
@@ -312,7 +410,13 @@
       "category": "software",
       "status": "public-code",
       "date": "2026",
-      "href": "https://github.com/ayushrai-hub/security-audit"
+      "href": "/sites/projects-and-learning/security-audit",
+      "links": [
+        {
+          "label": "GitHub",
+          "href": "https://github.com/ayushrai-hub/security-audit"
+        }
+      ]
     },
     {
       "id": "sopia",
@@ -321,7 +425,13 @@
       "category": "software",
       "status": "public-code",
       "date": "2026",
-      "href": "https://github.com/ayushrai-hub/SoPia"
+      "href": "/sites/projects-and-learning/sopia",
+      "links": [
+        {
+          "label": "GitHub",
+          "href": "https://github.com/ayushrai-hub/SoPia"
+        }
+      ]
     },
     {
       "id": "ias-system",
@@ -330,7 +440,13 @@
       "category": "software",
       "status": "public-code",
       "date": "2026",
-      "href": "https://github.com/ayushrai-hub/IAS-system"
+      "href": "/sites/projects-and-learning/ias-system",
+      "links": [
+        {
+          "label": "GitHub",
+          "href": "https://github.com/ayushrai-hub/IAS-system"
+        }
+      ]
     },
     {
       "id": "amex",
@@ -339,7 +455,13 @@
       "category": "research",
       "status": "public-code",
       "date": "2026",
-      "href": "https://github.com/ayushrai-hub/amex"
+      "href": "/sites/projects-and-learning/amex",
+      "links": [
+        {
+          "label": "GitHub",
+          "href": "https://github.com/ayushrai-hub/amex"
+        }
+      ]
     },
     {
       "id": "public-policy",

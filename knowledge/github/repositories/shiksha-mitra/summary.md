@@ -9,7 +9,7 @@
 - **Archived:** False
 - **Default branch:** main
 - **Primary language:** TypeScript
-- **Homepage:** https://shiksha-mitra.vercel.app
+- **Homepage:** none claimed (former Vercel deploy returned 402 as of 2026-12-08)
 - **License:** unknown
 - **Created:** 2025-07-27T19:28:16Z
 - **Updated:** 2025-09-12T18:08:08Z

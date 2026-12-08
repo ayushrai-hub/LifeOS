@@ -48,5 +48,5 @@ Keep the public page aligned with the repository. Treat every run as a starting 
 
 ## Links
 
-- [Prototype](https://gtm-strato.vercel.app/)
+- [Prototype](https://gtm-icp-finder.vercel.app/)
 - [GitHub](https://github.com/ayushrai-hub/GTM-Strato)

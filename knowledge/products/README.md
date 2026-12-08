@@ -6,7 +6,7 @@ Products shipped or in progress (distinct from raw project case studies when pro
 
 | Product | Live | Source |
 |---------|------|--------|
-| [Shiksha-Mitra](./shiksha-mitra.md) | [shiksha-mitra.vercel.app](https://shiksha-mitra.vercel.app/) | [GitHub](https://github.com/ayushrai-hub/Shiksha-Mitra) |
+| [Shiksha-Mitra](./shiksha-mitra.md) | Public code (no live deploy claimed) | [GitHub](https://github.com/ayushrai-hub/Shiksha-Mitra) |
 | [RevenueRoles](./revenueroles.md) | Public code (no live board claimed) | [GitHub `apps/web`](https://github.com/ayushrai-hub/RevenueRoles/tree/main/apps/web) |
 
 ## AI systems (owner-canonical product framing)

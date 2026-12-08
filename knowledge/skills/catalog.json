@@ -192,7 +192,7 @@
       "rows": [
         {
           "skill": "Shipping a public product",
-          "application": "[Shiksha-Mitra](/sites/projects-and-learning/shiksha-mitra) is live. [RevenueRoles](/sites/projects-and-learning/revenueroles) is public code. [AGENYRA](/sites/projects-and-learning/agenyra) and [The Open Framework](/sites/projects-and-learning/the-open-framework) are postponed prototypes."
+          "application": "[Shiksha-Mitra](/sites/projects-and-learning/shiksha-mitra), [RevenueRoles](/sites/projects-and-learning/revenueroles), [AGENYRA](/sites/projects-and-learning/agenyra), and [The Open Framework](/sites/projects-and-learning/the-open-framework) are public code or postponed prototypes. Live URLs are claimed only when a deploy answers."
         },
         {
           "skill": "Deterministic control around models",

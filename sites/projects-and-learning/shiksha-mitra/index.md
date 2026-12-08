@@ -1,8 +1,8 @@
 # Shiksha-Mitra
 
-A collaborative learning platform where peers share resources, acknowledge progress, and support each other's career and education journeys.
+A collaborative learning platform where peers share resources, acknowledge progress, and support each other's career and education journeys. Public code; the former Vercel deploy is not claimed live while it returns errors.
 
-Status: Live
+Status: Public code
 
 HTML page: https://life.ayushrai.site/sites/projects-and-learning/shiksha-mitra
 
@@ -16,11 +16,11 @@ Personal growth is often solitary. People looking for a growth companion, rather
 
 ## What I built
 
-A live marketing and app surface on Vercel, with a public GitHub repository: React and Vite TypeScript frontend, landing sections, and dashboard feature UIs.
+A public GitHub repository: React and Vite TypeScript frontend, landing sections, and dashboard feature UIs. A prior Vercel deploy is not claimed live while it fails.
 
 ## Approach
 
-The product frames paired accountability (Mitra) so two people share check-ins, goals, a journal, and shared tasks. Backend pairing infrastructure is not claimed here beyond what the repository and live site show.
+The product frames paired accountability (Mitra) so two people share check-ins, goals, a journal, and shared tasks. Backend pairing infrastructure is not claimed here beyond what the repository shows.
 
 ## How it works
 
@@ -32,11 +32,11 @@ Product framing and the public frontend.
 
 ## What I learned
 
-A growth companion is a relationship, not a feed. I do not publish user counts or pairing metrics.
+A growth companion is a relationship, not a feed. I do not publish user counts or pairing metrics. A broken deploy is not a live product.
 
 ## What I plan to improve
 
-Keep claims inside what the live site and repository show.
+Add a live URL here only when a public deploy is confirmed open again.
 
 ## Stack
 
@@ -47,5 +47,4 @@ Keep claims inside what the live site and repository show.
 
 ## Links
 
-- [Live site](https://shiksha-mitra.vercel.app/)
 - [GitHub](https://github.com/ayushrai-hub/Shiksha-Mitra)

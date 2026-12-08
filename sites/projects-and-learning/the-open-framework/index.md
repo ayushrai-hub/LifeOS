@@ -16,7 +16,7 @@ Civil-society coordination often lacks a shared digital surface. This work explo
 
 ## What I built
 
-A public front-end demo build and repository. A longer write-up lives on ayushrai.site. Further work is postponed.
+A public repository for an early front-end prototype. A longer write-up lives on ayushrai.site. Further work is postponed. No working public deploy is claimed while prior hosts fail.
 
 ## Approach
 
@@ -40,6 +40,5 @@ Resume only when the demo is ready to be an active product again.
 
 ## Links
 
-- [Prototype](https://the-open-frameworks.vercel.app/)
 - [GitHub](https://github.com/ayushrai-hub/the-open-framework)
 - [Write-up](https://www.ayushrai.site/work/the-open-framework)
