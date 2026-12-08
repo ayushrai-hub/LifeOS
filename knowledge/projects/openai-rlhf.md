@@ -77,7 +77,7 @@ Flagship evaluation engineering project. Repository name includes “RLHF”; tr
 
 ## Contains
 
-- 1400+ evaluation files
+- Large evaluation corpus in the repository (exact file counts belong in the repo, not as marketing claims here)
 - Automated test suites
 - Preference comparison tasks
 - Evaluation infrastructure

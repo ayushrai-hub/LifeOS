@@ -99,3 +99,5 @@ temp/
 tmp/
 venv/
 AGENTS.md
+
+.env*

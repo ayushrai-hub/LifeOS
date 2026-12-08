@@ -677,13 +677,66 @@ samp {
   margin: 0;
 }
 
+/* Loom walkthrough (portfolio case studies) */
+.loom {
+  margin: var(--space-4) 0;
+}
+
+.loom-frame {
+  position: relative;
+  width: 100%;
+  aspect-ratio: 16 / 9;
+  background: var(--color-border);
+}
+
+.loom-frame iframe {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  border: 0;
+}
+
+.loom figcaption {
+  margin-top: var(--space-1);
+  font-size: var(--text-small);
+  color: var(--color-text-muted);
+}
+
+.loom-pending {
+  margin: 0 0 var(--space-3);
+}
+
+.stack-list {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.35rem 0.9rem;
+  list-style: none;
+  padding-left: 0;
+  margin: 0 0 var(--space-3);
+  font-size: var(--text-small);
+}
+
+.stack-list li {
+  margin: 0;
+}
+
+.skills-table tr > :last-child {
+  white-space: normal;
+}
+
 /* Phones: table rows become a title line plus one compact meta line */
 @media (max-width: 560px) {
   .reading-table,
   .reading-table tbody,
   .reading-table tr,
   .reading-table th,
-  .reading-table td {
+  .reading-table td,
+  .skills-table,
+  .skills-table tbody,
+  .skills-table tr,
+  .skills-table th,
+  .skills-table td {
     display: block;
   }
 

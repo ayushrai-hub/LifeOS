@@ -426,7 +426,7 @@ ${legend}
       <p>Metrics appear only where the linked page can back them. A public repository means the code is public, not that the product is finished.</p>
     </section>
 
-    <p class="foot"><a href="/">Home</a> · <a href="/about">About</a> · <a href="/sites/projects">Projects</a> · <a href="/sites/products">Products</a> · <a href="/sites/career">Career</a></p>`;
+    <p class="foot"><a href="/">Home</a> · <a href="/about">About</a> · <a href="/sites/projects-and-learning">Projects &amp; Learning</a> · <a href="/sites/projects">Projects</a> · <a href="/sites/products">Products</a> · <a href="/sites/career">Career</a></p>`;
 
   return shell({
     title: "Work; Ayush Rai",

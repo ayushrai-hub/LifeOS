@@ -2,7 +2,7 @@
 title: Ayush Rai
 description: Indie Builder (Engineer) shipping products, services, then AI Engineer designing and shipping production LLM applications, RAG systems, and evaluation pipelines.
 canonical: https://life.ayushrai.site/index.md
-last-updated: 2026-11-19
+last-updated: 2026-12-08
 ---
 
 # Ayush Rai
@@ -29,6 +29,9 @@ Use this page when you need public facts about Ayush Rai: his roles, projects, p
 - [About](https://life.ayushrai.site/about/)
 - [Contact](https://life.ayushrai.site/sites/contact/)
 - [Privacy](https://life.ayushrai.site/privacy/)
+- [Skills (markdown)](https://life.ayushrai.site/sites/skills/index.md)
+- [Learning](https://life.ayushrai.site/sites/learning/)
+- [Projects & Learning](https://life.ayushrai.site/sites/projects-and-learning/)
 - [Projects](https://life.ayushrai.site/sites/projects/)
 - [Products](https://life.ayushrai.site/sites/products/)
 - [GitHub](https://github.com/ayushrai-hub)
@@ -45,12 +48,12 @@ Use this page when you need public facts about Ayush Rai: his roles, projects, p
 
 ## Latest work
 
-- RevenueRoles: technical revenue job intelligence and job board
+- Massify: The Dream Protocol RevenueOS: conversion-first GTM intelligence and outbound engineering
+- GTM-Strato: ICP Finder: paste a company site, get a draft Ideal Customer Profile you can check
+- Revenue Intelligence Engine: synthetic-data revenue intelligence prototype, not production-grade
+- RevenueRoles: technical revenue job intelligence; public repository
 - RLHF-tasks: coding-agent evaluation toolchain (Harbor / Terminus)
 - security-audit: read-only cross-platform host audit toolkit
-- amex: deterministic P&L scoring for 500k cardmembers
-- OpenAI-RLHF: coding-eval task archive (not an RLHF trainer)
-- IAS-system: OCR → SOP → score audit pipeline
 
 ## Contact
 

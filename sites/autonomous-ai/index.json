@@ -1,0 +1,71 @@
+{
+  "id": "autonomous-ai.page",
+  "title": "Autonomous AI",
+  "updated": "2026-12-08",
+  "html": "https://life.ayushrai.site/sites/autonomous-ai",
+  "markdown": "https://life.ayushrai.site/sites/autonomous-ai/index.md",
+  "json": "https://life.ayushrai.site/sites/autonomous-ai/index.json",
+  "agent_readable": true,
+  "intro": "Notes on autonomous agentic systems I am building and running. This is current work, not a shipped product. The question is practical: how an agent loops on a task, what a harness must hold steady, and how small language models behave when the loop is real. Related case studies live under Projects and Learning when something becomes public.",
+  "workingOn": "I am working with Grokbot and the Grokbot harness, building harnesses with Hermes Agent, and running OpenClaw. Retrieval is agentic: the systems fetch sources, then work on themselves and on bounded use cases, while I run and study small language models alongside them.",
+  "statusNote": "No public deployment, user counts, or benchmark scores are claimed here. When a system is public, it will get a case study under Projects and Learning.",
+  "agentNote": "These notes are public. Agents may read or scrape them. Prefer the markdown twin, then the JSON. Do not invent deployments or scores.",
+  "resources": [
+    {
+      "title": "Grok Bot",
+      "href": "https://grok.com/",
+      "note": "xAI Grok Bot runtime. I use it with a harness rather than as a chat window only."
+    },
+    {
+      "title": "Hermes Agent",
+      "href": "https://hermes-agent.nousresearch.com/",
+      "note": "Nous Research agent runtime. I am building harnesses on top of it."
+    },
+    {
+      "title": "Hermes Agent and Grok Bot",
+      "href": "https://hermes-agent.nousresearch.com/compare/grok-bot",
+      "note": "Public comparison of the two runtimes I am using together."
+    },
+    {
+      "title": "OpenClaw",
+      "href": "https://openclaw.ai/",
+      "note": "Open-source autonomous assistant (also written OpenCLaw). Local and chat-app agent loops."
+    },
+    {
+      "title": "OpenClaw source",
+      "href": "https://github.com/openclaw/openclaw",
+      "note": "Repository for the OpenClaw runtime."
+    },
+    {
+      "title": "Ollama",
+      "href": "https://ollama.com/",
+      "note": "Local small-model runner. Also used in MailU."
+    }
+  ],
+  "related": [
+    {
+      "id": "adaptive-rag",
+      "title": "Adaptive RAG",
+      "summary": "Agentic retrieval-augmented generation with LangGraph: query rewriting, relevance grading, web-search fallback, and routing between retrieval, search, and plain reasoning.",
+      "href": "https://life.ayushrai.site/sites/projects-and-learning/adaptive-rag"
+    },
+    {
+      "id": "mailu",
+      "title": "MailU",
+      "summary": "Local email intelligence: Gmail API sync, zero-shot categorization, semantic search, and RAG chat over your own mail on a local model.",
+      "href": "https://life.ayushrai.site/sites/projects-and-learning/mailu"
+    },
+    {
+      "id": "rlhf-tasks",
+      "title": "RLHF-tasks",
+      "summary": "Coding-agent evaluation toolchain: Harbor and Terminus task systems, Dockerized oracles, and review CLIs.",
+      "href": "https://life.ayushrai.site/sites/projects-and-learning/rlhf-tasks"
+    },
+    {
+      "id": "openai-rlhf",
+      "title": "OpenAI-RLHF",
+      "summary": "An archive of coding-evaluation tasks with a task generator, test runner, and validation tooling. It is not an RLHF trainer.",
+      "href": "https://life.ayushrai.site/sites/projects-and-learning/openai-rlhf"
+    }
+  ]
+}

@@ -1,0 +1,221 @@
+{
+  "id": "skills.catalog",
+  "title": "Skills",
+  "updated": "2026-12-08",
+  "html": "https://life.ayushrai.site/sites/skills",
+  "markdown": "https://life.ayushrai.site/sites/skills/index.md",
+  "json": "https://life.ayushrai.site/sites/skills/index.json",
+  "agent_readable": true,
+  "intro": "What I use shows up next to the public work that proves it. Case studies live on [Projects and Learning](/sites/projects-and-learning). Agent experiments live on [Autonomous AI](/sites/autonomous-ai). Skill names link to official docs when I have verified the URL.",
+  "domains": [
+    {
+      "id": "ai-ml",
+      "label": "AI and Machine Learning",
+      "rows": [
+        {
+          "skill": "Python",
+          "docs": "https://docs.python.org/3/",
+          "application": "Most of the public engineering work, including [Adaptive RAG](/sites/projects-and-learning/adaptive-rag), [MailU](/sites/projects-and-learning/mailu), [GTM-Strato](/sites/projects-and-learning/gtm-strato), and [Massify](/sites/projects-and-learning/massify)."
+        },
+        {
+          "skill": "LangGraph",
+          "docs": "https://docs.langchain.com/oss/python/langgraph/overview",
+          "application": "Query routing, rewrite, and relevance grading in [Adaptive RAG](/sites/projects-and-learning/adaptive-rag)."
+        },
+        {
+          "skill": "Local models (Ollama)",
+          "docs": "https://ollama.com/",
+          "application": "On-device mail RAG in [MailU](/sites/projects-and-learning/mailu). Small-model experiments are noted on [Autonomous AI](/sites/autonomous-ai)."
+        }
+      ]
+    },
+    {
+      "id": "llms-agents",
+      "label": "LLMs and Agentic AI",
+      "rows": [
+        {
+          "skill": "RAG",
+          "docs": "https://arxiv.org/abs/2005.11401",
+          "application": "Retrieval, grading, and fallback in [Adaptive RAG](/sites/projects-and-learning/adaptive-rag); local mail search in [MailU](/sites/projects-and-learning/mailu)."
+        },
+        {
+          "skill": "Tool use and routing",
+          "docs": null,
+          "application": "Path choice among retrieval, search, and direct reasoning in [Adaptive RAG](/sites/projects-and-learning/adaptive-rag)."
+        },
+        {
+          "skill": "MCP",
+          "docs": "https://modelcontextprotocol.io/",
+          "application": "Product and docs MCP on this site ([LifeOS](https://github.com/ayushrai-hub/LifeOS)). See [Developers](/developers/)."
+        },
+        {
+          "skill": "Autonomous agent runtimes",
+          "docs": null,
+          "application": "Work in progress with [Grok Bot](https://grok.com/), [Hermes Agent](https://hermes-agent.nousresearch.com/), and [OpenClaw](https://openclaw.ai/). Notes on [Autonomous AI](/sites/autonomous-ai)."
+        }
+      ]
+    },
+    {
+      "id": "rl-eval",
+      "label": "Reinforcement Learning and Model Evaluation",
+      "rows": [
+        {
+          "skill": "Coding-agent evaluation",
+          "docs": null,
+          "application": "Harbor and Terminus task systems, Dockerized oracles, and review CLIs in [RLHF-tasks](/sites/projects-and-learning/rlhf-tasks)."
+        },
+        {
+          "skill": "Evaluation corpora",
+          "docs": null,
+          "application": "Task archive, generator, and runner in [OpenAI-RLHF](/sites/projects-and-learning/openai-rlhf). That repository is not an RLHF trainer."
+        },
+        {
+          "skill": "Explainable scoring rubrics",
+          "docs": null,
+          "application": "Local ICP scoring in [GTM-Strato](/sites/projects-and-learning/gtm-strato) and the 100-point ICP builder in [Massify](/sites/projects-and-learning/massify)."
+        }
+      ]
+    },
+    {
+      "id": "backend",
+      "label": "Backend and API Engineering",
+      "rows": [
+        {
+          "skill": "FastAPI",
+          "docs": "https://fastapi.tiangolo.com/",
+          "application": "HTTP surfaces for [Adaptive RAG](/sites/projects-and-learning/adaptive-rag) and the [GTM-Strato](/sites/projects-and-learning/gtm-strato) prototype."
+        },
+        {
+          "skill": "Python services",
+          "docs": "https://docs.python.org/3/",
+          "application": "Local server, CLI pipeline, and Vercel handler in [Massify](/sites/projects-and-learning/massify)."
+        },
+        {
+          "skill": "Node.js",
+          "docs": "https://nodejs.org/docs/latest/api/",
+          "application": "Edge middleware and `api/` handlers for [LifeOS](https://github.com/ayushrai-hub/LifeOS)."
+        }
+      ]
+    },
+    {
+      "id": "frontend",
+      "label": "Frontend Development",
+      "rows": [
+        {
+          "skill": "HTML and CSS",
+          "docs": "https://developer.mozilla.org/en-US/docs/Web",
+          "application": "This site: static pages, generated collections, and the homepage."
+        },
+        {
+          "skill": "React and TypeScript",
+          "docs": "https://react.dev/",
+          "application": "Public frontend for [Shiksha-Mitra](/sites/projects-and-learning/shiksha-mitra). TypeScript docs: [typescriptlang.org](https://www.typescriptlang.org/)."
+        },
+        {
+          "skill": "Vite and Tailwind CSS",
+          "docs": "https://vitejs.dev/",
+          "application": "Shiksha-Mitra app surface. Tailwind: [docs](https://tailwindcss.com/docs). Case study: [Shiksha-Mitra](/sites/projects-and-learning/shiksha-mitra)."
+        }
+      ]
+    },
+    {
+      "id": "cloud",
+      "label": "Cloud and Infrastructure",
+      "rows": [
+        {
+          "skill": "Docker",
+          "docs": "https://docs.docker.com/",
+          "application": "Oracle and task environments in [RLHF-tasks](/sites/projects-and-learning/rlhf-tasks)."
+        },
+        {
+          "skill": "Vercel",
+          "docs": "https://vercel.com/docs",
+          "application": "This site, [GTM-Strato](/sites/projects-and-learning/gtm-strato), and the serverless handler in [Massify](/sites/projects-and-learning/massify)."
+        },
+        {
+          "skill": "GitHub Actions",
+          "docs": "https://docs.github.com/en/actions",
+          "application": "Collection and QA checks in the [LifeOS](https://github.com/ayushrai-hub/LifeOS) repository."
+        }
+      ]
+    },
+    {
+      "id": "data",
+      "label": "Databases and Data Engineering",
+      "rows": [
+        {
+          "skill": "SQLite",
+          "docs": "https://sqlite.org/docs.html",
+          "application": "Local stores in [GTM-Strato](/sites/projects-and-learning/gtm-strato) and [Massify](/sites/projects-and-learning/massify)."
+        },
+        {
+          "skill": "Postgres-portable schema design",
+          "docs": "https://www.postgresql.org/docs/",
+          "application": "SQLite data engine written to move to Postgres in [Massify](/sites/projects-and-learning/massify). No public Postgres deployment is claimed."
+        },
+        {
+          "skill": "MongoDB",
+          "docs": "https://www.mongodb.com/docs/",
+          "application": "Memory store in [Adaptive RAG](/sites/projects-and-learning/adaptive-rag)."
+        },
+        {
+          "skill": "Qdrant",
+          "docs": "https://qdrant.tech/documentation/",
+          "application": "Vector search in [Adaptive RAG](/sites/projects-and-learning/adaptive-rag)."
+        },
+        {
+          "skill": "Entity resolution",
+          "docs": null,
+          "application": "Deduplication in [Massify](/sites/projects-and-learning/massify); people and company merge from a LinkedIn export in [SpiderWeb](/sites/projects-and-learning/spiderweb)."
+        }
+      ]
+    },
+    {
+      "id": "gtm",
+      "label": "GTM Engineering and Automation",
+      "rows": [
+        {
+          "skill": "ICP drafting and scoring",
+          "docs": null,
+          "application": "[GTM-Strato](/sites/projects-and-learning/gtm-strato) separates website facts from model guesses. [Massify](/sites/projects-and-learning/massify) adds a configurable 100-point ICP builder."
+        },
+        {
+          "skill": "Job-market classification",
+          "docs": null,
+          "application": "Technical revenue role taxonomy on [RevenueRoles](/sites/projects-and-learning/revenueroles)."
+        },
+        {
+          "skill": "Network import",
+          "docs": null,
+          "application": "LinkedIn data-export ingest and graph in [SpiderWeb](/sites/projects-and-learning/spiderweb)."
+        }
+      ]
+    },
+    {
+      "id": "product",
+      "label": "Product Development and Systems Design",
+      "rows": [
+        {
+          "skill": "Shipping a public product",
+          "docs": null,
+          "application": "[Shiksha-Mitra](/sites/projects-and-learning/shiksha-mitra) is live. [RevenueRoles](/sites/projects-and-learning/revenueroles) is public code. [AGENYRA](/sites/projects-and-learning/agenyra) and [The Open Framework](/sites/projects-and-learning/the-open-framework) are postponed prototypes."
+        },
+        {
+          "skill": "Deterministic control around models",
+          "docs": null,
+          "application": "Speech proposes a line; rules post it in [MedVoice](/sites/projects-and-learning/medvoice). Compliance veto in [Massify](/sites/projects-and-learning/massify); non-generative audit in [SoPia](/sites/projects-and-learning/sopia)."
+        },
+        {
+          "skill": "Public knowledge systems",
+          "docs": null,
+          "application": "This site ([Life of Ayush](/)) is generated from `knowledge/` in [LifeOS](https://github.com/ayushrai-hub/LifeOS)."
+        },
+        {
+          "skill": "Prototype civic tooling",
+          "docs": null,
+          "application": "Front-end prototype for [The Open Framework](/sites/projects-and-learning/the-open-framework), not live national infrastructure."
+        }
+      ]
+    }
+  ]
+}

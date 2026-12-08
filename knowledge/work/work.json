@@ -6,7 +6,7 @@
   "status": "published",
   "visibility": "public",
   "created": "2026-10-25",
-  "updated": "2026-10-25",
+  "updated": "2026-12-08",
   "author": "person.owner",
   "version": "1.0.0",
   "schema": "knowledge/work/README.md",
@@ -113,20 +113,83 @@
   ],
   "entries": [
     {
+      "id": "gtm-strato",
+      "title": "GTM-Strato",
+      "summary": "Paste a company website and get a draft Ideal Customer Profile you can check. Website facts stay separate from model guesses. This is a research starting point, not finished market research.",
+      "category": "gtm",
+      "status": "live",
+      "pow": "gtm",
+      "date": "2026-12",
+      "role": "Builder",
+      "href": "/sites/projects-and-learning/gtm-strato",
+      "links": [
+        { "label": "Prototype", "href": "https://gtm-strato.vercel.app/" },
+        { "label": "GitHub", "href": "https://github.com/ayushrai-hub/GTM-Strato" }
+      ],
+      "related": ["revenueroles", "massify", "gtm-engineering", "revenue-intelligence-engine"],
+      "featured": true
+    },
+    {
+      "id": "massify",
+      "title": "Massify",
+      "summary": "The Dream Protocol RevenueOS: a conversion-first GTM intelligence and outbound engineering platform with a 16-view web app, a configurable ICP scorer, and a compliance veto gate.",
+      "category": "gtm",
+      "status": "public-code",
+      "pow": "gtm",
+      "date": "2026-11",
+      "role": "Builder",
+      "href": "/sites/projects-and-learning/massify",
+      "links": [
+        { "label": "GitHub", "href": "https://github.com/ayushrai-hub/massify" }
+      ],
+      "related": ["gtm-strato", "revenueroles", "gtm-engineering", "spiderweb"]
+    },
+    {
+      "id": "spiderweb",
+      "title": "SpiderWeb",
+      "summary": "Turn a LinkedIn data-export ZIP into a searchable map of people, companies, roles, and conversations, with counts taken from the export rather than estimated.",
+      "category": "gtm",
+      "status": "public-code",
+      "pow": "gtm",
+      "date": "2026",
+      "role": "Builder",
+      "href": "/sites/projects-and-learning/spiderweb",
+      "links": [
+        { "label": "GitHub", "href": "https://github.com/ayushrai-hub/SpiderWeb" }
+      ],
+      "related": ["mailu", "massify", "gtm-engineering"]
+    },
+    {
       "id": "revenueroles",
       "title": "RevenueRoles",
-      "summary": "Job discovery for technical revenue roles such as GTM engineer, RevOps engineer, and forward deployed engineer, classified by the work a posting describes rather than by its title.",
+      "summary": "Job discovery for technical revenue roles such as GTM engineer, RevOps engineer, and forward deployed engineer, classified by the work a posting describes rather than by its title. Public repository; no live board claimed here.",
       "category": "products",
-      "status": "live",
+      "status": "public-code",
       "pow": "product-management",
       "date": "2026",
       "role": "Builder",
-      "href": "/sites/products/revenueroles",
+      "href": "/sites/projects-and-learning/revenueroles",
       "links": [
-        { "label": "Live site", "href": "https://revenueroles.in/" },
-        { "label": "GitHub", "href": "https://github.com/ayushrai-hub/RevenueRoles" }
+        { "label": "GitHub", "href": "https://github.com/ayushrai-hub/RevenueRoles" },
+        { "label": "Product page", "href": "/sites/products/revenueroles" }
       ],
-      "related": ["gtm-engineering"],
+      "related": ["gtm-engineering", "massify", "gtm-strato"],
+      "featured": true
+    },
+    {
+      "id": "revenue-intelligence-engine",
+      "title": "Revenue Intelligence Engine",
+      "summary": "Public prototype for revenue intelligence workflows on synthetic data. Not production-grade.",
+      "category": "gtm",
+      "status": "synthetic-demo",
+      "pow": "gtm",
+      "date": "2026",
+      "role": "Builder",
+      "href": "/sites/projects-and-learning/revenue-intelligence-engine",
+      "links": [
+        { "label": "GitHub", "href": "https://github.com/ayushrai-hub/REVENUE-INTELLIGENCE-ENGINE" }
+      ],
+      "related": ["massify", "gtm-strato", "revenueroles"],
       "featured": true
     },
     {
@@ -146,30 +209,31 @@
     {
       "id": "the-open-framework",
       "title": "The Open Framework",
-      "summary": "An early digital public infrastructure concept for civil-society coordination, published as a front-end prototype rather than as live national infrastructure.",
+      "summary": "An early digital public infrastructure concept for civil-society coordination, published as a front-end prototype rather than as live national infrastructure. Active work is postponed.",
       "category": "products",
-      "status": "live",
+      "status": "public-code",
       "pow": "founding-engineer",
       "date": "2025",
-      "href": "https://www.ayushrai.site/work/the-open-framework",
+      "href": "/sites/projects-and-learning/the-open-framework",
       "links": [
         { "label": "Prototype", "href": "https://the-open-frameworks.vercel.app/" },
-        { "label": "GitHub", "href": "https://github.com/ayushrai-hub/the-open-framework" }
+        { "label": "GitHub", "href": "https://github.com/ayushrai-hub/the-open-framework" },
+        { "label": "Write-up", "href": "https://www.ayushrai.site/work/the-open-framework" }
       ],
       "related": ["public-policy"]
     },
     {
       "id": "agenyra",
       "title": "AGENYRA",
-      "summary": "A distribution layer for AI products, starting with structured representation and builder onboarding, with discovery and placement still at earlier stages.",
+      "summary": "A distribution layer for AI products, starting with structured representation and builder onboarding. Active work is postponed.",
       "category": "products",
-      "status": "live",
+      "status": "public-code",
       "pow": "founding-engineer",
       "date": "2026",
-      "href": "https://www.ayushrai.site/work/agenyra",
+      "href": "/sites/projects-and-learning/agenyra",
       "links": [
-        { "label": "Live site", "href": "https://agenyra.space/" },
-        { "label": "GitHub", "href": "https://github.com/ayushrai-hub/AGENYRA_product" }
+        { "label": "GitHub", "href": "https://github.com/ayushrai-hub/AGENYRA_product" },
+        { "label": "Write-up", "href": "https://www.ayushrai.site/work/agenyra" }
       ]
     },
     {
@@ -180,9 +244,10 @@
       "status": "public-code",
       "pow": "founding-engineer",
       "date": "2026",
-      "href": "https://www.ayushrai.site/work/medvoice",
+      "href": "/sites/projects-and-learning/medvoice",
       "links": [
-        { "label": "GitHub", "href": "https://github.com/ayushrai-hub/MedVoiceERP" }
+        { "label": "GitHub", "href": "https://github.com/ayushrai-hub/MedVoiceERP" },
+        { "label": "Write-up", "href": "https://www.ayushrai.site/work/medvoice" }
       ]
     },
     {
@@ -237,7 +302,7 @@
       "status": "live",
       "pow": "gtm",
       "date": "2026",
-      "related": ["revenueroles", "mailu"],
+      "related": ["revenueroles", "mailu", "gtm-strato", "massify", "spiderweb"],
       "featured": true
     },
     {

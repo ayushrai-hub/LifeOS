@@ -59,7 +59,7 @@ Need structured corpora to evaluate LLM-generated code with tests and compare co
 
 ## Portfolio worthiness
 - **Verdict:** showcase
-- **Why:** Flagship evaluation engineering project (owner-canonical): 1400+ eval files, task generator, test runner, JSONL exporter, validation tooling.
+- **Why:** Flagship evaluation engineering project (owner-canonical): evaluation corpus, task generator, test runner, JSONL exporter, validation tooling. Exact file counts belong in the repository, not as marketing claims.
 - **Weaknesses / do-not-claim:** Name can mislead (not an RLHF training pipeline); maturity of individual tasks varies.
 
 ## Status

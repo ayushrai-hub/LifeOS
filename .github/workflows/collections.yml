@@ -6,19 +6,43 @@ on:
       - "knowledge/work/work.json"
       - "knowledge/books/books.json"
       - "knowledge/influences/people.json"
+      - "knowledge/portfolio/entries.json"
+      - "knowledge/conferences/entries.json"
+      - "knowledge/skills/catalog.json"
+      - "knowledge/autonomous-ai/page.json"
       - "scripts/build-collections.js"
+      - "scripts/build-portfolio.js"
+      - "scripts/build-conferences.js"
+      - "scripts/build-skills.js"
+      - "scripts/build-autonomous-ai.js"
       - "sites/work/index.html"
       - "sites/books/index.html"
       - "sites/influences/index.html"
+      - "sites/projects-and-learning/**"
+      - "sites/conferences/**"
+      - "sites/skills/**"
+      - "sites/autonomous-ai/**"
   pull_request:
     paths:
       - "knowledge/work/work.json"
       - "knowledge/books/books.json"
       - "knowledge/influences/people.json"
+      - "knowledge/portfolio/entries.json"
+      - "knowledge/conferences/entries.json"
+      - "knowledge/skills/catalog.json"
+      - "knowledge/autonomous-ai/page.json"
       - "scripts/build-collections.js"
+      - "scripts/build-portfolio.js"
+      - "scripts/build-conferences.js"
+      - "scripts/build-skills.js"
+      - "scripts/build-autonomous-ai.js"
       - "sites/work/index.html"
       - "sites/books/index.html"
       - "sites/influences/index.html"
+      - "sites/projects-and-learning/**"
+      - "sites/conferences/**"
+      - "sites/skills/**"
+      - "sites/autonomous-ai/**"
 
 jobs:
   check:
@@ -29,4 +53,4 @@ jobs:
         with:
           node-version: 20
       - name: Validate data and confirm generated pages are current
-        run: node scripts/build-collections.js --check
+        run: npm run check:collections

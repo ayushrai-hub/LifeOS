@@ -479,6 +479,10 @@ function learningFrontmatterDate(md) {
 const DOOR_LABELS = {
   ai: "AI",
   "open-source": "open source",
+  "projects-and-learning": "Projects & Learning",
+  conferences: "Conferences",
+  skills: "Skills",
+  "autonomous-ai": "Autonomous AI",
 };
 
 function renderHtml(home) {
@@ -780,6 +784,9 @@ Use this page when you need public facts about Ayush Rai: his roles, projects, p
 - [About](https://life.ayushrai.site/about/)
 - [Contact](https://life.ayushrai.site/sites/contact/)
 - [Privacy](https://life.ayushrai.site/privacy/)
+- [Skills (markdown)](https://life.ayushrai.site/sites/skills/index.md)
+- [Learning](https://life.ayushrai.site/sites/learning/)
+- [Projects & Learning](https://life.ayushrai.site/sites/projects-and-learning/)
 - [Projects](https://life.ayushrai.site/sites/projects/)
 - [Products](https://life.ayushrai.site/sites/products/)
 - [GitHub](https://github.com/ayushrai-hub)

@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-19",
+  "generated_at": "2026-12-08",
   "name": "Ayush Rai",
   "tagline": "Indie Builder (Engineer) shipping products, services, then AI Engineer designing and shipping production LLM applications, RAG systems, and evaluation pipelines.",
   "seo_title": "Ayush Rai; life.ayushrai.site personal website",
@@ -10,10 +10,13 @@
   "doors": {
     "about": "/about",
     "work": "/sites/work",
+    "conferences": "/sites/conferences",
     "interests": "/sites/interests",
+    "projects-and-learning": "/sites/projects-and-learning",
     "projects": "/sites/projects",
     "engineering": "/sites/engineering",
     "ai": "/sites/ai",
+    "skills": "/sites/skills",
     "research": "/sites/research",
     "writing": "/sites/writing",
     "learning": "/sites/learning",
@@ -45,9 +48,12 @@
   "doors_nav": [
     "about",
     "work",
+    "conferences",
+    "projects-and-learning",
     "projects",
     "engineering",
     "ai",
+    "skills",
     "learning",
     "currently-reading",
     "research",
@@ -116,12 +122,36 @@
   ],
   "latest_work": [
     {
+      "title": "Massify",
+      "date": "2026-12-08",
+      "summary": "The Dream Protocol RevenueOS: conversion-first GTM intelligence and outbound engineering",
+      "href": "/sites/projects-and-learning/massify",
+      "kind": "pin",
+      "external": false
+    },
+    {
+      "title": "GTM-Strato",
+      "date": "2026-12-08",
+      "summary": "ICP Finder: paste a company site, get a draft Ideal Customer Profile you can check",
+      "href": "/sites/projects-and-learning/gtm-strato",
+      "kind": "pin",
+      "external": false
+    },
+    {
+      "title": "Revenue Intelligence Engine",
+      "date": "2026-12-08",
+      "summary": "synthetic-data revenue intelligence prototype, not production-grade",
+      "href": "/sites/projects-and-learning/revenue-intelligence-engine",
+      "kind": "pin",
+      "external": false
+    },
+    {
       "title": "RevenueRoles",
       "date": "2026-07-24",
-      "summary": "technical revenue job intelligence and job board",
-      "href": "https://revenueroles.in/",
+      "summary": "technical revenue job intelligence; public repository",
+      "href": "/sites/projects-and-learning/revenueroles",
       "kind": "pin",
-      "external": true
+      "external": false
     },
     {
       "title": "RLHF-tasks",
@@ -138,36 +168,12 @@
       "href": "https://github.com/ayushrai-hub/security-audit",
       "kind": "repository",
       "external": true
-    },
-    {
-      "title": "amex",
-      "date": "2026-07-06",
-      "summary": "deterministic P&L scoring for 500k cardmembers",
-      "href": "https://github.com/ayushrai-hub/amex",
-      "kind": "repository",
-      "external": true
-    },
-    {
-      "title": "OpenAI-RLHF",
-      "date": "2026-06-25",
-      "summary": "coding-eval task archive (not an RLHF trainer)",
-      "href": "https://github.com/ayushrai-hub/OpenAI-RLHF",
-      "kind": "repository",
-      "external": true
-    },
-    {
-      "title": "IAS-system",
-      "date": "2026-05-10",
-      "summary": "OCR → SOP → score audit pipeline",
-      "href": "https://github.com/ayushrai-hub/IAS-system",
-      "kind": "repository",
-      "external": true
     }
   ],
   "recently_updated": [
     {
       "title": "Work",
-      "date": "2026-10-25",
+      "date": "2026-12-08",
       "summary": "Proof of work by role and by project, each linked to its evidence.",
       "href": "/sites/work"
     },

@@ -29,9 +29,12 @@ intro:
 doors_nav:
   - about
   - work
+  - conferences
+  - projects-and-learning
   - projects
   - engineering
   - ai
+  - skills
   - learning
   - currently-reading
   - research
@@ -55,10 +58,13 @@ doors_nav:
 doors:
   about: "/about"
   work: "/sites/work"
+  conferences: "/sites/conferences"
   interests: "/sites/interests"
+  projects-and-learning: "/sites/projects-and-learning"
   projects: "/sites/projects"
   engineering: "/sites/engineering"
   ai: "/sites/ai"
+  skills: "/sites/skills"
   research: "/sites/research"
   writing: "/sites/writing"
   learning: "/sites/learning"
@@ -106,11 +112,26 @@ limits:
 
 # Pinned at the top of Latest Work (before GitHub showcase ingest).
 latest_work_pins:
+  - title: Massify
+    date: "2026-12-08"
+    summary: "The Dream Protocol RevenueOS: conversion-first GTM intelligence and outbound engineering"
+    href: "/sites/projects-and-learning/massify"
+    external: false
+  - title: GTM-Strato
+    date: "2026-12-08"
+    summary: "ICP Finder: paste a company site, get a draft Ideal Customer Profile you can check"
+    href: "/sites/projects-and-learning/gtm-strato"
+    external: false
+  - title: Revenue Intelligence Engine
+    date: "2026-12-08"
+    summary: "synthetic-data revenue intelligence prototype, not production-grade"
+    href: "/sites/projects-and-learning/revenue-intelligence-engine"
+    external: false
   - title: RevenueRoles
     date: "2026-07-24"
-    summary: "technical revenue job intelligence and job board"
-    href: "https://revenueroles.in/"
-    external: true
+    summary: "technical revenue job intelligence; public repository"
+    href: "/sites/projects-and-learning/revenueroles"
+    external: false
 
 focus_blurbs:
   - match: "AI coding-agent evaluation"

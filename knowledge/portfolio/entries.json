@@ -1,0 +1,521 @@
+{
+  "id": "portfolio.index",
+  "type": "portfolio_index",
+  "title": "Projects & Learning",
+  "slug": "projects-and-learning",
+  "status": "published",
+  "visibility": "public",
+  "created": "2026-12-08",
+  "updated": "2026-12-08",
+  "author": "person.owner",
+  "version": "1.0.0",
+  "schema": "knowledge/portfolio/README.md",
+  "intro": "What I build and what I am learning, written so a reader can follow the path: context, problem, approach, implementation, outcome, limits, and what comes next. Each case study is the authoritative page for that work. Other pages link here instead of repeating the same story. Intro and walkthrough videos sit on the same pages when I have recorded them.",
+  "introLoom": null,
+  "kinds": [
+    {
+      "id": "product",
+      "label": "Products",
+      "description": "Things people can use, or will be able to."
+    },
+    {
+      "id": "project",
+      "label": "Projects",
+      "description": "Engineering systems with a public repository or write-up."
+    },
+    {
+      "id": "experiment",
+      "label": "Experiments",
+      "description": "Bounded trials. The status says how far they got."
+    },
+    {
+      "id": "ongoing",
+      "label": "Ongoing work",
+      "description": "Long-running work that is not public yet."
+    }
+  ],
+  "statuses": {
+    "live": "A public URL serves it today.",
+    "public-code": "Code is in a public repository. No hosted deployment is claimed.",
+    "synthetic-demo": "Runs end to end on fictional data.",
+    "completed": "Finished. The page says what was produced and what was not.",
+    "in-progress": "Not finished and not public yet."
+  },
+  "entries": [
+    {
+      "id": "gtm-strato",
+      "kind": "product",
+      "title": "GTM-Strato",
+      "summary": "Paste a company website and get a draft Ideal Customer Profile you can check. Website facts stay separate from model guesses. This is a research starting point, not finished market research.",
+      "status": "live",
+      "date": "2026-12",
+      "role": "Builder",
+      "featured": true,
+      "loom": {
+        "url": "https://www.loom.com/embed/285ed7d8d59f4e27af8e116131dad4d5",
+        "caption": "Walkthrough: paste a public URL, then facts versus hypotheses, ICP segments, and scores"
+      },
+      "problem": "GTM teams need an Ideal Customer Profile quickly. Doing that by hand from a website is slow, and AI tools often mix what the site said with what the model invented.",
+      "built": "A public ICP Finder prototype. The Vercel app is FastAPI (HTML plus /api/analyze). Locally there is a Streamlit workspace. It reads up to five public pages, drafts three ICP segments with personas and prospecting filters, and scores those segments with a local Python rubric.",
+      "approach": "Keep website facts, model hypotheses, and scores in separate labels. Scores come from a local rubric, not from another opaque model score. Only public http and https URLs are fetched. robots.txt is respected. Fetched pages are HTML only; JavaScript is not executed. This is a prototype, not verified market research.",
+      "howItWorks": "You paste a public https URL. The app rejects private and loopback hosts, fetches up to five HTML pages with timeouts and size limits, then calls the NVIDIA Build API to draft a company profile, three ICP segments, personas, and prospecting filters for Apollo, LinkedIn Sales Navigator, and Clay. A local scorer rates evidence, problem fit, triggers, reach, and commercial signals. Local Streamlit runs can save reports in SQLite. Output is a draft to check before changing targeting or spend.",
+      "contributions": "Product definition, URL safety, website fetch, NVIDIA drafting path, local scoring, FastAPI deploy on Vercel, Streamlit workspace, and the public repository.",
+      "learned": "The useful split is facts versus guesses. A score that cannot be explained is not a GTM tool.",
+      "next": "Keep the public page aligned with the repository. Treat every run as a starting point, not as finished research.",
+      "stack": ["Python", "FastAPI", "Streamlit", "SQLite", "NVIDIA Build API"],
+      "links": [
+        { "label": "Prototype", "href": "https://gtm-strato.vercel.app/" },
+        { "label": "GitHub", "href": "https://github.com/ayushrai-hub/GTM-Strato" }
+      ],
+      "related": ["revenueroles", "massify"]
+    },
+    {
+      "id": "massify",
+      "kind": "product",
+      "title": "Massify",
+      "summary": "RevenueOS for The Dream Protocol: ingest companies and contacts, score Ideal Customer Profiles with an explainable rubric, and put a compliance veto in front of outbound. Public code; no hosted URL claimed here.",
+      "status": "public-code",
+      "date": "2026-11",
+      "role": "Builder",
+      "featured": true,
+      "problem": "GTM work splits across spreadsheets, enrichment tools, email templates, and analytics. Lists get duplicated, ICP scores are hard to explain, and outbound can ship without a deliverability check.",
+      "built": "A full-stack RevenueOS for The Dream Protocol. The public repository is Python with a SQLite data engine that is written to be Postgres-portable. It has modular public data-source adapters (16 sources in the registry), Google Sheets, Grok-Sheet, CSV, and native XLSX ingestion with staging review, a configurable 100-point ICP builder, structured company research briefs, a 12-category template library, Agent 7 compliance circuit breakers, idempotent webhook analytics, and a 16-view Linear and Attio-inspired web application.",
+      "approach": "Keep the data engine deterministic. Ingest through a staging review rather than writing straight into production tables. Score ICP with a configurable rubric. Put a compliance veto in front of send. Ship a local web app, an idempotent CLI pipeline, and a Vercel serverless handler from the same repository.",
+      "howItWorks": "Locally, python3 -m src.server --port 8765 --init serves Overview, Market Intelligence, ICP Builder, Companies, Contacts, Data Sources, Enrichment, Signals, Campaigns, Templates, Inbox Intelligence, Meetings, Analytics, AI Agents, Integrations, and Settings. python3 -m src.pipeline --run-all runs the CLI and static exports. Tests live under tests/. The module map covers the database schema, source adapters, entity resolution, Sheets ingestion, ICP scoring, research briefs, campaign templates, Agent 7 compliance, reply classification, and conversion analytics. This page does not claim a public hosted URL.",
+      "contributions": "Product definition, the data engine, adapters, ingestion, ICP scoring, research and campaign modules, the 16-view web app, the Vercel handler, and the public repository.",
+      "learned": "A GTM system is useful when ingest, scoring, research, send, and analytics share one record of companies and contacts. A veto gate that can stop a send is more honest than a dashboard that only reports after the fact.",
+      "next": "Keep the public case study aligned with the repository. Add a live URL here only when one exists.",
+      "stack": ["Python", "SQLite", "Postgres-portable schema", "Vercel", "Google Sheets", "CSV", "XLSX"],
+      "links": [
+        { "label": "GitHub", "href": "https://github.com/ayushrai-hub/massify" }
+      ],
+      "related": ["gtm-strato", "revenueroles", "revenue-intelligence-engine"]
+    },
+    {
+      "id": "revenue-intelligence-engine",
+      "kind": "experiment",
+      "title": "Revenue Intelligence Engine",
+      "summary": "A public prototype for revenue intelligence workflows on synthetic data. Not a production system.",
+      "status": "synthetic-demo",
+      "date": "2026",
+      "role": "Builder",
+      "featured": true,
+      "problem": "Revenue tooling demos often hide whether the pipeline ran on real accounts or on invented ones.",
+      "built": "A public repository that runs a synthetic revenue-intelligence workflow and shows it on a dashboard. Treat the demo as fiction-backed, not as production-grade analytics.",
+      "approach": "Keep the evidence label honest: synthetic data end to end. Do not present the demo as live customer intelligence.",
+      "contributions": "Prototype workflow, dashboard surface, and the public repository.",
+      "learned": "Synthetic demos are useful when the label is visible. They are misleading when they read like production.",
+      "next": "Keep the case study aligned with the repository. Do not claim production readiness.",
+      "stack": ["Python"],
+      "links": [
+        { "label": "GitHub", "href": "https://github.com/ayushrai-hub/REVENUE-INTELLIGENCE-ENGINE" }
+      ],
+      "related": ["massify", "gtm-strato", "revenueroles"]
+    },
+    {
+      "id": "revenueroles",
+      "kind": "product",
+      "title": "RevenueRoles",
+      "summary": "Job discovery for technical revenue roles such as GTM engineer, RevOps engineer, and forward deployed engineer, classified by the work a posting describes rather than by its title.",
+      "status": "public-code",
+      "date": "2026",
+      "role": "Builder",
+      "featured": true,
+      "canonical": "/sites/products/revenueroles",
+      "problem": "Technical revenue roles are mislabeled or late on general job boards. Candidates and hiring teams hunting GTM Engineer, FDE, RevOps, and related titles need a taxonomy built around the work, not the generic sales-ops label.",
+      "built": "A public monorepo with a web app under apps/web. A dedicated job-board domain is planned; this page does not claim that domain is live.",
+      "approach": "Start from the posting text rather than from job titles, then group roles by the work they describe. This is a specialized discovery layer, not a general-purpose board. Indexed-role counts and salary figures are not published here.",
+      "howItWorks": "The repository classifies postings against a technical-revenue taxonomy. Treat the code as the evidence until a public board URL is confirmed.",
+      "contributions": "Product definition, taxonomy, and the public web app in the monorepo.",
+      "learned": "Specialized boards only help if the classification is honest about the work.",
+      "next": "Add a live URL here only when the public board is confirmed open.",
+      "stack": ["TypeScript", "web app in a monorepo"],
+      "links": [
+        { "label": "GitHub", "href": "https://github.com/ayushrai-hub/RevenueRoles" }
+      ],
+      "related": ["mailu", "gtm-strato", "massify"]
+    },
+    {
+      "id": "shiksha-mitra",
+      "kind": "product",
+      "title": "Shiksha-Mitra",
+      "summary": "A collaborative learning platform where peers share resources, acknowledge progress, and support each other's career and education journeys.",
+      "status": "live",
+      "date": "2024",
+      "role": "Builder",
+      "featured": true,
+      "canonical": "/sites/products/shiksha-mitra",
+      "problem": "Personal growth is often solitary. People looking for a growth companion, rather than a casual chat app, need a way to share check-ins, goals, and support with a paired counterpart.",
+      "built": "A live marketing and app surface on Vercel, with a public GitHub repository: React and Vite TypeScript frontend, landing sections, and dashboard feature UIs.",
+      "approach": "The product frames paired accountability (Mitra) so two people share check-ins, goals, a journal, and shared tasks. Backend pairing infrastructure is not claimed here beyond what the repository and live site show.",
+      "howItWorks": "The public surface is a TypeScript frontend. Pairing, check-ins, and shared tasks are described in the product notes; this page does not invent a backend architecture that is not in the repository.",
+      "contributions": "Product framing and the public frontend.",
+      "learned": "A growth companion is a relationship, not a feed. I do not publish user counts or pairing metrics.",
+      "next": "Keep claims inside what the live site and repository show.",
+      "stack": ["React", "TypeScript", "Vite", "Tailwind CSS"],
+      "links": [
+        { "label": "Live site", "href": "https://shiksha-mitra.vercel.app/" },
+        { "label": "GitHub", "href": "https://github.com/ayushrai-hub/Shiksha-Mitra" }
+      ],
+      "related": ["my-learning"]
+    },
+    {
+      "id": "the-open-framework",
+      "kind": "product",
+      "title": "The Open Framework",
+      "summary": "An early digital public infrastructure concept for civil-society coordination, published as a front-end prototype rather than as live national infrastructure. Active work is postponed.",
+      "status": "public-code",
+      "date": "2025",
+      "problem": "Civil-society coordination often lacks a shared digital surface. This work explores that gap as a prototype, not as deployed national infrastructure.",
+      "built": "A public front-end demo build and repository. A longer write-up lives on ayushrai.site. Further work is postponed.",
+      "approach": "Ship a readable prototype first. Do not describe it as live public infrastructure.",
+      "contributions": "Concept and front-end prototype.",
+      "learned": "Prototype language has to stay exact. Calling a demo national infrastructure would be false.",
+      "next": "Resume only when the demo is ready to be an active product again.",
+      "stack": ["front-end prototype"],
+      "links": [
+        { "label": "Prototype", "href": "https://the-open-frameworks.vercel.app/" },
+        { "label": "GitHub", "href": "https://github.com/ayushrai-hub/the-open-framework" },
+        { "label": "Write-up", "href": "https://www.ayushrai.site/work/the-open-framework" }
+      ]
+    },
+    {
+      "id": "agenyra",
+      "kind": "product",
+      "title": "AGENYRA",
+      "summary": "A distribution layer for AI products, starting with structured representation and builder onboarding. Active work is postponed.",
+      "status": "public-code",
+      "date": "2026",
+      "problem": "AI products need a way to be represented and found. Discovery and placement are still earlier than representation and onboarding.",
+      "built": "Public repositories for the concept and product surface. A write-up lives on ayushrai.site. This page does not claim a live product domain.",
+      "approach": "Start with structured representation and builder onboarding rather than claiming a finished marketplace.",
+      "contributions": "Product surface and public code.",
+      "learned": "Name the stage honestly. Onboarding is not discovery. Postponed is clearer than a broken live link.",
+      "next": "Resume when the product surface is ready to be public again.",
+      "links": [
+        { "label": "GitHub", "href": "https://github.com/ayushrai-hub/AGENYRA_product" },
+        { "label": "Write-up", "href": "https://www.ayushrai.site/work/agenyra" }
+      ]
+    },
+    {
+      "id": "medvoice",
+      "kind": "product",
+      "title": "MedVoice",
+      "summary": "A voice-assisted order and billing workflow for pharmaceutical wholesalers, where speech proposes a line and deterministic rules decide identity, tax, and posting.",
+      "status": "public-code",
+      "date": "2026",
+      "problem": "Wholesale pharmacy order entry is slow when every line is typed. Speech can propose a line, but identity, tax, and posting cannot be left to an unconstrained model.",
+      "built": "A public repository. Speech proposes a line; deterministic rules decide identity, tax, and posting. A write-up lives on ayushrai.site.",
+      "approach": "Keep generative speech at the proposal step. Put identity, tax, and posting behind rules that can be audited.",
+      "howItWorks": "A spoken line is a proposal. Deterministic checks decide whether it can be posted.",
+      "contributions": "Workflow design and public code.",
+      "learned": "Voice is useful as input. Billing still needs rules.",
+      "links": [
+        { "label": "GitHub", "href": "https://github.com/ayushrai-hub/MedVoiceERP" },
+        { "label": "Write-up", "href": "https://www.ayushrai.site/work/medvoice" }
+      ]
+    },
+    {
+      "id": "spiderweb",
+      "kind": "project",
+      "title": "SpiderWeb",
+      "summary": "Turn a LinkedIn data-export ZIP into a searchable map of people, companies, roles, and conversations, with counts taken from the export rather than estimated.",
+      "status": "public-code",
+      "date": "2026",
+      "role": "Builder",
+      "problem": "A LinkedIn profile is a thin slice of a network. The official data export has more, but it arrives as files that are hard to search as people, companies, and conversations.",
+      "built": "A public repository. You upload the ZIP that LinkedIn emails you. The app normalises files into people, companies, roles, schools, and conversations, resolves duplicates, and builds dashboard, search, filters, company views, and a network graph.",
+      "approach": "Every number is a count over rows from the export. Inferences stay inside a small, labelled set of relationship signals. This is not a scrape of other people's accounts.",
+      "contributions": "Import pipeline, entity merge, and the public repository.",
+      "next": "Keep the public page aligned with the repository. No hosted URL is claimed here.",
+      "stack": ["data import", "entity resolution", "graph views"],
+      "links": [
+        { "label": "GitHub", "href": "https://github.com/ayushrai-hub/SpiderWeb" }
+      ],
+      "related": ["mailu", "massify"]
+    },
+    {
+      "id": "adaptive-rag",
+      "kind": "project",
+      "title": "Adaptive RAG",
+      "summary": "Agentic retrieval-augmented generation with LangGraph: query rewriting, relevance grading, web-search fallback, and routing between retrieval, search, and plain reasoning.",
+      "status": "public-code",
+      "date": "2026",
+      "role": "Author and engineer",
+      "featured": true,
+      "problem": "Fixed RAG pipelines fail when a query needs indexed documents, general knowledge, or live web search. The system has to choose a path instead of always retrieving.",
+      "built": "A LangGraph workflow with a FastAPI backend, Qdrant vector search, MongoDB memory, query rewriting, relevance grading, search fallback, and multi-stage routing.",
+      "approach": "Route among retrieval, web search, and LLM reasoning. Grade relevance before trusting an index hit. Rewrite the query when retrieval is weak. Do not publish unverified latency or accuracy claims from README marketing tone.",
+      "howItWorks": "A query enters the graph. Routing sends it to index retrieval, web search, or direct reasoning. Retrieved context is graded; weak hits can trigger rewrite or search fallback. Memory lives in MongoDB; vectors live in Qdrant.",
+      "contributions": "Architecture, LangGraph workflow, API, and retrieval loop.",
+      "learned": "Routing is the product. A single retrieve-then-generate path is not enough when query types mix.",
+      "next": "Keep the public page aligned with the repository. Offline evaluation sets are not published here.",
+      "stack": ["Python", "LangGraph", "FastAPI", "Qdrant", "MongoDB"],
+      "links": [
+        { "label": "GitHub", "href": "https://github.com/ayushrai-hub/adaptive-rag" }
+      ],
+      "related": ["mailu"]
+    },
+    {
+      "id": "mailu",
+      "kind": "project",
+      "title": "MailU",
+      "summary": "Local email intelligence: Gmail API sync, zero-shot categorization, semantic search, and RAG chat over your own mail on a local model.",
+      "status": "public-code",
+      "date": "2026",
+      "role": "Author and engineer",
+      "featured": true,
+      "problem": "Email search is keyword-bound, and cloud AI over personal mail raises privacy concerns. Intelligence over mail should stay local.",
+      "built": "Gmail ingestion through OAuth, semantic search, local RAG, analytics, categorization, and report generation. FastAPI, SQLite, ChromaDB, Docker, and Ollama.",
+      "approach": "Keep the model and the index on the machine that owns the mailbox. Use OAuth for Gmail access. Do not publish unverified mailbox-size claims.",
+      "howItWorks": "Mail is synced through the Gmail API, stored locally, embedded for semantic search, and queried through RAG on a local model.",
+      "contributions": "Ingestion, local RAG path, and the public repository.",
+      "learned": "Local inference is a product decision, not a demo flourish. Privacy constraints shape the stack.",
+      "stack": ["Python", "FastAPI", "SQLite", "ChromaDB", "Docker", "Ollama"],
+      "links": [
+        { "label": "GitHub", "href": "https://github.com/ayushrai-hub/MailU" }
+      ],
+      "related": ["revenueroles", "adaptive-rag"]
+    },
+    {
+      "id": "openai-rlhf",
+      "kind": "project",
+      "title": "OpenAI-RLHF",
+      "summary": "An archive of coding-evaluation tasks with a task generator, test runner, and validation tooling. It is not an RLHF trainer.",
+      "status": "public-code",
+      "date": "2025",
+      "role": "Author and engineer",
+      "featured": true,
+      "problem": "Coding-evaluation work needs a corpus, a way to generate and validate tasks, and a runner. The repository name includes RLHF; the contents are evaluation and preference-comparison infrastructure, not a training pipeline.",
+      "built": "Evaluation infrastructure with a task generator, test runner, JSONL exporter, validation tooling, automated test suites, preference comparison tasks, and technical documentation. The knowledge notes record a large evaluation corpus in the repository.",
+      "approach": "Treat the work as evaluation engineering. Do not describe it as PPO or DPO training. Preference comparison is a task format, not a claim that I trained a reward model here.",
+      "howItWorks": "Tasks are generated, validated, and exported. A test runner executes them. Preference-comparison items live beside coding-eval items.",
+      "contributions": "Corpus tooling, generator, runner, and documentation.",
+      "learned": "Repository names leak. The page has to say what the code does, not what the folder is called.",
+      "next": "Keep trainer language off this page unless the repository itself documents training.",
+      "stack": ["Python"],
+      "links": [
+        { "label": "GitHub", "href": "https://github.com/ayushrai-hub/OpenAI-RLHF" }
+      ],
+      "related": ["rlhf-tasks"]
+    },
+    {
+      "id": "rlhf-tasks",
+      "kind": "project",
+      "title": "RLHF-tasks",
+      "summary": "Coding-agent evaluation toolchain: Harbor and Terminus task systems, Dockerized oracles, and review CLIs.",
+      "status": "public-code",
+      "date": "2026",
+      "problem": "Agent benchmark tasks need consistent structure, checks, and review automation. Ad hoc task folders do not survive a second author.",
+      "built": "A working library and CLI toolchain for Project Terminus Edition 2: Docker-based coding-agent benchmark tasks with validation, oracle, and agent runs. Harbor job logs and a reviewer workflow are part of the repository.",
+      "approach": "Author, validate, review, and package Harbor and Terminus engineering tasks. Keep measured pass-rate tables off this page unless I publish them with evidence.",
+      "howItWorks": "A CLI validates, audits, reviews, runs oracle and agent loops, and packages tasks. Docker holds the task environment.",
+      "contributions": "Toolchain, task packaging, and review flow.",
+      "learned": "Evaluation work is mostly packaging and review, not a leaderboard screenshot.",
+      "stack": ["Python", "Docker", "Harbor", "Terminus"],
+      "links": [
+        { "label": "GitHub", "href": "https://github.com/ayushrai-hub/RLHF-tasks" }
+      ],
+      "related": ["openai-rlhf"]
+    },
+    {
+      "id": "security-audit",
+      "kind": "project",
+      "title": "security-audit",
+      "summary": "Read-only, cross-platform host audit toolkit with DFIR-style inventory and MITRE-mapped findings.",
+      "status": "public-code",
+      "date": "2026",
+      "problem": "Host security inventory often depends on third-party agents. A portable, non-destructive collector is useful when the requirement is evidence, not remediation.",
+      "built": "A read-only cross-platform toolkit: Python secaudit plus a preserved macOS DFIR shell framework. Findings can carry MITRE ATT&CK mappings and multi-format reports.",
+      "approach": "Collect only. Do not change the host. Map findings to ATT&CK where the module supports it. Depth of each OS module is not claimed beyond the repository.",
+      "howItWorks": "Collectors inventory the host and emit findings. The safety model is read-only.",
+      "contributions": "Toolkit design and public code.",
+      "learned": "Read-only is a product requirement, not a footnote.",
+      "stack": ["Python", "Shell"],
+      "links": [
+        { "label": "GitHub", "href": "https://github.com/ayushrai-hub/security-audit" }
+      ]
+    },
+    {
+      "id": "sopia",
+      "kind": "project",
+      "title": "SoPia",
+      "summary": "Deterministic SOP compliance auditor. Explicitly not a generative system.",
+      "status": "public-code",
+      "date": "2026",
+      "problem": "Police case documentation for online-fraud FIRs needs compliance checking that does not hallucinate steps.",
+      "built": "A rule-based scorer for FIR case files against predefined SOP steps, with verbatim extraction, immutable audit logging, a FastAPI backend, and a React frontend.",
+      "approach": "No generative model in the scoring path. Trace every decision. Sample FIR data ships with the repository.",
+      "howItWorks": "A case file is scored against SOP steps. Extraction is verbatim. The log is an audit trail, not a chat.",
+      "contributions": "Rule engine, API, frontend, and documentation.",
+      "learned": "Deterministic systems are the right default when the cost of a made-up step is high.",
+      "stack": ["Python", "FastAPI", "React"],
+      "links": [
+        { "label": "GitHub", "href": "https://github.com/ayushrai-hub/SoPia" }
+      ],
+      "related": ["ias-system"]
+    },
+    {
+      "id": "ias-system",
+      "kind": "project",
+      "title": "IAS-system",
+      "summary": "Judgment and case-file audit pipeline: OCR, SOP checks, then scoring.",
+      "status": "public-code",
+      "date": "2026",
+      "problem": "Manual review of Indian court judgments and police case files is slow. The work needs OCR, structured SOP scoring, and an audit trail.",
+      "built": "An audit pipeline with OCR, SOP compliance checks, a LangGraph flow, and a FastAPI service. The repository includes bilingual Hindi and English handling.",
+      "approach": "OCR first, then structured checks, then scoring. Keep an audit trail. This page does not invent production deployment or case-volume metrics.",
+      "howItWorks": "Documents are OCR'd, checked against SOP steps, and scored. A LangGraph pipeline orders the passes.",
+      "contributions": "Pipeline design and public code.",
+      "learned": "OCR quality bounds everything downstream.",
+      "stack": ["Python", "FastAPI", "LangGraph"],
+      "links": [
+        { "label": "GitHub", "href": "https://github.com/ayushrai-hub/IAS-system" }
+      ],
+      "related": ["sopia"]
+    },
+    {
+      "id": "my-learning",
+      "kind": "project",
+      "title": "my-learning",
+      "summary": "Curriculum notes for product-oriented systems engineering: Tech-Arsenal modules and the Karm pathway.",
+      "status": "public-code",
+      "date": "2025",
+      "canonical": "/sites/projects/my-learning",
+      "problem": "I needed a written path through full-stack, platform, and ML or AI topics instead of a pile of bookmarks.",
+      "built": "A public curriculum repository covering Tech-Arsenal modules and the Karm advanced pathway.",
+      "approach": "Write the path as modules. Do not treat a curriculum repo as a school or as student-outcome evidence.",
+      "contributions": "Curriculum structure and public notes.",
+      "learned": "A learning path is a document. It is not proof that I taught a cohort.",
+      "links": [
+        { "label": "GitHub", "href": "https://github.com/ayushrai-hub/my-learning" },
+        { "label": "On this site", "href": "/sites/projects/my-learning" }
+      ],
+      "related": ["shiksha-mitra"]
+    },
+    {
+      "id": "amex",
+      "kind": "experiment",
+      "title": "amex",
+      "summary": "Interpretable business analytics: constrained profit-and-loss scoring instead of proxy-target machine learning.",
+      "status": "public-code",
+      "date": "2026",
+      "problem": "A business-analytics challenge required transparent Revenue minus Cost style scoring, not a black-box model with a proxy target.",
+      "built": "A Python pipeline (`run.py`) that ranks cardmembers by estimated issuer profitability with an interpretable P&L equation. Competition placement is not published here.",
+      "approach": "Write the score as an equation a reviewer can read. Skip black-box ranking when the brief forbids it.",
+      "howItWorks": "A batch pipeline computes an interpretable score and writes a submission. An optional flag skips EDA.",
+      "contributions": "Scoring design and the public pipeline.",
+      "learned": "When the constraint is interpretability, the model is the equation.",
+      "stack": ["Python"],
+      "links": [
+        { "label": "GitHub", "href": "https://github.com/ayushrai-hub/amex" }
+      ]
+    },
+    {
+      "id": "book",
+      "kind": "ongoing",
+      "title": "A book",
+      "summary": "I am writing a book. The subject and timing will be shared when it is ready.",
+      "status": "in-progress",
+      "canonical": "/sites/interests#book",
+      "problem": "Some of the questions I keep returning to need a longer form than a page on this site.",
+      "built": "Work in progress. Not public yet.",
+      "approach": "Write privately until the subject is ready to name.",
+      "contributions": "Drafting.",
+      "next": "Publish the subject when it is ready.",
+      "links": [
+        { "label": "Interests", "href": "/sites/interests#book" }
+      ]
+    },
+    {
+      "id": "long-running-application",
+      "kind": "ongoing",
+      "title": "A long-running application",
+      "summary": "An application I have been building over roughly six to seven years. It is in development and not public yet.",
+      "status": "in-progress",
+      "canonical": "/sites/interests#application",
+      "problem": "A personal software problem I have stayed with across years rather than a single sprint.",
+      "built": "In development. Not public yet.",
+      "approach": "Keep it off this site until there is something to show.",
+      "contributions": "Ongoing design and implementation.",
+      "next": "Share it when it is public.",
+      "links": [
+        { "label": "Interests", "href": "/sites/interests#application" }
+      ]
+    }
+  ],
+  "learning": [
+    {
+      "id": "ai-coding-agent-evaluation",
+      "title": "AI coding-agent evaluation",
+      "stage": "Applying",
+      "summary": "Harbor and Terminus task systems, Dockerized oracles, and review CLIs. Formal RLHF training is not claimed.",
+      "tools": ["Harbor", "Terminus", "Docker", "Python"],
+      "related": ["rlhf-tasks", "openai-rlhf"],
+      "href": "/sites/learning"
+    },
+    {
+      "id": "host-security-auditing",
+      "title": "Host security auditing",
+      "stage": "Practicing",
+      "summary": "Read-only, DFIR-style host inventory with MITRE-mapped findings.",
+      "tools": ["Python", "Shell", "MITRE ATT&CK"],
+      "related": ["security-audit"],
+      "href": "/sites/learning"
+    },
+    {
+      "id": "interpretable-business-analytics",
+      "title": "Interpretable business analytics",
+      "stage": "Applying",
+      "summary": "Constrained profit-and-loss scoring instead of proxy-target machine learning.",
+      "tools": ["Python"],
+      "related": ["amex"],
+      "href": "/sites/learning"
+    },
+    {
+      "id": "autonomous-agents-and-slms",
+      "title": "Autonomous agents and small language models",
+      "stage": "Exploring",
+      "summary": "Grokbot, Hermes Agent harnesses, OpenClaw, and small language models. Retrieval is agentic. Notes are public for other agents to read.",
+      "tools": ["Grokbot", "Hermes Agent", "OpenClaw", "Ollama"],
+      "related": ["adaptive-rag", "mailu", "rlhf-tasks"],
+      "href": "/sites/autonomous-ai"
+    },
+    {
+      "id": "mcp-and-multi-agent",
+      "title": "MCP and multi-agent orchestration",
+      "stage": "Exploring",
+      "summary": "Product and docs MCP on LifeOS. Multi-agent routing and harness loops show up in Adaptive RAG and the Autonomous AI notes.",
+      "tools": ["MCP", "LangGraph"],
+      "related": ["adaptive-rag", "mailu"],
+      "href": "/developers/"
+    },
+    {
+      "id": "rag-and-agentic-llm",
+      "title": "RAG and agentic LLM applications",
+      "stage": "Practicing",
+      "summary": "Routing, retrieval, and local-first experiment systems. Not claimed as expertise.",
+      "tools": ["LangGraph", "FastAPI", "Qdrant", "Ollama"],
+      "related": ["adaptive-rag", "mailu"],
+      "href": "/sites/learning"
+    },
+    {
+      "id": "compliance-and-audit",
+      "title": "Compliance and audit automation",
+      "stage": "Practicing",
+      "summary": "SOP scoring and case-file pipelines, including designs that stay non-generative on purpose.",
+      "tools": ["Python", "FastAPI"],
+      "related": ["sopia", "ias-system"],
+      "href": "/sites/learning"
+    },
+    {
+      "id": "deterministic-vs-generative",
+      "title": "When to use rules instead of a generative model",
+      "stage": "Exploring",
+      "summary": "Investigation theme: hallucination and auditability constraints. Evidenced by systems, not by a paper.",
+      "tools": ["rule engines", "LangGraph"],
+      "related": ["sopia", "adaptive-rag", "medvoice"],
+      "href": "/sites/research"
+    }
+  ]
+}

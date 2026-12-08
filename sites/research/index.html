@@ -8,7 +8,7 @@
   <meta name="author" content="Ayush Rai">
   <meta name="theme-color" content="#ffffff">
   <link rel="icon" href="/assets/icons/favicon.svg" type="image/svg+xml">
-    <script>
+  <script>
     (function () {
       try {
         if (localStorage.getItem("theme") === "dark") {
@@ -17,7 +17,7 @@
       } catch (e) {}
     })();
   </script>
-  <link rel="stylesheet" href="../../styles/site.css?v=20260724c">
+  <link rel="stylesheet" href="/styles/site.css?v=20261208">
   <link rel="canonical" href="https://life.ayushrai.site/sites/research">
   <meta property="og:title" content="Research; Ayush Rai">
   <meta property="og:description" content="Research index: questions, experiments, and cautious claims from Ayush Rai. Separate hypothesis from result.">
@@ -33,9 +33,26 @@
 <body>
   <a class="skip-link" href="#content">Skip to content</a>
   <main id="content" class="page knowledge-page">
+    <nav class="section-label" aria-label="Breadcrumb"><a href="/">Home</a> / Research</nav>
     <h1>Research</h1>
     <p class="tagline">Questions, experiments, and cautious claims.</p>
-    <p>Research pages admit uncertainty. They separate hypothesis from result, and they refuse to inflate a notebook into a discovery.</p><ul class="related-links"><li><a href="./portfolio/index.html">Research portfolio</a></li><li><a href="../domains/research/index.html">Research domain</a></li><li><a href="../learning/index.html">Learning</a></li></ul>
+    <p>Research pages admit uncertainty. They separate hypothesis from result, and they refuse to inflate a notebook into a discovery. Public engineering evidence lives on <a href="/sites/projects-and-learning">Projects &amp; Learning</a>; learning stages live on <a href="/sites/learning">Learning</a>.</p>
+
+    <section aria-labelledby="anchors">
+      <h2 id="anchors">Anchors</h2>
+      <ul class="related-links">
+        <li><a href="/sites/projects-and-learning/adaptive-rag">Adaptive RAG</a> <span class="muted">; path choice around <a href="https://arxiv.org/abs/2005.11401" rel="noopener noreferrer">retrieval-augmented generation</a></span></li>
+        <li><a href="/sites/projects-and-learning/openai-rlhf">OpenAI-RLHF</a> and <a href="/sites/projects-and-learning/rlhf-tasks">RLHF-tasks</a> <span class="muted">; evaluation packaging, not unverified leaderboards</span></li>
+        <li><a href="/sites/projects-and-learning/amex">amex</a> <span class="muted">; interpretable P&amp;L scoring instead of opaque proxies</span></li>
+        <li><a href="/sites/autonomous-ai">Autonomous AI</a> <span class="muted">; current agent harness notes</span></li>
+      </ul>
+    </section>
+
+    <ul class="related-links">
+      <li><a href="/sites/research/portfolio/">Research portfolio</a></li>
+      <li><a href="/sites/domains/research/">Research domain</a></li>
+      <li><a href="/sites/skills">Skills</a></li>
+    </ul>
     <p class="foot"><a href="/">Home</a></p>
   </main>
   <script src="/scripts/site-chrome.js" defer></script>

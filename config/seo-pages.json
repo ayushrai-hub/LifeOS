@@ -3,10 +3,22 @@
   "default_og_image": "https://life.ayushrai.site/assets/images/portraits/ayush-rai--workspace-2024.jpg",
   "pages": [
     {
+      "file": "sites/about/story/index.html",
+      "path": "/about/story",
+      "title": "Story; Ayush Rai",
+      "description": "Where Ayush Rai grew up in Seoni, Madhya Pradesh, why his family moved for English-medium education, and the questions he keeps working on."
+    },
+    {
       "file": "sites/ai/index.html",
       "path": "/sites/ai",
       "title": "Artificial Intelligence; Ayush Rai",
-      "description": "Production LLM applications, RAG systems, evaluation pipelines, and AI automation notes from Ayush Rai."
+      "description": "LLM applications, RAG systems, evaluation pipelines, and agent experiments from Ayush Rai, with links to case studies."
+    },
+    {
+      "file": "sites/autonomous-ai/index.html",
+      "path": "/sites/autonomous-ai",
+      "title": "Autonomous AI; Ayush Rai",
+      "description": "Notes on Grokbot, Hermes Agent, OpenClaw, and small language models. Current work, not a shipped product."
     },
     {
       "file": "sites/blog/index.html",
@@ -45,6 +57,18 @@
       "description": "Groups, events, and communities where Ayush Rai shows up."
     },
     {
+      "file": "sites/conferences/index.html",
+      "path": "/sites/conferences",
+      "title": "Conferences; Ayush Rai",
+      "description": "Log of conferences Ayush Rai has attended: speaker sessions, guest sessions, meetings, what he learned, and who he met."
+    },
+    {
+      "file": "sites/conferences/devcon-8/index.html",
+      "path": "/sites/conferences/devcon-8",
+      "title": "Devcon 8; conference log; Ayush Rai",
+      "description": "I attended Devcon 8, the Ethereum developer conference, in Mumbai, India."
+    },
+    {
       "file": "sites/contact/index.html",
       "path": "/sites/contact",
       "title": "Contact; Ayush Rai",
@@ -60,7 +84,7 @@
       "file": "sites/engineering/index.html",
       "path": "/sites/engineering",
       "title": "Engineering; Ayush Rai",
-      "description": "Backend and systems engineering notes: Python, FastAPI, APIs, and production AI infrastructure."
+      "description": "Backend and systems engineering by Ayush Rai: Python, FastAPI, APIs, and production AI infrastructure with case-study links."
     },
     {
       "file": "sites/fitness/index.html",
@@ -144,13 +168,139 @@
       "file": "sites/products/index.html",
       "path": "/sites/products",
       "title": "Products; Ayush Rai",
-      "description": "Product work by Ayush Rai: problems, decisions, and shipped surfaces including Shiksha-Mitra and RevenueRoles."
+      "description": "Product work by Ayush Rai: problems, decisions, and shipped surfaces. Case studies live on Projects and Learning."
     },
     {
       "file": "sites/projects/index.html",
       "path": "/sites/projects",
       "title": "Projects; Ayush Rai",
-      "description": "Project case studies and public repositories: Adaptive RAG, MailU, OpenAI-RLHF, and related work."
+      "description": "Short index of public repositories. Full case studies live on Projects and Learning."
+    },
+    {
+      "file": "sites/projects-and-learning/index.html",
+      "path": "/sites/projects-and-learning",
+      "title": "Projects and Learning; Ayush Rai",
+      "description": "Living engineering portfolio of Ayush Rai: products, projects, experiments, ongoing work, and what he is learning, with case studies and walkthroughs."
+    },
+    {
+      "file": "sites/projects-and-learning/adaptive-rag/index.html",
+      "path": "/sites/projects-and-learning/adaptive-rag",
+      "title": "Adaptive RAG; case study; Ayush Rai",
+      "description": "Agentic retrieval-augmented generation with LangGraph: query rewriting, relevance grading, web-search fallback, and routing between retrieval, search, and plain reasoning."
+    },
+    {
+      "file": "sites/projects-and-learning/agenyra/index.html",
+      "path": "/sites/projects-and-learning/agenyra",
+      "title": "AGENYRA; case study; Ayush Rai",
+      "description": "A distribution layer for AI products, starting with structured representation and builder onboarding. Active work is postponed."
+    },
+    {
+      "file": "sites/projects-and-learning/amex/index.html",
+      "path": "/sites/projects-and-learning/amex",
+      "title": "amex; case study; Ayush Rai",
+      "description": "Interpretable business analytics: constrained profit-and-loss scoring instead of proxy-target machine learning."
+    },
+    {
+      "file": "sites/projects-and-learning/book/index.html",
+      "path": "/sites/projects-and-learning/book",
+      "title": "A book; case study; Ayush Rai",
+      "description": "I am writing a book. The subject and timing will be shared when it is ready."
+    },
+    {
+      "file": "sites/projects-and-learning/gtm-strato/index.html",
+      "path": "/sites/projects-and-learning/gtm-strato",
+      "title": "GTM-Strato; case study; Ayush Rai",
+      "description": "Paste a company website and get a draft Ideal Customer Profile you can check. Website facts stay separate from model guesses. This is a research starting point, not finished market research."
+    },
+    {
+      "file": "sites/projects-and-learning/ias-system/index.html",
+      "path": "/sites/projects-and-learning/ias-system",
+      "title": "IAS-system; case study; Ayush Rai",
+      "description": "Judgment and case-file audit pipeline: OCR, SOP checks, then scoring."
+    },
+    {
+      "file": "sites/projects-and-learning/long-running-application/index.html",
+      "path": "/sites/projects-and-learning/long-running-application",
+      "title": "A long-running application; case study; Ayush Rai",
+      "description": "An application I have been building over roughly six to seven years. It is in development and not public yet."
+    },
+    {
+      "file": "sites/projects-and-learning/mailu/index.html",
+      "path": "/sites/projects-and-learning/mailu",
+      "title": "MailU; case study; Ayush Rai",
+      "description": "Local email intelligence: Gmail API sync, zero-shot categorization, semantic search, and RAG chat over your own mail on a local model."
+    },
+    {
+      "file": "sites/projects-and-learning/massify/index.html",
+      "path": "/sites/projects-and-learning/massify",
+      "title": "Massify; case study; Ayush Rai",
+      "description": "RevenueOS for The Dream Protocol: ingest companies and contacts, score Ideal Customer Profiles with an explainable rubric, and put a compliance veto in front of outbound. Public code; no hosted URL claimed here."
+    },
+    {
+      "file": "sites/projects-and-learning/medvoice/index.html",
+      "path": "/sites/projects-and-learning/medvoice",
+      "title": "MedVoice; case study; Ayush Rai",
+      "description": "A voice-assisted order and billing workflow for pharmaceutical wholesalers, where speech proposes a line and deterministic rules decide identity, tax, and posting."
+    },
+    {
+      "file": "sites/projects-and-learning/my-learning/index.html",
+      "path": "/sites/projects-and-learning/my-learning",
+      "title": "my-learning; case study; Ayush Rai",
+      "description": "Curriculum notes for product-oriented systems engineering: Tech-Arsenal modules and the Karm pathway."
+    },
+    {
+      "file": "sites/projects-and-learning/openai-rlhf/index.html",
+      "path": "/sites/projects-and-learning/openai-rlhf",
+      "title": "OpenAI-RLHF; case study; Ayush Rai",
+      "description": "An archive of coding-evaluation tasks with a task generator, test runner, and validation tooling. It is not an RLHF trainer."
+    },
+    {
+      "file": "sites/projects-and-learning/revenue-intelligence-engine/index.html",
+      "path": "/sites/projects-and-learning/revenue-intelligence-engine",
+      "title": "Revenue Intelligence Engine; case study; Ayush Rai",
+      "description": "A public prototype for revenue intelligence workflows on synthetic data. Not a production system."
+    },
+    {
+      "file": "sites/projects-and-learning/revenueroles/index.html",
+      "path": "/sites/projects-and-learning/revenueroles",
+      "title": "RevenueRoles; case study; Ayush Rai",
+      "description": "Job discovery for technical revenue roles such as GTM engineer, RevOps engineer, and forward deployed engineer, classified by the work a posting describes rather than by its title."
+    },
+    {
+      "file": "sites/projects-and-learning/rlhf-tasks/index.html",
+      "path": "/sites/projects-and-learning/rlhf-tasks",
+      "title": "RLHF-tasks; case study; Ayush Rai",
+      "description": "Coding-agent evaluation toolchain: Harbor and Terminus task systems, Dockerized oracles, and review CLIs."
+    },
+    {
+      "file": "sites/projects-and-learning/security-audit/index.html",
+      "path": "/sites/projects-and-learning/security-audit",
+      "title": "security-audit; case study; Ayush Rai",
+      "description": "Read-only, cross-platform host audit toolkit with DFIR-style inventory and MITRE-mapped findings."
+    },
+    {
+      "file": "sites/projects-and-learning/shiksha-mitra/index.html",
+      "path": "/sites/projects-and-learning/shiksha-mitra",
+      "title": "Shiksha-Mitra; case study; Ayush Rai",
+      "description": "A collaborative learning platform where peers share resources, acknowledge progress, and support each other's career and education journeys."
+    },
+    {
+      "file": "sites/projects-and-learning/sopia/index.html",
+      "path": "/sites/projects-and-learning/sopia",
+      "title": "SoPia; case study; Ayush Rai",
+      "description": "Deterministic SOP compliance auditor. Explicitly not a generative system."
+    },
+    {
+      "file": "sites/projects-and-learning/spiderweb/index.html",
+      "path": "/sites/projects-and-learning/spiderweb",
+      "title": "SpiderWeb; case study; Ayush Rai",
+      "description": "Turn a LinkedIn data-export ZIP into a searchable map of people, companies, roles, and conversations, with counts taken from the export rather than estimated."
+    },
+    {
+      "file": "sites/projects-and-learning/the-open-framework/index.html",
+      "path": "/sites/projects-and-learning/the-open-framework",
+      "title": "The Open Framework; case study; Ayush Rai",
+      "description": "An early digital public infrastructure concept for civil-society coordination, published as a front-end prototype rather than as live national infrastructure. Active work is postponed."
     },
     {
       "file": "sites/reading/index.html",
@@ -163,6 +313,12 @@
       "path": "/sites/research",
       "title": "Research; Ayush Rai",
       "description": "Research index: questions, experiments, and cautious claims from Ayush Rai. Separate hypothesis from result."
+    },
+    {
+      "file": "sites/skills/index.html",
+      "path": "/sites/skills",
+      "title": "Skills; Ayush Rai",
+      "description": "Skills of Ayush Rai grouped by domain, each row tied to a public project or page. No proficiency scores."
     },
     {
       "file": "sites/speaking/index.html",
@@ -189,12 +345,6 @@
       "description": "Chronology of public work, learning, and career evidence for Ayush Rai."
     },
     {
-      "file": "sites/writing/index.html",
-      "path": "/sites/writing",
-      "title": "Writing; Ayush Rai",
-      "description": "Durable essays and careful notes: decisions, failures, and methods someone else could reuse."
-    },
-    {
       "file": "sites/work/index.html",
       "path": "/sites/work",
       "title": "Work; Ayush Rai",
@@ -207,30 +357,81 @@
       "description": "Public policy work by Ayush Rai in 2025: GCTP 2025, drafted policy proposals, a review of government schemes, and a three-day policy challenge."
     },
     {
-      "file": "sites/about/story/index.html",
-      "path": "/about/story",
-      "title": "Story; Ayush Rai",
-      "description": "Where Ayush Rai grew up in Seoni, Madhya Pradesh, why his family moved for English-medium education, and the questions he keeps working on."
+      "file": "sites/writing/index.html",
+      "path": "/sites/writing",
+      "title": "Writing; Ayush Rai",
+      "description": "Durable essays and careful notes: decisions, failures, and methods someone else could reuse."
     }
   ],
   "sitemap_extra": [
-    { "path": "/", "file": "sites/www/index.html" },
-    { "path": "/about", "file": "sites/about/index.md" },
-    { "path": "/agents.md", "file": "AGENTS.md" },
-    { "path": "/auth.md", "file": "discovery/auth.md" },
-    { "path": "/developers", "file": "sites/developers/index.html" },
-    { "path": "/developers/deprecation", "file": "sites/developers/deprecation/index.html" },
-    { "path": "/docs", "file": "docs/index.html" },
-    { "path": "/guides", "file": "sites/guides/index.html" },
-    { "path": "/index.md", "file": "sites/www/index.md" },
-    { "path": "/llms.txt", "file": "llms.txt" },
-    { "path": "/pricing.md", "file": "discovery/pricing.md" },
-    { "path": "/privacy", "file": "sites/privacy/index.md" },
-    { "path": "/reference", "file": "sites/reference/index.html" },
-    { "path": "/sandbox", "file": "sites/sandbox/index.html" },
-    { "path": "/skills.md", "file": "discovery/skills.md" },
-    { "path": "/sites/career/resumes", "file": "sites/career/resumes/index.html" },
-    { "path": "/sites/currently-reading", "file": "sites/currently-reading/index.html" }
+    {
+      "path": "/",
+      "file": "sites/www/index.html"
+    },
+    {
+      "path": "/about",
+      "file": "sites/about/index.md"
+    },
+    {
+      "path": "/agents.md",
+      "file": "AGENTS.md"
+    },
+    {
+      "path": "/auth.md",
+      "file": "discovery/auth.md"
+    },
+    {
+      "path": "/developers",
+      "file": "sites/developers/index.html"
+    },
+    {
+      "path": "/developers/deprecation",
+      "file": "sites/developers/deprecation/index.html"
+    },
+    {
+      "path": "/docs",
+      "file": "docs/index.html"
+    },
+    {
+      "path": "/guides",
+      "file": "sites/guides/index.html"
+    },
+    {
+      "path": "/index.md",
+      "file": "sites/www/index.md"
+    },
+    {
+      "path": "/llms.txt",
+      "file": "llms.txt"
+    },
+    {
+      "path": "/pricing.md",
+      "file": "discovery/pricing.md"
+    },
+    {
+      "path": "/privacy",
+      "file": "sites/privacy/index.md"
+    },
+    {
+      "path": "/reference",
+      "file": "sites/reference/index.html"
+    },
+    {
+      "path": "/sandbox",
+      "file": "sites/sandbox/index.html"
+    },
+    {
+      "path": "/skills.md",
+      "file": "discovery/skills.md"
+    },
+    {
+      "path": "/sites/career/resumes",
+      "file": "sites/career/resumes/index.html"
+    },
+    {
+      "path": "/sites/currently-reading",
+      "file": "sites/currently-reading/index.html"
+    }
   ],
   "research_integrity": [
     "sites/research/index.html",

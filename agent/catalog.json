@@ -20,6 +20,30 @@
       "keywords": "about biography who is"
     },
     {
+      "url": "https://life.ayushrai.site/sites/projects-and-learning/",
+      "name": "Projects & Learning",
+      "description": "Case studies of products, projects, experiments, and ongoing work, plus what Ayush Rai is learning.",
+      "keywords": "projects products learning portfolio case study"
+    },
+    {
+      "url": "https://life.ayushrai.site/sites/conferences/",
+      "name": "Conferences",
+      "description": "Log of conferences Ayush Rai has attended, including Devcon 8 in Mumbai: sessions, meetings, and takeaways.",
+      "keywords": "conferences events devcon mumbai"
+    },
+    {
+      "url": "https://life.ayushrai.site/sites/skills/",
+      "name": "Skills",
+      "description": "Skills of Ayush Rai grouped by domain, each row tied to a public project or page. Markdown and JSON twins are public for agents.",
+      "keywords": "skills python fastapi rag evaluation"
+    },
+    {
+      "url": "https://life.ayushrai.site/sites/autonomous-ai/",
+      "name": "Autonomous AI",
+      "description": "Notes on Grokbot, Hermes Agent, OpenClaw, and small language models. Retrieval is agentic. Markdown and JSON twins are public for agents.",
+      "keywords": "autonomous agents grokbot hermes openclaw"
+    },
+    {
       "url": "https://life.ayushrai.site/sites/projects/",
       "name": "Projects",
       "description": "Flagship projects include Adaptive RAG, MailU, and the OpenAI-RLHF evaluation repository.",

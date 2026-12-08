@@ -2,6 +2,8 @@
 
 Hackathons, conferences, workshops, NGO work, meetups, speaking, volunteer programs; attendance and outcomes.
 
+Public conference log pages are generated from `knowledge/conferences/entries.json` (`npm run build:conferences`). Keep a matching entity here when the date matters historically.
+
 ## How to add
 
 Copy `templates/event.md`. Also add a `timeline_event` spine entry when the date matters historically.

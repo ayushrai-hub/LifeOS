@@ -5,6 +5,8 @@
 | Path | Role |
 |------|------|
 | `build-home.js` / `build-reading.js` | Generate homepage and currently-reading HTML |
+| `build-collections.js` | Work, books, and influences indexes |
+| `build-portfolio.js` | Projects & Learning hub and case studies from `knowledge/portfolio/entries.json` |
 | `seo/` | SEO meta apply, sitemap, integrity snapshot, `npm run check:seo` |
 | `knowledge/` | Validate + import knowledge entities |
 | `qa-site.js` | Static QA (`npm run qa`) |

@@ -6,11 +6,15 @@ HTML page: https://life.ayushrai.site/about/story
 
 ## Seoni
 
-Ayush grew up in Seoni, Madhya Pradesh (locally also said as Sivni or Shivni). His family came to the town from a village so the children could study, and study in English. They worked hard to build a home there. He finished both his 10th and 12th grades at Mission English Higher Secondary School, Seoni.
+Ayush grew up in [Seoni](https://en.wikipedia.org/wiki/Seoni,_Madhya_Pradesh), Madhya Pradesh (locally also said as Sivni or Shivni). His family came to the town from a village so the children could study, and study in English. They worked hard to build a home there. He finished both his 10th and 12th grades at [Mission English Higher Secondary School](https://jsdl.in/DT-997S2XP1), Seoni.
 
 ## The forests nearby
 
-Seoni sits next to Pench Tiger Reserve. The "Seeonee hills" of Kipling's The Jungle Book take their name from the town, and the forest Kipling drew on survives mainly as Pench and Kanha. Kipling never visited. Sources: https://www.penchtiger.org/ and https://www.kiplingsociety.co.uk/readers-guide/rg_junglebook_location.htm
+Seoni sits next to Pench Tiger Reserve. The "Seeonee hills" of [Rudyard Kipling](https://en.wikipedia.org/wiki/Rudyard_Kipling)'s [The Jungle Book](https://en.wikipedia.org/wiki/The_Jungle_Book_(2016_film)) take their name from the town, and the forest Kipling drew on survives mainly as Pench and Kanha. Kipling never visited. Sources: https://www.penchtiger.org/ and https://www.kiplingsociety.co.uk/readers-guide/rg_junglebook_location.htm
+
+## The longer path
+
+He studied computer science and engineering at [LNCTS](https://lncts.ac.in/), then went further with data science at IIT Madras, which he dropped off, and public policy analysis at the [Takshashila Institution](https://takshashila.org.in/pages/policy-school/gcpp.html) (GCPP44, year 2025), which he dropped.
 
 ## Education
 

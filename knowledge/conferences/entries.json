@@ -1,0 +1,37 @@
+{
+  "id": "conferences.index",
+  "type": "conferences_index",
+  "title": "Conferences",
+  "slug": "conferences",
+  "status": "published",
+  "visibility": "public",
+  "created": "2026-12-08",
+  "updated": "2026-12-08",
+  "author": "person.owner",
+  "version": "1.0.0",
+  "schema": "knowledge/conferences/README.md",
+  "intro": "A log of conferences I have been to. Each page holds speaker sessions, guest sessions, meetings, who I met, and what I learned. Videos sit here when I have recorded them.",
+  "introLoom": null,
+  "entries": [
+    {
+      "id": "devcon-8",
+      "title": "Devcon 8",
+      "summary": "I attended Devcon 8, the Ethereum developer conference, in Mumbai, India.",
+      "role": "attendee",
+      "org": "Ethereum Foundation",
+      "url": "https://devcon.org/en/",
+      "location": "Mumbai, India",
+      "venue": "Jio World Centre, Bandra Kurla Complex",
+      "start": "2026-11-03",
+      "end": "2026-11-06",
+      "sessions": [],
+      "guestSessions": [],
+      "meetings": [],
+      "people": [],
+      "learned": "",
+      "notes": "Attendance is recorded. Session titles, meetings, and people I met will be added here as I write them up. I do not invent those details.",
+      "introLoom": null,
+      "loom": null
+    }
+  ]
+}

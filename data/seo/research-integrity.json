@@ -1,8 +1,8 @@
 {
-  "generated_at": "2026-11-16T08:23:38.801Z",
+  "generated_at": "2026-12-08T17:14:43.801Z",
   "note": "Hashes cover <main> only. Head metadata may change without failing integrity.",
-  "sites/research/index.html": "be863a42c7123f7d87558cb500c11775c2b48634612e1eddf26feccb787f62be",
-  "sites/writing/index.html": "a113814017dc1da76985f85b5f3c004158f6e06e80f4aefe1f80222dbb14cd17",
-  "sites/research/portfolio/index.html": "67eba0fb0d74fcd66a8cff14aebc2caf13fe3d6b6752092d3dd5902501801932",
-  "sites/writing/portfolio/index.html": "94cdd50a2788d70306e041e29e6e3590a11691d7b9bef2221428eccd560c08e0"
+  "sites/research/index.html": "93e260455e74f69ceae9ea5fb1d8694b33296d3f5465e76a98eb54a5ba743c9b",
+  "sites/writing/index.html": "e776f307a4cb189adcaa51b042ce1ed0420fbc364ca2e39cb726827706c9f1e0",
+  "sites/research/portfolio/index.html": "e898d5ad8544fa7e8981a7e2f44f30a151b1fb18dd5469b4228b9282732cdb50",
+  "sites/writing/portfolio/index.html": "4207bd473a01636ae9130d48d3e3f392b480fffce902dee7f5d4d874ef21fd78"
 }
