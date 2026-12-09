@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>OpenAPI; life.ayushrai.site API; Ayush Rai</title>
+  <meta name="description" content="Human overview of the life.ayushrai.site OpenAPI document, with a link to the machine-readable JSON.">
+  <link rel="canonical" href="https://life.ayushrai.site/developers/openapi">
+  <link rel="alternate" type="application/openapi+json" href="https://life.ayushrai.site/openapi.json">
+  <link rel="icon" href="/assets/icons/favicon.svg" type="image/svg+xml">
+  <meta property="og:title" content="OpenAPI; life.ayushrai.site API; Ayush Rai">
+  <meta property="og:description" content="Overview of the life.ayushrai.site OpenAPI contract.">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://life.ayushrai.site/developers/openapi">
+  <meta property="og:image" content="https://life.ayushrai.site/assets/images/portraits/ayush-rai--workspace-2024.jpg">
+  <script>
+    (function () {
+      try {
+        if (localStorage.getItem("theme") === "dark") {
+          document.documentElement.setAttribute("data-theme", "dark");
+        }
+      } catch (e) {}
+    })();
+  </script>
+  <link rel="stylesheet" href="/styles/site.css?v=20261209b">
+  <script defer src="/_vercel/insights/script.js"></script>
+</head>
+<body>
+  <a class="skip-link" href="#content">Skip to content</a>
+  <main id="content" class="page knowledge-page">
+    <nav class="section-label" aria-label="Breadcrumb"><a href="/">Home</a> / <a href="/developers/">Developers</a> / OpenAPI</nav>
+    <h1>OpenAPI</h1>
+    <p class="tagline">Machine-readable contract for the free, read-only life.ayushrai.site API.</p>
+    <p>Browsers that open the raw JSON file see code, not a page. Use this overview, then download the spec when you need it.</p>
+    <p><a class="resume-btn" href="/openapi.json">Download openapi.json</a></p>
+
+    <section aria-labelledby="endpoints">
+      <h2 id="endpoints">Main endpoints</h2>
+      <ul>
+        <li><code>GET /ask</code> and <code>POST /ask</code>; ask a public question</li>
+        <li><code>GET /api/v1/sandbox</code>; zero-auth catalog</li>
+        <li><code>POST /api/v1/batch</code>; up to ten questions at once</li>
+        <li><code>POST /api/v1/jobs</code>; async job (<code>202</code> + poll <code>Location</code>)</li>
+        <li><code>GET /api/v1</code>; protected catalog (bearer <code>public-read</code>)</li>
+        <li><code>POST /oauth/register</code>, <code>POST /oauth/token</code>; free self-serve auth</li>
+      </ul>
+    </section>
+
+    <section aria-labelledby="errors">
+      <h2 id="errors">Errors</h2>
+      <p>The spec defines a typed <code>ErrorResponse</code> with <code>error.code</code>, <code>error.message</code>, <code>error.status</code>, and <code>error.hint</code>. API paths return JSON errors, not HTML.</p>
+    </section>
+
+    <p class="foot"><a href="/developers/">Developers</a> · <a href="/auth">Auth</a> · <a href="/developers/jobs">Jobs API</a> · <a href="/openapi.json">openapi.json</a></p>
+  </main>
+  <script src="/scripts/site-chrome.js" defer></script>
+</body>
+</html>

@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Pricing; life.ayushrai.site API; Ayush Rai</title>
+  <meta name="description" content="Pricing for life.ayushrai.site: all public agent and human reads are free. No paid API plans.">
+  <link rel="canonical" href="https://life.ayushrai.site/pricing">
+  <link rel="alternate" type="text/markdown" href="https://life.ayushrai.site/pricing.md">
+  <link rel="icon" href="/assets/icons/favicon.svg" type="image/svg+xml">
+  <meta property="og:title" content="Pricing; life.ayushrai.site API; Ayush Rai">
+  <meta property="og:description" content="All public reads on life.ayushrai.site are free.">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://life.ayushrai.site/pricing">
+  <meta property="og:image" content="https://life.ayushrai.site/assets/images/portraits/ayush-rai--workspace-2024.jpg">
+  <script>
+    (function () {
+      try {
+        if (localStorage.getItem("theme") === "dark") {
+          document.documentElement.setAttribute("data-theme", "dark");
+        }
+      } catch (e) {}
+    })();
+  </script>
+  <link rel="stylesheet" href="/styles/site.css?v=20261209b">
+  <script defer src="/_vercel/insights/script.js"></script>
+</head>
+<body>
+  <a class="skip-link" href="#content">Skip to content</a>
+  <main id="content" class="page knowledge-page">
+    <nav class="section-label" aria-label="Breadcrumb"><a href="/">Home</a> / <a href="/developers/">Developers</a> / Pricing</nav>
+    <h1>Pricing</h1>
+    <p class="tagline">life.ayushrai.site is a personal knowledge site. Public agent and human reads are free.</p>
+    <p>There are no paid API plans, seats, or metered usage on this domain.</p>
+
+    <section aria-labelledby="surfaces">
+      <h2 id="surfaces">Surfaces</h2>
+      <table class="skills-table">
+        <thead>
+          <tr><th>Surface</th><th>Price</th><th>Notes</th></tr>
+        </thead>
+        <tbody>
+          <tr><td>Markdown pages, llms.txt, sitemap</td><td>Free</td><td>No token</td></tr>
+          <tr><td>GET/POST /ask, GET /api/v1/sandbox</td><td>Free</td><td>No token</td></tr>
+          <tr><td>POST /api/v1/batch, POST /api/v1/jobs</td><td>Free</td><td>No token; jobs return 202 then poll</td></tr>
+          <tr><td>Product MCP and docs MCP</td><td>Free</td><td>Read-only public facts</td></tr>
+          <tr><td>Bearer public-read for /api/v1</td><td>Free</td><td>Non-secret token from <a href="/auth">Auth</a></td></tr>
+        </tbody>
+      </table>
+    </section>
+
+    <section aria-labelledby="limits">
+      <h2 id="limits">Limits</h2>
+      <p>Soft rate-limit headers advertise 120 requests per 60 seconds per client. Batch and jobs accept at most 10 queries per request. Nothing here sells credits or private data access.</p>
+    </section>
+
+    <p class="foot"><a href="/">Home</a> · <a href="/developers/">Developers</a> · <a href="/pricing.md">pricing.md</a> · <a href="/auth">Auth</a></p>
+  </main>
+  <script src="/scripts/site-chrome.js" defer></script>
+</body>
+</html>

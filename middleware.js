@@ -43,6 +43,8 @@ const KNOWN_SEGMENTS = new Set([
   "sdk",
   "cli",
   "resume",
+  "auth",
+  "pricing",
   "skills",
   ".well-known",
 ]);

@@ -356,6 +356,7 @@
     btn.className = "site-chrome__search";
     btn.setAttribute("data-site-search-open", "");
     btn.setAttribute("aria-label", "Search this site");
+    btn.setAttribute("title", "Search this site (press /)");
     btn.textContent = "Search";
     chrome.insertBefore(btn, chrome.firstChild);
     btn.addEventListener("click", function () {

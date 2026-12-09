@@ -23,8 +23,21 @@
   <main id="content" class="page knowledge-page">
     <h1>life.ayushrai.site API</h1>
     <p class="tagline">Developer portal for the free, read-only life.ayushrai.site API. Nothing here writes data.</p>
-    <p>Looking for a human page? Use <a href="/sites/search">site search</a> (press <kbd>/</kbd> anywhere) or open <a href="/about/story">Story</a>, <a href="/sites/projects-and-learning">Projects &amp; Learning</a>, or <a href="/sites/contact">Contact</a>.</p>
-    <p><a href="/mcp">MCP</a> · <a href="/sdk">SDK</a> · <a href="/cli">CLI</a> · <a href="/openapi.json">OpenAPI</a> · <a href="/api/v1/sandbox/">Sandbox</a> · <a href="/auth.md">Auth</a></p>
+    <p>Looking for a human page? Use <a href="/sites/search">site search</a> (press <kbd>/</kbd> or the top-right Search control) or open <a href="/about/story">Story</a>, <a href="/sites/projects-and-learning">Projects &amp; Learning</a>, or <a href="/sites/contact">Contact</a>.</p>
+
+    <section aria-labelledby="map">
+      <h2 id="map">Start here</h2>
+      <p>These are readable HTML pages. Raw JSON or markdown files are linked from each page for agents.</p>
+      <ul class="related-links">
+        <li><a href="/auth">Auth</a>; free public-read bearer token</li>
+        <li><a href="/pricing">Pricing</a>; everything listed is free</li>
+        <li><a href="/developers/openapi">OpenAPI overview</a>; then <a href="/openapi.json">openapi.json</a></li>
+        <li><a href="/developers/jobs">Jobs API</a>; async <code>202</code> + poll</li>
+        <li><a href="/mcp">MCP servers</a> · <a href="/sdk">SDK</a> · <a href="/cli">CLI</a></li>
+        <li><a href="/sandbox/">Sandbox page</a> · <a href="/api/v1/sandbox/">live sandbox JSON</a></li>
+        <li><a href="/developers/deprecation/">Versioning and deprecation</a></li>
+      </ul>
+    </section>
 
     <section aria-labelledby="quickstart">
       <h2 id="quickstart">Quickstart</h2>
@@ -42,8 +55,8 @@ curl -sS https://life.ayushrai.site/api/v1/sandbox</code></pre>
 
     <section aria-labelledby="api">
       <h2 id="api">API</h2>
-      <p>Documentation for agents starts at <a href="/llms.txt">llms.txt</a> and the <a href="/openapi.json">OpenAPI document</a>. The API catalog is at <a href="/.well-known/api-catalog">/.well-known/api-catalog</a>. <code>GET /ask/</code> answers a question. <code>POST /api/v1/batch/</code> answers up to ten questions immediately. <code>POST /api/v1/jobs/</code> returns <code>202 Accepted</code> with a <code>Location</code> poll URL for the same read-only answers. Directory URLs may omit a trailing slash. <code>GET /api</code> and <code>GET /api/v1</code> return <code>401</code> with <code>WWW-Authenticate</code> until you follow <a href="/auth.md">auth.md</a>. Errors are JSON with <code>error.code</code>, <code>error.message</code>, and links to docs. List responses accept <code>page</code> and <code>limit</code>. Responses advertise soft <code>RateLimit-*</code> headers (120 per 60 seconds). POST callers may send <code>Idempotency-Key</code>.</p>
-      <p>There is no private API key to provision. Self-serve registration is free and instant: <code>POST /oauth/register</code> (RFC 7591 dynamic client registration) returns a public <code>client_id</code>, and <code>POST /oauth/token</code> returns the non-secret bearer <code>public-read</code>, which only repeats the public pages. Anonymous registration at <code>/agent/identity</code> works too. Use the sandbox when you want to skip that handshake. Public pricing is documented in <a href="/pricing.md">pricing.md</a> (everything listed there is free). Versioning and Sunset rules are on the <a href="/developers/deprecation/">deprecation policy</a> page.</p>
+      <p>Documentation for agents starts at <a href="/llms.txt">llms.txt</a> and the <a href="/developers/openapi">OpenAPI overview</a> (<a href="/openapi.json">JSON</a>). The API catalog is at <a href="/.well-known/api-catalog">/.well-known/api-catalog</a>. <code>GET /ask/</code> answers a question. <code>POST /api/v1/batch/</code> answers up to ten questions immediately. <code>POST /api/v1/jobs/</code> returns <code>202 Accepted</code> with a <code>Location</code> poll URL; see the <a href="/developers/jobs">Jobs API guide</a>. Directory URLs may omit a trailing slash. <code>GET /api</code> and <code>GET /api/v1</code> return <code>401</code> with <code>WWW-Authenticate</code> until you follow <a href="/auth">Auth</a>. Errors are JSON with <code>error.code</code>, <code>error.message</code>, and links to docs. List responses accept <code>page</code> and <code>limit</code>. Responses advertise soft <code>RateLimit-*</code> headers (120 per 60 seconds). POST callers may send <code>Idempotency-Key</code>.</p>
+      <p>There is no private API key to provision. Self-serve registration is free and instant: <code>POST /oauth/register</code> (RFC 7591 dynamic client registration) returns a public <code>client_id</code>, and <code>POST /oauth/token</code> returns the non-secret bearer <code>public-read</code>, which only repeats the public pages. Anonymous registration at <code>/agent/identity</code> works too. Use the sandbox when you want to skip that handshake. Public pricing is on <a href="/pricing">Pricing</a> (everything listed is free). Versioning and Sunset rules are on the <a href="/developers/deprecation/">deprecation policy</a> page.</p>
       <pre><code>curl -sS -X POST https://life.ayushrai.site/api/v1/jobs/ \
   -H 'content-type: application/json' \
   -d '{"queries":["Who is Ayush Rai?","projects"]}'</code></pre>
@@ -88,7 +101,7 @@ life-ayushrai sandbox</code></pre>
       <p>The repository is <a href="https://github.com/ayushrai-hub/LifeOS" rel="noopener noreferrer">ayushrai-hub/LifeOS</a>. Coding agents should read <a href="https://github.com/ayushrai-hub/LifeOS/blob/main/AGENTS.md" rel="noopener noreferrer">AGENTS.md</a>. Agent mode JSON is at <a href="/?mode=agent"><code>/?mode=agent</code></a>.</p>
     </section>
 
-    <p class="foot"><a href="/">Home</a> · <a href="/auth.md">auth.md</a> · <a href="/llms.txt">llms.txt</a> · <a href="/api/v1/jobs">Jobs</a></p>
+    <p class="foot"><a href="/">Home</a> · <a href="/auth">Auth</a> · <a href="/pricing">Pricing</a> · <a href="/developers/jobs">Jobs</a> · <a href="/llms.txt">llms.txt</a></p>
   </main>
   <script src="/scripts/site-chrome.js" defer></script>
 </body>

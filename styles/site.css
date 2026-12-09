@@ -843,6 +843,11 @@ samp {
   opacity: 0.9;
 }
 
+.home-dev-note {
+  margin: 0.5rem 0 0;
+  font-size: var(--text-small);
+}
+
 .home-ask {
   margin: 1.25rem 0 0;
 }

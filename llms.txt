@@ -78,7 +78,9 @@ Do not use this site to send messages as Ayush, to collect secrets, or to answer
 - [life.ayushrai.site MCP plugin map](https://life.ayushrai.site/mcp.json): machine-readable MCP server URLs
 - [life.ayushrai.site SDK](https://life.ayushrai.site/sdk): JavaScript, Python, and Go clients
 - [life.ayushrai.site CLI](https://life.ayushrai.site/cli): `life-ayushrai` command-line client
-- [life.ayushrai.site auth guide](https://life.ayushrai.site/auth.md): public-read bearer flow
+- [life.ayushrai.site Auth](https://life.ayushrai.site/auth): public-read bearer flow ([auth.md](https://life.ayushrai.site/auth.md))
+- [life.ayushrai.site OpenAPI overview](https://life.ayushrai.site/developers/openapi): human page for the OpenAPI contract
+- [life.ayushrai.site Jobs API](https://life.ayushrai.site/developers/jobs): async 202 + Location
 - [Self-serve client registration](https://life.ayushrai.site/oauth/register): POST JSON (RFC 7591), free and instant
 - [API sandbox](https://life.ayushrai.site/api/v1/sandbox/): zero-auth catalog (`X-Sandbox: true`)
 - [Async jobs API](https://life.ayushrai.site/api/v1/jobs/): 202 Accepted + Location polling

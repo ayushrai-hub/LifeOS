@@ -207,10 +207,12 @@ async function main() {
     assert.match(read("scripts/webmcp.js"), /registerTool/);
     assert.match(home, /src="\/scripts\/webmcp\.js"/);
     assert.match(home, /life\.ayushrai\.site personal website|Life and Work Blog Website/);
-    assert.match(home, /smithery\.ai\/servers\/ayushrai0211\/life-ayushrai/);
-    assert.match(home, /href="\/openapi\.json"/);
-    assert.match(home, /href="\/auth\.md"/);
-    assert.match(home, /href="\/pricing"/);
+    assert.match(home, /href="\/developers\/"/);
+    assert.match(home, /href="\/sites\/search"/);
+    assert.match(read("sites/developers/index.html"), /href="\/openapi\.json"/);
+    assert.match(read("sites/developers/index.html"), /href="\/auth"/);
+    assert.match(read("sites/developers/index.html"), /href="\/pricing"/);
+    assert.match(read("sites/developers/index.html"), /smithery\.ai\/servers\/ayushrai0211\/life-ayushrai/);
   });
 
   check("trust pages are long enough", () => {

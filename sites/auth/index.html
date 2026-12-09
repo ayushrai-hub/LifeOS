@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Auth; life.ayushrai.site API; Ayush Rai</title>
+  <meta name="description" content="How to get the free public-read bearer token for the life.ayushrai.site API. Sandbox and /ask need no token.">
+  <link rel="canonical" href="https://life.ayushrai.site/auth">
+  <link rel="alternate" type="text/markdown" href="https://life.ayushrai.site/auth.md">
+  <link rel="icon" href="/assets/icons/favicon.svg" type="image/svg+xml">
+  <meta property="og:title" content="Auth; life.ayushrai.site API; Ayush Rai">
+  <meta property="og:description" content="Free public-read bearer token for the life.ayushrai.site API.">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://life.ayushrai.site/auth">
+  <meta property="og:image" content="https://life.ayushrai.site/assets/images/portraits/ayush-rai--workspace-2024.jpg">
+  <script>
+    (function () {
+      try {
+        if (localStorage.getItem("theme") === "dark") {
+          document.documentElement.setAttribute("data-theme", "dark");
+        }
+      } catch (e) {}
+    })();
+  </script>
+  <link rel="stylesheet" href="/styles/site.css?v=20261209b">
+  <script defer src="/_vercel/insights/script.js"></script>
+</head>
+<body>
+  <a class="skip-link" href="#content">Skip to content</a>
+  <main id="content" class="page knowledge-page">
+    <nav class="section-label" aria-label="Breadcrumb"><a href="/">Home</a> / <a href="/developers/">Developers</a> / Auth</nav>
+    <h1>Auth</h1>
+    <p class="tagline">Free public-read access for the life.ayushrai.site API. Nothing here sells seats or private data.</p>
+
+    <section aria-labelledby="no-token">
+      <h2 id="no-token">No token needed</h2>
+      <p>These work without registration:</p>
+      <ul>
+        <li><a href="/ask?query=Who%20is%20Ayush%20Rai">GET /ask</a></li>
+        <li><a href="/api/v1/sandbox/">GET /api/v1/sandbox</a></li>
+        <li>Public HTML and markdown pages, <a href="/llms.txt">llms.txt</a></li>
+      </ul>
+    </section>
+
+    <section aria-labelledby="self-serve">
+      <h2 id="self-serve">Self-serve public-read token</h2>
+      <p>Protected paths such as <code>GET /api/v1</code> return <code>401</code> with <code>WWW-Authenticate</code> until you register. Registration is free and instant.</p>
+      <ol>
+        <li><code>POST /oauth/register</code> (RFC 7591) with a public client body. You get a <code>client_id</code>.</li>
+        <li><code>POST /oauth/token</code> to receive the non-secret bearer <code>public-read</code>.</li>
+        <li>Call <code>GET /api/v1</code> with <code>Authorization: Bearer public-read</code>.</li>
+      </ol>
+      <pre><code>curl -sS -X POST https://life.ayushrai.site/oauth/register \
+  -H 'content-type: application/json' \
+  -d '{"client_name":"demo","redirect_uris":["https://example.com/cb"],"token_endpoint_auth_method":"none","grant_types":["client_credentials"]}'
+
+curl -sS -X POST https://life.ayushrai.site/oauth/token \
+  -H 'content-type: application/json' \
+  -d '{"grant_type":"client_credentials","client_id":"YOUR_CLIENT_ID"}'</code></pre>
+      <p>Anonymous registration at <a href="/agent/identity"><code>/agent/identity</code></a> also works. Full machine-readable copy: <a href="/auth.md">auth.md</a>.</p>
+    </section>
+
+    <section aria-labelledby="next">
+      <h2 id="next">Next</h2>
+      <ul class="related-links">
+        <li><a href="/developers/">Developer portal</a></li>
+        <li><a href="/pricing">Pricing</a> (everything listed is free)</li>
+        <li><a href="/openapi.json">OpenAPI JSON</a> · <a href="/developers/openapi">OpenAPI overview</a></li>
+        <li><a href="/api/v1/sandbox/">Sandbox</a></li>
+      </ul>
+    </section>
+
+    <p class="foot"><a href="/">Home</a> · <a href="/developers/">Developers</a> · <a href="/auth.md">auth.md</a></p>
+  </main>
+  <script src="/scripts/site-chrome.js" defer></script>
+</body>
+</html>
