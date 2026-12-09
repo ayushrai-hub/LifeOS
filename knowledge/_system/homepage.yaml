@@ -34,15 +34,11 @@ doors_nav:
   - skills
   - articles
   - work
-  - learning
-  - currently-reading
   - about
   - story
   - resume
   - contact
   - search
-  - conferences
-  - autonomous-ai
 
 # Root-absolute paths so links work when the homepage is served at / (canonical).
 doors:

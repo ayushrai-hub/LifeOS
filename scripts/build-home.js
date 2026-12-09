@@ -653,7 +653,7 @@ function renderHtml(home) {
     })();
   </script>
   <link rel="icon" href="/assets/icons/favicon.svg" type="image/svg+xml">
-  <link rel="stylesheet" href="/styles/site.css?v=20261209pub">
+  <link rel="stylesheet" href="/styles/site.css?v=20261209q">
 ${schemaHtml}
   <script defer src="/_vercel/insights/script.js" data-deferred="insights"></script>
 </head>
