@@ -31,6 +31,8 @@ function verifyHref(href) {
   else if (["/mcp", "/sdk", "/cli"].includes(u)) rel = path.join("sites", u.slice(1), "index.html");
   else if (u === "/articles") rel = "sites/articles/index.html";
   else if (u === "/resume") rel = "sites/resume/index.html";
+  else if (u === "/links") rel = "sites/links/index.html";
+  else if (u === "/other") rel = "sites/other/index.html";
   else rel = path.join("sites", u.slice(1), "index.html");
   return fs.existsSync(path.join(ROOT, rel));
 }
@@ -41,20 +43,32 @@ function renderHtml(data) {
     .join("\n      ");
   const sections = data.categories
     .map((c) => {
-      const items = c.entries
+      const rows = c.entries
         .map(
-          (e) => `      <li class="other-item">
-        <p class="other-item__title"><a href="${escapeHtml(e.href)}">${escapeHtml(e.title)}</a></p>
-        <p>${escapeHtml(e.description)}</p>
-      </li>`
+          (e) => `          <tr>
+            <th scope="row"><a href="${escapeHtml(e.href)}">${escapeHtml(e.title)}</a></th>
+            <td><a href="${escapeHtml(e.href)}"><code>${escapeHtml(e.href)}</code></a></td>
+            <td>${escapeHtml(e.description)}</td>
+          </tr>`
         )
         .join("\n");
       return `
     <section aria-labelledby="${escapeHtml(c.id)}">
       <h2 id="${escapeHtml(c.id)}">${escapeHtml(c.label)}</h2>
-      <ul class="other-list">
-${items}
-      </ul>
+      <div class="reading-table-wrap links-table-wrap" tabindex="0">
+        <table class="reading-table skills-table links-table">
+          <thead>
+            <tr>
+              <th scope="col">Page</th>
+              <th scope="col">Path</th>
+              <th scope="col">What you will find</th>
+            </tr>
+          </thead>
+          <tbody>
+${rows}
+          </tbody>
+        </table>
+      </div>
     </section>`;
     })
     .join("\n");
@@ -88,7 +102,7 @@ ${items}
 </head>
 <body>
   <a class="skip-link" href="#content">Skip to content</a>
-  <main id="content" class="page knowledge-page">
+  <main id="content" class="page knowledge-page page-wide">
     <nav class="section-label" aria-label="Breadcrumb"><a href="/">Home</a> / Other</nav>
     <p class="kicker">Directory</p>
     <h1>Other</h1>
@@ -97,7 +111,7 @@ ${items}
       ${toc}
     </nav>
 ${sections}
-    <p class="foot"><a href="/">Home</a> · <a href="/sites/search">Search</a> · <a href="/articles">Articles</a></p>
+    <p class="foot"><a href="/">Home</a> · <a href="/links">Links</a> · <a href="/sites/search">Search</a></p>
   </main>
   <script src="/scripts/site-chrome.js" defer></script>
 </body>
@@ -108,8 +122,10 @@ ${sections}
 function renderMarkdown(data) {
   const blocks = data.categories
     .map((c) => {
-      const items = c.entries.map((e) => `- [${e.title}](${ORIGIN}${e.href}): ${e.description}`).join("\n");
-      return `## ${c.label}\n\n${items}`;
+      const rows = c.entries
+        .map((e) => `| [${e.title}](${ORIGIN}${e.href}) | \`${e.href}\` | ${e.description.replace(/\|/g, "/")} |`)
+        .join("\n");
+      return `## ${c.label}\n\n| Page | Path | What you will find |\n| --- | --- | --- |\n${rows}`;
     })
     .join("\n\n");
   return `# Other
