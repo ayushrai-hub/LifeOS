@@ -1,12 +1,74 @@
 {
   "id": "skills.catalog",
   "title": "Skills",
-  "updated": "2026-12-08",
+  "updated": "2026-12-09",
   "html": "https://life.ayushrai.site/sites/skills",
   "markdown": "https://life.ayushrai.site/sites/skills/index.md",
   "json": "https://life.ayushrai.site/sites/skills/index.json",
   "agent_readable": true,
-  "intro": "What I use shows up next to the public work that proves it. Case studies live on [Projects and Learning](/sites/projects-and-learning). Agent experiments live on [Autonomous AI](/sites/autonomous-ai). Skill names link to official docs when I have verified the URL.",
+  "intro": "What I use shows up next to the public work that proves it. Case studies live on [Projects and Learning](/sites/projects-and-learning). Agent experiments live on [Autonomous AI](/sites/autonomous-ai). Articles live on [/articles](/articles). Skill names link to official docs when I have verified the URL. There are no star ratings.",
+  "relationships": [
+    {
+      "from": "Python",
+      "to": "FastAPI",
+      "why": "HTTP services and prototypes"
+    },
+    {
+      "from": "Python",
+      "to": "RAG",
+      "why": "Retrieval pipelines and local RAG apps"
+    },
+    {
+      "from": "FastAPI",
+      "to": "Vercel",
+      "why": "Public prototype deploy for GTM-Strato"
+    },
+    {
+      "from": "LangGraph",
+      "to": "RAG",
+      "why": "Routing, rewrite, and grading in Adaptive RAG"
+    },
+    {
+      "from": "RAG",
+      "to": "Qdrant",
+      "why": "Vector search behind Adaptive RAG"
+    },
+    {
+      "from": "RAG",
+      "to": "MongoDB",
+      "why": "Memory store in Adaptive RAG"
+    },
+    {
+      "from": "Local models (Ollama)",
+      "to": "RAG",
+      "why": "On-device mail RAG in MailU"
+    },
+    {
+      "from": "SQLite",
+      "to": "Postgres-portable schema design",
+      "why": "Massify data engine designed to move"
+    },
+    {
+      "from": "Docker",
+      "to": "Coding-agent evaluation",
+      "why": "Oracle and task environments in RLHF-tasks"
+    },
+    {
+      "from": "ICP drafting and scoring",
+      "to": "FastAPI",
+      "why": "GTM-Strato analyze API"
+    },
+    {
+      "from": "MCP",
+      "to": "Node.js",
+      "why": "Product and docs MCP handlers on this site"
+    },
+    {
+      "from": "HTML and CSS",
+      "to": "Public knowledge systems",
+      "why": "This static publication"
+    }
+  ],
   "domains": [
     {
       "id": "ai-ml",

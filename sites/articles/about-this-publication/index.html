@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>About this publication; Ayush Rai</title>
+  <meta name="description" content="What life.ayushrai.site is for, how pages connect, and how new articles get published without inventing biography.">
+  <link rel="canonical" href="https://life.ayushrai.site/articles/about-this-publication">
+  <link rel="alternate" type="text/markdown" href="https://life.ayushrai.site/articles/about-this-publication/index.md">
+  <link rel="icon" href="/assets/icons/favicon.svg" type="image/svg+xml">
+  <meta property="og:title" content="About this publication; Ayush Rai">
+  <meta property="og:description" content="What life.ayushrai.site is for, how pages connect, and how new articles get published without inventing biography.">
+  <meta property="og:type" content="article">
+  <meta property="og:url" content="https://life.ayushrai.site/articles/about-this-publication">
+  <meta property="og:image" content="https://life.ayushrai.site/assets/images/portraits/ayush-rai--workspace-2024.jpg">
+  <script>
+    (function () {
+      try {
+        if (localStorage.getItem("theme") === "dark") {
+          document.documentElement.setAttribute("data-theme", "dark");
+        }
+      } catch (e) {}
+    })();
+  </script>
+  <link rel="stylesheet" href="/styles/site.css?v=20261209pub">
+  <script defer src="/_vercel/insights/script.js"></script>
+</head>
+<body>
+  <div class="article-progress" id="article-progress" hidden></div>
+  <a class="skip-link" href="#content">Skip to content</a>
+  <main id="content" class="page knowledge-page article-page">
+    <nav class="section-label" aria-label="Breadcrumb"><a href="/">Home</a> / <a href="/articles">Articles</a> / About this publication</nav>
+    <p class="kicker">Article</p>
+    <h1>About this publication</h1>
+    <p class="article-meta">2026-12-09 · 1 min read · meta</p>
+<nav class="article-toc" aria-label="On this page"><strong>On this page</strong><ul><li><a href="#what-you-will-find">What you will find</a></li><li><a href="#how-articles-are-published">How articles are published</a></li><li><a href="#how-to-scrape-this-site-as-an-agent">How to scrape this site as an agent</a></li><li><a href="#what-this-is-not">What this is not</a></li></ul></nav>
+<p>life.ayushrai.site is Ayush Rai's personal knowledge base and engineering publication. It is generated from the LifeOS repository. Pages are static HTML and markdown. Facts on the site are limited to what the knowledge notes already say.</p>
+<h2 id="what-you-will-find">What you will find</h2>
+<ul>
+<li><strong>Projects and Learning:</strong> case studies with problem, approach, how the system works, stack, status, and Loom walkthroughs when a recording exists.</li>
+<li><strong>Skills:</strong> domains tied to public work, plus a relationship map of how those tools connect in practice.</li>
+<li><strong>Articles:</strong> longer writing on approaches, architecture, experiments, and opinions. Each article gets a permanent URL under <code>/articles/&lt;slug&gt;</code>.</li>
+<li><strong>Learning and reading:</strong> what is in progress, without claiming finished products that are not shipped.</li>
+<li><strong>Resume and contact:</strong> professional surfaces for hiring and collaboration.</li>
+</ul>
+<h2 id="how-articles-are-published">How articles are published</h2>
+<p>Articles live as Markdown files under <code>knowledge/articles/</code>. The build step writes <code>/articles</code> and <code>/articles/&lt;slug&gt;</code>. Drafts use <code>status: draft</code> and stay off the public index. Publishing means setting <code>status: published</code>, rebuilding, and deploying.</p>
+<p>There is no public write API and no browser-only editor that pretends to save. Edit the files locally or through the repository, then ship.</p>
+<h2 id="how-to-scrape-this-site-as-an-agent">How to scrape this site as an agent</h2>
+<p>Prefer markdown. Send <code>Accept: text/markdown</code> to any page, or open <code>/site.json</code> and <code>/site.md</code>. Start from <code>/llms.txt</code>.</p>
+<h2 id="what-this-is-not">What this is not</h2>
+<p>This is not a marketing site and not a claim of production usage beyond what each case study states. Status labels such as <code>public-code</code>, <code>synthetic-demo</code>, <code>live</code>, and <code>in-progress</code> mean what the Projects and Learning index says they mean.</p>
+
+
+    <p class="foot">
+      
+      
+      
+      
+      <a href="/articles">All articles</a>
+    </p>
+  </main>
+  <script src="/scripts/site-chrome.js" defer></script>
+  <script src="/scripts/article-reading.js" defer></script>
+</body>
+</html>

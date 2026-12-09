@@ -10,15 +10,15 @@ Intro: not published yet.
 
 Walkthrough: not published yet.
 
-## Problem
+## The problem
 
 A LinkedIn profile is a thin slice of a network. The official data export has more, but it arrives as files that are hard to search as people, companies, and conversations.
 
-## What I built
+## What exists
 
 A public repository. You upload the ZIP that LinkedIn emails you. The app normalises files into people, companies, roles, schools, and conversations, resolves duplicates, and builds dashboard, search, filters, company views, and a network graph.
 
-## Approach
+## Approach and decisions
 
 Every number is a count over rows from the export. Inferences stay inside a small, labelled set of relationship signals. This is not a scrape of other people's accounts.
 
@@ -26,7 +26,7 @@ Every number is a count over rows from the export. Inferences stay inside a smal
 
 Import pipeline, entity merge, and the public repository.
 
-## What I plan to improve
+## Current state and next
 
 Keep the public page aligned with the repository. No hosted URL is claimed here.
 

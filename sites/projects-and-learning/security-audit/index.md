@@ -10,19 +10,19 @@ Intro: not published yet.
 
 Walkthrough: not published yet.
 
-## Problem
+## The problem
 
 Host security inventory often depends on third-party agents. A portable, non-destructive collector is useful when the requirement is evidence, not remediation.
 
-## What I built
+## What exists
 
 A read-only cross-platform toolkit: Python secaudit plus a preserved macOS DFIR shell framework. Findings can carry MITRE ATT&CK mappings and multi-format reports.
 
-## Approach
+## Approach and decisions
 
 Collect only. Do not change the host. Map findings to ATT&CK where the module supports it. Depth of each OS module is not claimed beyond the repository.
 
-## How it works
+## How the system works
 
 Collectors inventory the host and emit findings. The safety model is read-only.
 

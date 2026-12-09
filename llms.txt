@@ -38,6 +38,7 @@ Do not use this site to send messages as Ayush, to collect secrets, or to answer
 - [Homepage (Markdown)](https://life.ayushrai.site/index.md)
 - [Full site index (JSON)](https://life.ayushrai.site/site.json)
 - [Full site corpus (Markdown)](https://life.ayushrai.site/site.md)
+- [Articles](https://life.ayushrai.site/articles)
 - [Traffic classes API](https://life.ayushrai.site/api/v1/traffic)
 - [Agent mode JSON](https://life.ayushrai.site/?mode=agent)
 - [Developer portal](https://life.ayushrai.site/developers/)

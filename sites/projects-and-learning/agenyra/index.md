@@ -10,15 +10,15 @@ Intro: not published yet.
 
 Walkthrough: not published yet.
 
-## Problem
+## The problem
 
 AI products need a way to be represented and found. Discovery and placement are still earlier than representation and onboarding.
 
-## What I built
+## What exists
 
 Public repositories for the concept and product surface. A write-up lives on ayushrai.site. This page does not claim a live product domain.
 
-## Approach
+## Approach and decisions
 
 Start with structured representation and builder onboarding rather than claiming a finished marketplace.
 
@@ -30,7 +30,7 @@ Product surface and public code.
 
 Name the stage honestly. Onboarding is not discovery. Postponed is clearer than a broken live link.
 
-## What I plan to improve
+## Current state and next
 
 Resume when the product surface is ready to be public again.
 

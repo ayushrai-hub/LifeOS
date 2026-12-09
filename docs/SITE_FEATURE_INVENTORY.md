@@ -4,7 +4,8 @@ Classification of public navigation and developer surfaces on life.ayushrai.site
 
 | Item | Audience | Purpose | Status |
 |------|----------|---------|--------|
-| Homepage `/` | Everyone | Brand, doors, find, ask | Functional |
+| Homepage `/` | Everyone | Brand, publication doors, ask | Functional |
+| Articles `/articles` | Everyone | Markdown publishing index + permanent slugs | Functional (`knowledge/articles/`) |
 | Story `/about/story` | Humans, agents | Background / Seoni / education | Functional; now in door nav + search aliases |
 | About `/about` | Everyone | Hub + explore map | Functional |
 | Search `/sites/search` | Everyone | Deterministic keyword search | Functional (build-time index, no LLM) |

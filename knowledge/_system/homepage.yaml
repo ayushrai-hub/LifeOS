@@ -16,49 +16,33 @@ version: 0.4.0
 name: Ayush Rai
 
 # Visible site heading under the H1 name.
-brand: "Life and Work Blog Website."
+brand: "Engineering publication and personal knowledge base."
 
 # Search / social title (visible H1 stays `name`).
-seo_title: "Ayush Rai; life.ayushrai.site Life and Work Blog Website"
+seo_title: "Ayush Rai; life.ayushrai.site engineering publication"
 
 tagline: "Indie Builder (Engineer) shipping products, services, then AI Engineer designing and shipping production LLM applications, RAG systems, and evaluation pipelines."
 
-seo_description: "life.ayushrai.site is Ayush Rai's personal website and public knowledge base in Bhopal: LLM applications, RAG systems, evaluation pipelines, projects, career notes, and a free read-only API."
+seo_description: "life.ayushrai.site is Ayush Rai's engineering publication and personal knowledge base in Bhopal: projects, skills, articles, Loom walkthroughs, and a free read-only API."
 
 intro:
-  - "Personal knowledge system: what I ship, what broke, and what I would do differently. Evidence lives in the pages below. Start wherever curiosity points."
+  - "An independent engineering publication: how I think, what I build, what broke, and what I would do differently. Start with a project, a skill, or an article."
 
-# Primary browse links on the homepage (order matters).
+# Primary browse links on the homepage (order matters). Keep this short; archive doors stay in YAML for deep links.
 doors_nav:
-  - about
-  - story
-  - work
-  - conferences
   - projects-and-learning
-  - projects
-  - engineering
-  - ai
   - skills
+  - articles
+  - work
   - learning
   - currently-reading
-  - research
-  - writing
-  - portfolios
-  - domains
-  - products
-  - resumes
+  - about
+  - story
   - resume
-  - impact
-  - business
-  - systems
-  - open-source
-  - communities
-  - timeline
-  - gallery
-  - fitness
-  - reading
   - contact
   - search
+  - conferences
+  - autonomous-ai
 
 # Root-absolute paths so links work when the homepage is served at / (canonical).
 doors:
@@ -68,6 +52,8 @@ doors:
   work: "/sites/work"
   conferences: "/sites/conferences"
   interests: "/sites/interests"
+  articles: "/articles"
+  autonomous-ai: "/sites/autonomous-ai"
   projects-and-learning: "/sites/projects-and-learning"
   projects: "/sites/projects"
   engineering: "/sites/engineering"

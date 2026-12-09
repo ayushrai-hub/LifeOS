@@ -10,19 +10,19 @@ Intro: not published yet.
 
 Walkthrough: not published yet.
 
-## Problem
+## The problem
 
 Personal growth is often solitary. People looking for a growth companion, rather than a casual chat app, need a way to share check-ins, goals, and support with a paired counterpart.
 
-## What I built
+## What exists
 
 A public GitHub repository: React and Vite TypeScript frontend, landing sections, and dashboard feature UIs. A prior Vercel deploy is not claimed live while it fails.
 
-## Approach
+## Approach and decisions
 
 The product frames paired accountability (Mitra) so two people share check-ins, goals, a journal, and shared tasks. Backend pairing infrastructure is not claimed here beyond what the repository shows.
 
-## How it works
+## How the system works
 
 The public surface is a TypeScript frontend. Pairing, check-ins, and shared tasks are described in the product notes; this page does not invent a backend architecture that is not in the repository.
 
@@ -34,7 +34,7 @@ Product framing and the public frontend.
 
 A growth companion is a relationship, not a feed. I do not publish user counts or pairing metrics. A broken deploy is not a live product.
 
-## What I plan to improve
+## Current state and next
 
 Add a live URL here only when a public deploy is confirmed open again.
 

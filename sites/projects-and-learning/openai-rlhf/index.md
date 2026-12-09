@@ -10,19 +10,19 @@ Intro: not published yet.
 
 Walkthrough: not published yet.
 
-## Problem
+## The problem
 
 Coding-evaluation work needs a corpus, a way to generate and validate tasks, and a runner. The repository name includes RLHF; the contents are evaluation and preference-comparison infrastructure, not a training pipeline.
 
-## What I built
+## What exists
 
 Evaluation infrastructure with a task generator, test runner, JSONL exporter, validation tooling, automated test suites, preference comparison tasks, and technical documentation. The knowledge notes record a large evaluation corpus in the repository.
 
-## Approach
+## Approach and decisions
 
 Treat the work as evaluation engineering. Do not describe it as PPO or DPO training. Preference comparison is a task format, not a claim that I trained a reward model here.
 
-## How it works
+## How the system works
 
 Tasks are generated, validated, and exported. A test runner executes them. Preference-comparison items live beside coding-eval items.
 
@@ -34,7 +34,7 @@ Corpus tooling, generator, runner, and documentation.
 
 Repository names leak. The page has to say what the code does, not what the folder is called.
 
-## What I plan to improve
+## Current state and next
 
 Keep trainer language off this page unless the repository itself documents training.
 

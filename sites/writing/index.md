@@ -2,14 +2,19 @@
 
  Durable essays and careful notes.
 
- Writing is how thinking survives a week later. Essays, notes, and documentation belong here when they explain a decision, a failure, or a method someone else could reuse.
+ Writing is how thinking survives a week later. Published pieces now live under [Articles](/articles) with permanent URLs. Notes and archive links remain below.
 
-- [Writing portfolio](/sites/writing/portfolio/)
-- [Blog](/sites/blog/)
-- [Notes](/sites/notes/)
-- [Writing domain](/sites/domains/writing/)
+ - [Articles](/articles) (canonical publishing index)
 
- [Home](/)
+ - [Writing portfolio](/sites/writing/portfolio/)
+
+ - [Blog](/sites/blog/)
+
+ - [Notes](/sites/notes/)
+
+ - [Writing domain](/sites/domains/writing/)
+
+ [Home](/) · [Articles](/articles)
 
 HTML page: https://life.ayushrai.site/sites/writing
 Markdown twin: https://life.ayushrai.site/sites/writing/index.md

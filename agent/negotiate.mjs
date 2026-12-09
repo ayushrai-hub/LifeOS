@@ -50,6 +50,7 @@ const SITES_ROOTS = new Set([
   "auth",
   "pricing",
   "skills",
+  "articles",
 ]);
 
 const SKIP_MARKDOWN =

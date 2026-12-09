@@ -9,6 +9,12 @@
       "description": "Where Ayush Rai grew up in Seoni, Madhya Pradesh, why his family moved for English-medium education, and the questions he keeps working on."
     },
     {
+      "file": "sites/resume/index.html",
+      "path": "/resume",
+      "title": "Resume; Ayush Rai",
+      "description": "Canonical ATS-friendly resume for Ayush Rai, AI Software Engineer: FoCDoT experience, Adaptive RAG, RevenueRoles, SpiderWeb, and B.Tech CSE from LNCT Bhopal."
+    },
+    {
       "file": "sites/ai/index.html",
       "path": "/sites/ai",
       "title": "Artificial Intelligence; Ayush Rai",
@@ -307,12 +313,6 @@
       "path": "/sites/reading",
       "title": "Reading; Ayush Rai",
       "description": "Books, papers, and notes from what Ayush Rai reads."
-    },
-    {
-      "file": "sites/resume/index.html",
-      "path": "/resume",
-      "title": "Resume; Ayush Rai",
-      "description": "Canonical ATS-friendly resume for Ayush Rai, AI Software Engineer: FoCDoT experience, Adaptive RAG, RevenueRoles, SpiderWeb, and B.Tech CSE from LNCT Bhopal."
     },
     {
       "file": "sites/research/index.html",

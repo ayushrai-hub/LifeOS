@@ -10,15 +10,15 @@ Intro: not published yet.
 
 Walkthrough: not published yet.
 
-## Problem
+## The problem
 
 Revenue tooling demos often hide whether the pipeline ran on real accounts or on invented ones.
 
-## What I built
+## What exists
 
 A public repository that runs a synthetic revenue-intelligence workflow and shows it on a dashboard. Treat the demo as fiction-backed, not as production-grade analytics.
 
-## Approach
+## Approach and decisions
 
 Keep the evidence label honest: synthetic data end to end. Do not present the demo as live customer intelligence.
 
@@ -30,7 +30,7 @@ Prototype workflow, dashboard surface, and the public repository.
 
 Synthetic demos are useful when the label is visible. They are misleading when they read like production.
 
-## What I plan to improve
+## Current state and next
 
 Keep the case study aligned with the repository. Do not claim production readiness.
 

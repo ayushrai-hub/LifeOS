@@ -28,7 +28,7 @@
       } catch (e) {}
     })();
   </script>
-  <link rel="stylesheet" href="/styles/site.css?v=20261208">
+  <link rel="stylesheet" href="/styles/site.css?v=20261209pub">
   <script type="application/ld+json">
 {
   "@context": "https://schema.org",
@@ -81,16 +81,18 @@
   <a class="skip-link" href="#content">Skip to content</a>
   <main id="content" class="page knowledge-page">
     <nav class="section-label" aria-label="Breadcrumb"><a href="/">Home</a> / <a href="/sites/projects-and-learning">Projects &amp; Learning</a> / SoPia</nav>
+    <p class="kicker">Project</p>
     <h1>SoPia</h1>
     <p class="tagline">Deterministic SOP compliance auditor. Explicitly not a generative system.</p>
     <p class="meta">Public code · <time datetime="2026">2026</time> · Project</p>
+    <p class="workflow-strip" aria-label="Engineering path for this case study"><span>Problem</span><span class="arrow" aria-hidden="true">→</span><span>Approach</span><span class="arrow" aria-hidden="true">→</span><span>System</span><span class="arrow" aria-hidden="true">→</span><span>Stack</span><span class="arrow" aria-hidden="true">→</span><span>Lessons</span></p>
     <nav class="reading-toc" aria-label="On this page">
       <a href="#intro-video">Intro</a>
       <a href="#walkthrough">Walkthrough</a>
-      <a href="#problem">Problem</a>
-      <a href="#built">What I built</a>
-      <a href="#approach">Approach</a>
-      <a href="#how-it-works">How it works</a>
+      <a href="#problem">The problem</a>
+      <a href="#built">What exists</a>
+      <a href="#approach">Approach and decisions</a>
+      <a href="#how-it-works">How the system works</a>
       <a href="#contributions">What I did</a>
       <a href="#learned">What I learned</a>
       <a href="#stack">Stack</a>
@@ -98,33 +100,33 @@
 
     <section aria-labelledby="intro-video">
       <h2 id="intro-video">Intro</h2>
-      <p>A short intro to this project: what it is and why it exists.</p>
+      <p>A short intro to this project: what it is and why it exists. Watch only when a recording is published below.</p>
       <p class="muted loom-pending">I have not published an intro video for this one yet.</p>
     </section>
 
     <section aria-labelledby="walkthrough">
       <h2 id="walkthrough">Walkthrough</h2>
-      <p>This is where I talk through what I built and why, the problem, the technical decisions, how the system works, and what I would change.</p>
+      <p>Talk-through of what I built and why: the problem, technical decisions, how the system works, and what I would change.</p>
       <p class="muted loom-pending">I have not published a walkthrough video for this one yet. When I do, it will cover what I built and why, the problem, the approach, how the system works, and what I would change.</p>
     </section>
 
     <section aria-labelledby="problem">
-      <h2 id="problem">Problem</h2>
+      <h2 id="problem">The problem</h2>
       <p>Police case documentation for online-fraud FIRs needs compliance checking that does not hallucinate steps.</p>
     </section>
 
     <section aria-labelledby="built">
-      <h2 id="built">What I built</h2>
+      <h2 id="built">What exists</h2>
       <p>A rule-based scorer for FIR case files against predefined SOP steps, with verbatim extraction, immutable audit logging, a FastAPI backend, and a React frontend.</p>
     </section>
 
     <section aria-labelledby="approach">
-      <h2 id="approach">Approach</h2>
+      <h2 id="approach">Approach and decisions</h2>
       <p>No generative model in the scoring path. Trace every decision. Sample FIR data ships with the repository.</p>
     </section>
 
     <section aria-labelledby="how-it-works">
-      <h2 id="how-it-works">How it works</h2>
+      <h2 id="how-it-works">How the system works</h2>
       <p>A case file is scored against SOP steps. Extraction is verbatim. The log is an audit trail, not a chat.</p>
     </section>
 
@@ -147,8 +149,17 @@
       </ul>
     </section>
 
-    <p class="meta"><a href="https://github.com/ayushrai-hub/SoPia" rel="noopener noreferrer">GitHub</a> · Related: <a href="/sites/projects-and-learning/ias-system">IAS-system</a></p>
-    <p class="foot"><a href="/sites/projects-and-learning">Projects &amp; Learning</a> · <a href="/sites/work">Work</a> · <a href="/">Home</a></p>
+    <aside class="related-panel" aria-labelledby="continue">
+      <h2 id="continue">Continue</h2>
+      <ul class="related-links">
+        <li><a href="/sites/projects-and-learning">All projects and learning</a></li>
+        <li><a href="/sites/skills">Skills map</a></li>
+        <li><a href="/articles">Articles</a></li>
+        <li><a href="/sites/work">Work index</a></li>
+      </ul>
+      <p class="meta"><a href="https://github.com/ayushrai-hub/SoPia" rel="noopener noreferrer">GitHub</a> · Related: <a href="/sites/projects-and-learning/ias-system">IAS-system</a></p>
+    </aside>
+    <p class="foot"><a href="/sites/projects-and-learning">Projects &amp; Learning</a> · <a href="/">Home</a></p>
   </main>
   <script src="/scripts/site-chrome.js" defer></script>
 </body>

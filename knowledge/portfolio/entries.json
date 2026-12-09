@@ -53,7 +53,9 @@
       "featured": true,
       "loom": {
         "url": "https://www.loom.com/embed/285ed7d8d59f4e27af8e116131dad4d5",
-        "caption": "Walkthrough: paste a public URL, then facts versus hypotheses, ICP segments, and scores"
+        "caption": "Walkthrough: paste a public URL, then facts versus hypotheses, ICP segments, and scores",
+        "learn": "See how website facts stay separate from model guesses and how the local rubric scores ICP segments",
+        "related": "GTM engineering, FastAPI prototype, ICP scoring"
       },
       "problem": "GTM teams need an Ideal Customer Profile quickly. Doing that by hand from a website is slow, and AI tools often mix what the site said with what the model invented.",
       "built": "A public ICP Finder prototype. The Vercel app is FastAPI (HTML plus /api/analyze). Locally there is a Streamlit workspace. It reads up to five public pages, drafts three ICP segments with personas and prospecting filters, and scores those segments with a local Python rubric.",

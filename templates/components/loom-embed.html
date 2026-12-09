@@ -1,15 +1,21 @@
-<!-- Loom intro or walkthrough. Generated pages use build-portfolio.js / build-conferences.js.
-     Replace {{LOOM_ID}}, {{TITLE}}, and {{CAPTION}}. Share URL, embed URL, or id all work. -->
+<!-- Reusable Loom embed.
+     Replace {{LOOM_ID}}, {{TITLE}}, {{CAPTION}}, {{LEARN}}, {{RELATED}}.
+     Share URL, embed URL, or id all work in builders via scripts/lib/loom.js. -->
 <figure class="loom">
   <div class="loom-frame">
     <iframe
       src="https://www.loom.com/embed/{{LOOM_ID}}"
-      title="{{TITLE}} walkthrough"
+      title="{{TITLE}}"
       allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; fullscreen"
       allowfullscreen
       loading="lazy"></iframe>
   </div>
   <figcaption>{{CAPTION}}</figcaption>
+  <p class="loom-meta">
+    Why watch: {{LEARN}}.
+    Related: {{RELATED}}.
+    <a href="https://www.loom.com/share/{{LOOM_ID}}" rel="noopener noreferrer">Watch on Loom</a>
+  </p>
 </figure>
 
 <!-- Pending state when there is no recording yet: -->

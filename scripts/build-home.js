@@ -479,13 +479,18 @@ function learningFrontmatterDate(md) {
 const DOOR_LABELS = {
   ai: "AI",
   "open-source": "open source",
-  "projects-and-learning": "Projects & Learning",
+  "projects-and-learning": "Projects",
   conferences: "Conferences",
   skills: "Skills",
+  articles: "Articles",
   "autonomous-ai": "Autonomous AI",
   story: "Story",
   search: "Search",
   resume: "Resume",
+  learning: "Learning",
+  work: "Work",
+  about: "About",
+  contact: "Contact",
 };
 
 function renderHtml(home) {
@@ -648,7 +653,7 @@ function renderHtml(home) {
     })();
   </script>
   <link rel="icon" href="/assets/icons/favicon.svg" type="image/svg+xml">
-  <link rel="stylesheet" href="/styles/site.css?v=20261208p">
+  <link rel="stylesheet" href="/styles/site.css?v=20261209pub">
 ${schemaHtml}
   <script defer src="/_vercel/insights/script.js" data-deferred="insights"></script>
 </head>

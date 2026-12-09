@@ -10,19 +10,19 @@ Intro: not published yet.
 
 Walkthrough: not published yet.
 
-## Problem
+## The problem
 
 Manual review of Indian court judgments and police case files is slow. The work needs OCR, structured SOP scoring, and an audit trail.
 
-## What I built
+## What exists
 
 An audit pipeline with OCR, SOP compliance checks, a LangGraph flow, and a FastAPI service. The repository includes bilingual Hindi and English handling.
 
-## Approach
+## Approach and decisions
 
 OCR first, then structured checks, then scoring. Keep an audit trail. This page does not invent production deployment or case-volume metrics.
 
-## How it works
+## How the system works
 
 Documents are OCR'd, checked against SOP steps, and scored. A LangGraph pipeline orders the passes.
 

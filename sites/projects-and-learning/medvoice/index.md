@@ -10,19 +10,19 @@ Intro: not published yet.
 
 Walkthrough: not published yet.
 
-## Problem
+## The problem
 
 Wholesale pharmacy order entry is slow when every line is typed. Speech can propose a line, but identity, tax, and posting cannot be left to an unconstrained model.
 
-## What I built
+## What exists
 
 A public repository. Speech proposes a line; deterministic rules decide identity, tax, and posting. A write-up lives on ayushrai.site.
 
-## Approach
+## Approach and decisions
 
 Keep generative speech at the proposal step. Put identity, tax, and posting behind rules that can be audited.
 
-## How it works
+## How the system works
 
 A spoken line is a proposal. Deterministic checks decide whether it can be posted.
 

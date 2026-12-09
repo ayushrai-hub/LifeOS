@@ -135,6 +135,15 @@ const EXTRA_DOCS = [
     type: "page",
     keywords: ["search", "find", "index"],
   },
+  {
+    id: "articles",
+    path: "/articles",
+    title: "Articles",
+    description: "Engineering articles and notes with permanent URLs under /articles/<slug>.",
+    body: "articles writing blog essays opinions architecture publication",
+    type: "page",
+    keywords: ["articles", "writing", "blog"],
+  },
 ];
 
 function read(rel) {

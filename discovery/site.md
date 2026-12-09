@@ -11,12 +11,13 @@ This file concatenates public page markdown so agents can scrape one URL and rec
 3. Or send `Accept: text/markdown` (or a known AI crawler User-Agent) to any HTML page.
 4. Or walk `/sitemap.xml` and open each page's `index.md` twin.
 
-## Index (235 pages)
+## Index (236 pages)
 
 - [About](https://life.ayushrai.site/about/index.md)
 - [Story](https://life.ayushrai.site/about/story/index.md)
 - [Artificial Intelligence](https://life.ayushrai.site/sites/ai/index.md)
 - [Redirect](https://life.ayushrai.site/sites/ai/portfolio/index.md)
+- [Articles](https://life.ayushrai.site/sites/articles/index.md)
 - [Auth](https://life.ayushrai.site/auth/index.md)
 - [Autonomous AI](https://life.ayushrai.site/sites/autonomous-ai/index.md)
 - [Blog](https://life.ayushrai.site/sites/blog/index.md)
@@ -354,6 +355,26 @@ Markdown twin: https://life.ayushrai.site/sites/ai/index.md
 
 HTML page: https://life.ayushrai.site/sites/ai/portfolio
 Markdown twin: https://life.ayushrai.site/sites/ai/portfolio/index.md
+
+
+## Page: https://life.ayushrai.site/sites/articles/index.md
+
+# Articles
+
+Writing
+
+# Articles
+
+ Engineering approaches, architecture notes, experiments, and opinions. Each piece has a permanent URL under `/articles/ `.
+
+ Authoring is Markdown in the LifeOS repository ([knowledge/articles](https://github.com/ayushrai-hub/LifeOS/tree/main/knowledge/articles)). Drafts stay off this index until `status: published`.
+
+ - No published articles yet. Drafts live in `knowledge/articles/`. Run `npm run article:new` to start one.
+
+ [Home](/) · [Writing hub](/sites/writing) · [Projects](/sites/projects-and-learning) · [Skills](/sites/skills)
+
+HTML page: https://life.ayushrai.site/sites/articles
+Markdown twin: https://life.ayushrai.site/sites/articles/index.md
 
 
 ## Page: https://life.ayushrai.site/auth/index.md
@@ -2356,71 +2377,9 @@ HTML page: https://life.ayushrai.site/sites/domains/cyber-security
 Markdown twin: https://life.ayushrai.site/sites/domains/cyber-security/index.md
 
 
-## Page: https://life.ayushrai.site/sites/domains/databases/index.md
-
-# Databases
-
- A living page for how this domain shows up in my work.
-
- I came to Databases the same way I come to most crafts: a problem appeared, I built something, I wrote down what broke, and I tried again. This page collects those traces. When evidence is missing, the section stays empty rather than inventing fluency.
-
-## What happened
-
- Story and timeline entries appear as domain-tagged entities are published.
-
-## Projects
-
- Browse [projects](/sites/projects/) and the matching [portfolios](/sites/portfolios/).
-
-## Articles and learning notes
-
- See [writing](/sites/writing/), [notes](/sites/notes/), and [learning](/sites/learning/).
-
-## Research and experiments
-
- Open [research](/sites/research/) for papers, experiments, and findings.
-
-## Books
-
- Reading traces live under [books](/sites/books/) and [reading](/sites/reading/).
-
-## Certifications
-
- Credentials related to this domain will list under [certifications](/sites/certifications/).
-
-## Related
-
- Pages grow from the knowledge base. Follow a door when you want the evidence behind this topic.
-
- - [Projects](/sites/projects/)
-
- - [Writing](/sites/writing/)
-
- - [Research](/sites/research/)
-
- - [Learning](/sites/learning/)
-
- - [Books](/sites/books/)
-
- - [Timeline](/sites/timeline/)
-
- - [Communities](/sites/communities/)
-
- - [Gallery](/sites/gallery/)
-
- - [Certifications](/sites/certifications/)
-
- - [Technologies](/sites/technologies/)
-
- [Home](/)
-
-HTML page: https://life.ayushrai.site/sites/domains/databases
-Markdown twin: https://life.ayushrai.site/sites/domains/databases/index.md
-
-
 ## Truncated
 
 Corpus capped at 90000 characters. Remaining pages are listed in https://life.ayushrai.site/site.json and available as individual markdown twins.
 
 
-<!-- included 48 of 235 pages -->
+<!-- included 48 of 236 pages -->

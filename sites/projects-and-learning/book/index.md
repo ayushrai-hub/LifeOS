@@ -10,15 +10,15 @@ Intro: not published yet.
 
 Walkthrough: not published yet.
 
-## Problem
+## The problem
 
 Some of the questions I keep returning to need a longer form than a page on this site.
 
-## What I built
+## What exists
 
 Work in progress. Not public yet.
 
-## Approach
+## Approach and decisions
 
 Write privately until the subject is ready to name.
 
@@ -26,7 +26,7 @@ Write privately until the subject is ready to name.
 
 Drafting.
 
-## What I plan to improve
+## Current state and next
 
 Publish the subject when it is ready.
 

@@ -1,0 +1,21 @@
+{
+  "generated_at": "2026-12-09",
+  "count": 1,
+  "articles": [
+    {
+      "title": "About this publication",
+      "slug": "about-this-publication",
+      "url": "https://life.ayushrai.site/articles/about-this-publication",
+      "date": "2026-12-09",
+      "description": "What life.ayushrai.site is for, how pages connect, and how new articles get published without inventing biography.",
+      "categories": [
+        "meta"
+      ],
+      "tags": [
+        "publication",
+        "lifeos"
+      ],
+      "minutes": 1
+    }
+  ]
+}

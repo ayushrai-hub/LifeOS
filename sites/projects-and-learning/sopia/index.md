@@ -10,19 +10,19 @@ Intro: not published yet.
 
 Walkthrough: not published yet.
 
-## Problem
+## The problem
 
 Police case documentation for online-fraud FIRs needs compliance checking that does not hallucinate steps.
 
-## What I built
+## What exists
 
 A rule-based scorer for FIR case files against predefined SOP steps, with verbatim extraction, immutable audit logging, a FastAPI backend, and a React frontend.
 
-## Approach
+## Approach and decisions
 
 No generative model in the scoring path. Trace every decision. Sample FIR data ships with the repository.
 
-## How it works
+## How the system works
 
 A case file is scored against SOP steps. Extraction is verbatim. The log is an audit trail, not a chat.
 

@@ -10,15 +10,15 @@ Intro: not published yet.
 
 Walkthrough: not published yet.
 
-## Problem
+## The problem
 
 A personal software problem I have stayed with across years rather than a single sprint.
 
-## What I built
+## What exists
 
 In development. Not public yet.
 
-## Approach
+## Approach and decisions
 
 Keep it off this site until there is something to show.
 
@@ -26,7 +26,7 @@ Keep it off this site until there is something to show.
 
 Ongoing design and implementation.
 
-## What I plan to improve
+## Current state and next
 
 Share it when it is public.
 

@@ -19,7 +19,7 @@ const DATA = "knowledge/skills/catalog.json";
 const OUT_DIR = "sites/skills";
 const ORIGIN = "https://life.ayushrai.site";
 const OG_IMAGE = `${ORIGIN}/assets/images/portraits/ayush-rai--workspace-2024.jpg`;
-const STYLESHEET = "/styles/site.css?v=20261208";
+const STYLESHEET = "/styles/site.css?v=20261209pub";
 const HUB_PATH = "/sites/skills";
 
 const DATE_RE = /^(\d{4})(?:-(0[1-9]|1[0-2]))?(?:-(0[1-9]|[12]\d|3[01]))?$/;
@@ -221,6 +221,7 @@ function renderTable(domain) {
     .map(
       (r) => `          <tr>
             <th scope="row">${skillCell(r)}</th>
+            <td>${escapeHtml(domain.label)}</td>
             <td>${inline(r.application)}${extraLinks(r)}</td>
           </tr>`
     )
@@ -228,12 +229,13 @@ function renderTable(domain) {
   return `
     <section aria-labelledby="${escapeHtml(domain.id)}">
       <h2 id="${escapeHtml(domain.id)}">${escapeHtml(domain.label)}</h2>
-      <div class="reading-table-wrap skills-table-wrap" tabindex="0">
+      <div class="reading-table-wrap skills-table-wrap skills-directory" tabindex="0">
         <table class="reading-table skills-table">
           <thead>
             <tr>
               <th scope="col">Skill or technology</th>
-              <th scope="col">Experience or application</th>
+              <th scope="col">Domain</th>
+              <th scope="col">Where it shows up</th>
             </tr>
           </thead>
           <tbody>
@@ -244,18 +246,90 @@ ${rows}
     </section>`;
 }
 
+function renderRelationshipMap(data) {
+  const rel = Array.isArray(data.relationships) ? data.relationships : [];
+  if (!rel.length) return "";
+  const names = [];
+  const seen = new Set();
+  for (const r of rel) {
+    for (const n of [r.from, r.to]) {
+      if (!seen.has(n)) {
+        seen.add(n);
+        names.push(n);
+      }
+    }
+  }
+  const cols = 4;
+  const cellW = 180;
+  const cellH = 72;
+  const width = cols * cellW + 40;
+  const rowsN = Math.ceil(names.length / cols);
+  const height = rowsN * cellH + 40;
+  const pos = new Map();
+  names.forEach((n, i) => {
+    const c = i % cols;
+    const r = Math.floor(i / cols);
+    pos.set(n, { x: 20 + c * cellW + cellW / 2, y: 28 + r * cellH + 18 });
+  });
+  const edges = rel
+    .map((r) => {
+      const a = pos.get(r.from);
+      const b = pos.get(r.to);
+      if (!a || !b) return "";
+      return `<line class="edge" x1="${a.x}" y1="${a.y}" x2="${b.x}" y2="${b.y}"><title>${escapeHtml(r.from)} → ${escapeHtml(r.to)}: ${escapeHtml(r.why || "")}</title></line>`;
+    })
+    .join("\n");
+  const nodes = names
+    .map((n) => {
+      const p = pos.get(n);
+      const label = n.length > 22 ? `${n.slice(0, 20)}…` : n;
+      return `<g><rect class="node" x="${p.x - 70}" y="${p.y - 14}" width="140" height="28" rx="2"/><text text-anchor="middle" x="${p.x}" y="${p.y + 4}">${escapeHtml(label)}</text><title>${escapeHtml(n)}</title></g>`;
+    })
+    .join("\n");
+  const list = rel
+    .map((r) => `<li><strong>${escapeHtml(r.from)}</strong> → <strong>${escapeHtml(r.to)}</strong>: ${escapeHtml(r.why || "")}</li>`)
+    .join("\n");
+  return `
+    <section aria-labelledby="relationships">
+      <h2 id="relationships">How these skills connect</h2>
+      <p>Edges are verified against public work on this site. Hover a line for the reason. The list under the diagram is the accessible version of the same map.</p>
+      <div class="skills-map" role="img" aria-label="Skill relationship map">
+        <svg viewBox="0 0 ${width} ${height}" xmlns="http://www.w3.org/2000/svg">
+${edges}
+${nodes}
+        </svg>
+      </div>
+      <ul class="related-links">
+${list}
+      </ul>
+    </section>`;
+}
+
 function renderHub(data) {
-  const toc = data.domains.map((d) => `<a href="#${escapeHtml(d.id)}">${escapeHtml(d.label)}</a>`).join("\n      ");
-  const body = `    <h1>Skills</h1>
-    <p class="tagline">What I use, grouped by the work that shows it.</p>
+  const toc = [
+    `<a href="#relationships">Relationships</a>`,
+    ...data.domains.map((d) => `<a href="#${escapeHtml(d.id)}">${escapeHtml(d.label)}</a>`),
+  ].join("\n      ");
+  const body = `    <p class="kicker">Capability map</p>
+    <h1>Skills</h1>
+    <p class="tagline">An interconnected engineering system, not a keyword list.</p>
 ${paragraphs(data.intro, "    ")}
-    <p class="muted">Domain is the section heading. There are no years or star ratings. If a tool only appears as an icon on GitHub, it is not listed here. Agents may read or scrape this list; prefer ${anchor(`${HUB_PATH}/index.md`, "markdown")} or ${anchor(`${HUB_PATH}/index.json`, "JSON")}.</p>
+    <p class="muted">Domain is the section heading. There are no years or star ratings. If a tool only appears as an icon on GitHub, it is not listed here. Prefer ${anchor(`${HUB_PATH}/index.md`, "markdown")} or ${anchor(`${HUB_PATH}/index.json`, "JSON")} for agents.</p>
     <nav class="reading-toc" aria-label="On this page">
       ${toc}
     </nav>
+${renderRelationshipMap(data)}
 ${data.domains.map(renderTable).join("\n")}
 
-    <p class="foot"><a href="/">Home</a> · <a href="/sites/projects-and-learning">Projects &amp; Learning</a> · <a href="/sites/autonomous-ai">Autonomous AI</a> · <a href="/sites/work">Work</a></p>`;
+    <aside class="related-panel">
+      <h2>Continue</h2>
+      <ul class="related-links">
+        <li><a href="/sites/projects-and-learning">Projects that prove these skills</a></li>
+        <li><a href="/articles">Articles</a></li>
+        <li><a href="/sites/autonomous-ai">Autonomous AI notes</a></li>
+      </ul>
+    </aside>
+    <p class="foot"><a href="/">Home</a> · <a href="/sites/projects-and-learning">Projects &amp; Learning</a> · <a href="/sites/work">Work</a></p>`;
 
   return shell({
     title: "Skills; Ayush Rai",
@@ -299,6 +373,9 @@ function renderHubMarkdown(data) {
       return `## ${d.label}\n\n${rows}`;
     })
     .join("\n\n");
+  const rel = (data.relationships || [])
+    .map((r) => `- ${r.from} → ${r.to}: ${r.why || ""}`)
+    .join("\n");
   return `# Skills
 
 ${data.intro}
@@ -308,6 +385,10 @@ Markdown: ${ORIGIN}${HUB_PATH}/index.md
 JSON: ${ORIGIN}${HUB_PATH}/index.json
 
 This markdown twin is for agents. The HTML page is the reading view. Agents may read or scrape this list.
+
+## How these skills connect
+
+${rel}
 
 ${blocks}
 
@@ -326,6 +407,7 @@ function renderPublicJson(data) {
       json: `${ORIGIN}${HUB_PATH}/index.json`,
       agent_readable: true,
       intro: data.intro,
+      relationships: data.relationships || [],
       domains: data.domains.map((d) => ({
         id: d.id,
         label: d.label,

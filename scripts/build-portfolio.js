@@ -13,13 +13,14 @@
  */
 const fs = require("fs");
 const path = require("path");
+const { parseLoom, loomFigureHtml } = require("./lib/loom");
 
 const ROOT = path.resolve(__dirname, "..");
 const DATA = "knowledge/portfolio/entries.json";
 const OUT_DIR = "sites/projects-and-learning";
 const ORIGIN = "https://life.ayushrai.site";
 const OG_IMAGE = `${ORIGIN}/assets/images/portraits/ayush-rai--workspace-2024.jpg`;
-const STYLESHEET = "/styles/site.css?v=20261208";
+const STYLESHEET = "/styles/site.css?v=20261209pub";
 const HUB_PATH = "/sites/projects-and-learning";
 
 const DATE_RE = /^(\d{4})(?:-(0[1-9]|1[0-2]))?(?:-(0[1-9]|[12]\d|3[01]))?$/;
@@ -57,13 +58,13 @@ const STACK_DOCS = {
   Shell: "https://www.gnu.org/software/bash/manual/",
 };
 const PROSE_FIELDS = [
-  { key: "problem", id: "problem", heading: "Problem" },
-  { key: "built", id: "built", heading: "What I built" },
-  { key: "approach", id: "approach", heading: "Approach" },
-  { key: "howItWorks", id: "how-it-works", heading: "How it works" },
+  { key: "problem", id: "problem", heading: "The problem" },
+  { key: "built", id: "built", heading: "What exists" },
+  { key: "approach", id: "approach", heading: "Approach and decisions" },
+  { key: "howItWorks", id: "how-it-works", heading: "How the system works" },
   { key: "contributions", id: "contributions", heading: "What I did" },
   { key: "learned", id: "learned", heading: "What I learned" },
-  { key: "next", id: "next", heading: "What I plan to improve" },
+  { key: "next", id: "next", heading: "Current state and next" },
 ];
 
 function str(v) {
@@ -116,22 +117,6 @@ function timeTag(d) {
 
 function statusLabel(id) {
   return STATUS_LABELS[id] || id.replace(/-/g, " ");
-}
-
-function parseLoom(value) {
-  if (value == null || value === "") return null;
-  let raw = value;
-  let caption = "";
-  if (typeof value === "object") {
-    raw = value.id || value.url || value.href || "";
-    caption = str(value.caption || value.title);
-  }
-  raw = str(raw);
-  if (!raw) return null;
-  const fromUrl = raw.match(/loom\.com\/(?:share|embed)\/([a-zA-Z0-9]+)/i);
-  const id = fromUrl ? fromUrl[1] : raw;
-  if (!/^[a-zA-Z0-9]{16,64}$/.test(id)) return { error: `invalid Loom id "${id}"` };
-  return { id, caption };
 }
 
 function entryHref(id) {
@@ -306,17 +291,22 @@ ${body}
 }
 
 function videoHtml(value, { pending, title, captionFallback }) {
-  const loom = parseLoom(value);
-  if (!loom || loom.error) {
-    return `      <p class="muted loom-pending">${escapeHtml(pending)}</p>`;
-  }
-  const caption = escapeHtml(loom.caption || captionFallback);
-  return `      <figure class="loom">
-        <div class="loom-frame">
-          <iframe src="https://www.loom.com/embed/${escapeHtml(loom.id)}" title="${escapeHtml(title)}" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; fullscreen" allowfullscreen loading="lazy"></iframe>
-        </div>
-        <figcaption>${caption}</figcaption>
-      </figure>`;
+  return loomFigureHtml(value, { pending, title, captionFallback });
+}
+
+function workflowStrip(e) {
+  const steps = [
+    str(e.problem) && "Problem",
+    str(e.approach) && "Approach",
+    str(e.howItWorks) && "System",
+    (e.stack || []).length && "Stack",
+    str(e.learned) && "Lessons",
+    str(e.next) && "Next",
+  ].filter(Boolean);
+  if (steps.length < 3) return "";
+  return `    <p class="workflow-strip" aria-label="Engineering path for this case study">${steps
+    .map((s, i) => (i ? `<span class="arrow" aria-hidden="true">→</span><span>${escapeHtml(s)}</span>` : `<span>${escapeHtml(s)}</span>`))
+    .join("")}</p>`;
 }
 
 function renderEntryItem(e) {
@@ -511,16 +501,18 @@ ${e.stack
   if (str(e.canonical)) extraLinks.unshift(anchor(e.canonical, "Existing page on this site"));
   const more = [...extraLinks, ...(related.length ? [`Related: ${related.join(", ")}`] : [])];
 
-  const body = `    <h1>${escapeHtml(e.title)}</h1>
+  const body = `    <p class="kicker">${escapeHtml(kind ? kind.label.replace(/s$/, "") : "Case study")}</p>
+    <h1>${escapeHtml(e.title)}</h1>
     <p class="tagline">${inline(e.summary)}</p>
     <p class="meta">${meta.join(" · ")}</p>
+${workflowStrip(e)}
     <nav class="reading-toc" aria-label="On this page">
       ${tocLinks}
     </nav>
 
     <section aria-labelledby="intro-video">
       <h2 id="intro-video">Intro</h2>
-      <p>A short intro to this project: what it is and why it exists.</p>
+      <p>A short intro to this project: what it is and why it exists. Watch only when a recording is published below.</p>
 ${videoHtml(e.introLoom, {
   pending: "I have not published an intro video for this one yet.",
   title: `${e.title} intro`,
@@ -530,7 +522,7 @@ ${videoHtml(e.introLoom, {
 
     <section aria-labelledby="walkthrough">
       <h2 id="walkthrough">Walkthrough</h2>
-      <p>This is where I talk through what I built and why, the problem, the technical decisions, how the system works, and what I would change.</p>
+      <p>Talk-through of what I built and why: the problem, technical decisions, how the system works, and what I would change.</p>
 ${videoHtml(e.loom, {
   pending:
     "I have not published a walkthrough video for this one yet. When I do, it will cover what I built and why, the problem, the approach, how the system works, and what I would change.",
@@ -541,8 +533,17 @@ ${videoHtml(e.loom, {
 ${prose}
 ${stackHtml}
 
-    <p class="meta">${more.join(" · ")}</p>
-    <p class="foot"><a href="${HUB_PATH}">Projects &amp; Learning</a> · <a href="/sites/work">Work</a> · <a href="/">Home</a></p>`;
+    <aside class="related-panel" aria-labelledby="continue">
+      <h2 id="continue">Continue</h2>
+      <ul class="related-links">
+        <li><a href="${HUB_PATH}">All projects and learning</a></li>
+        <li><a href="/sites/skills">Skills map</a></li>
+        <li><a href="/articles">Articles</a></li>
+        <li><a href="/sites/work">Work index</a></li>
+      </ul>
+      ${more.length ? `<p class="meta">${more.join(" · ")}</p>` : ""}
+    </aside>
+    <p class="foot"><a href="${HUB_PATH}">Projects &amp; Learning</a> · <a href="/">Home</a></p>`;
 
   return shell({
     title: `${e.title}; case study; Ayush Rai`,

@@ -10,19 +10,19 @@ Intro: not published yet.
 
 Walkthrough: not published yet.
 
-## Problem
+## The problem
 
 Agent benchmark tasks need consistent structure, checks, and review automation. Ad hoc task folders do not survive a second author.
 
-## What I built
+## What exists
 
 A working library and CLI toolchain for Project Terminus Edition 2: Docker-based coding-agent benchmark tasks with validation, oracle, and agent runs. Harbor job logs and a reviewer workflow are part of the repository.
 
-## Approach
+## Approach and decisions
 
 Author, validate, review, and package Harbor and Terminus engineering tasks. Keep measured pass-rate tables off this page unless I publish them with evidence.
 
-## How it works
+## How the system works
 
 A CLI validates, audits, reviews, runs oracle and agent loops, and packages tasks. Docker holds the task environment.
 

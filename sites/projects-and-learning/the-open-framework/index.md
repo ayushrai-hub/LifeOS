@@ -10,15 +10,15 @@ Intro: not published yet.
 
 Walkthrough: not published yet.
 
-## Problem
+## The problem
 
 Civil-society coordination often lacks a shared digital surface. This work explores that gap as a prototype, not as deployed national infrastructure.
 
-## What I built
+## What exists
 
 A public repository for an early front-end prototype. A longer write-up lives on ayushrai.site. Further work is postponed. No working public deploy is claimed while prior hosts fail.
 
-## Approach
+## Approach and decisions
 
 Ship a readable prototype first. Do not describe it as live public infrastructure.
 
@@ -30,7 +30,7 @@ Concept and front-end prototype.
 
 Prototype language has to stay exact. Calling a demo national infrastructure would be false.
 
-## What I plan to improve
+## Current state and next
 
 Resume only when the demo is ready to be an active product again.
 

@@ -10,15 +10,15 @@ Intro: not published yet.
 
 Walkthrough: not published yet.
 
-## Problem
+## The problem
 
 I needed a written path through full-stack, platform, and ML or AI topics instead of a pile of bookmarks.
 
-## What I built
+## What exists
 
 A public curriculum repository covering Tech-Arsenal modules and the Karm advanced pathway.
 
-## Approach
+## Approach and decisions
 
 Write the path as modules. Do not treat a curriculum repo as a school or as student-outcome evidence.
 

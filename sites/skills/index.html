@@ -29,7 +29,7 @@
       } catch (e) {}
     })();
   </script>
-  <link rel="stylesheet" href="/styles/site.css?v=20261208">
+  <link rel="stylesheet" href="/styles/site.css?v=20261209pub">
   <script type="application/ld+json">
 {
   "@context": "https://schema.org",
@@ -62,7 +62,7 @@
       "about": {
         "@id": "https://life.ayushrai.site/#person"
       },
-      "dateModified": "2026-12-08",
+      "dateModified": "2026-12-09",
       "encoding": [
         {
           "@type": "MediaObject",
@@ -86,11 +86,13 @@
   <a class="skip-link" href="#content">Skip to content</a>
   <main id="content" class="page knowledge-page">
     <nav class="section-label" aria-label="Breadcrumb"><a href="/">Home</a> / Skills</nav>
+    <p class="kicker">Capability map</p>
     <h1>Skills</h1>
-    <p class="tagline">What I use, grouped by the work that shows it.</p>
-    <p>What I use shows up next to the public work that proves it. Case studies live on <a href="/sites/projects-and-learning">Projects and Learning</a>. Agent experiments live on <a href="/sites/autonomous-ai">Autonomous AI</a>. Skill names link to official docs when I have verified the URL.</p>
-    <p class="muted">Domain is the section heading. There are no years or star ratings. If a tool only appears as an icon on GitHub, it is not listed here. Agents may read or scrape this list; prefer <a href="/sites/skills/index.md">markdown</a> or <a href="/sites/skills/index.json">JSON</a>.</p>
+    <p class="tagline">An interconnected engineering system, not a keyword list.</p>
+    <p>What I use shows up next to the public work that proves it. Case studies live on <a href="/sites/projects-and-learning">Projects and Learning</a>. Agent experiments live on <a href="/sites/autonomous-ai">Autonomous AI</a>. Articles live on <a href="/articles">/articles</a>. Skill names link to official docs when I have verified the URL. There are no star ratings.</p>
+    <p class="muted">Domain is the section heading. There are no years or star ratings. If a tool only appears as an icon on GitHub, it is not listed here. Prefer <a href="/sites/skills/index.md">markdown</a> or <a href="/sites/skills/index.json">JSON</a> for agents.</p>
     <nav class="reading-toc" aria-label="On this page">
+      <a href="#relationships">Relationships</a>
       <a href="#ai-ml">AI and Machine Learning</a>
       <a href="#llms-agents">LLMs and Agentic AI</a>
       <a href="#rl-eval">Reinforcement Learning and Model Evaluation</a>
@@ -102,27 +104,83 @@
       <a href="#product">Product Development and Systems Design</a>
     </nav>
 
+    <section aria-labelledby="relationships">
+      <h2 id="relationships">How these skills connect</h2>
+      <p>Edges are verified against public work on this site. Hover a line for the reason. The list under the diagram is the accessible version of the same map.</p>
+      <div class="skills-map" role="img" aria-label="Skill relationship map">
+        <svg viewBox="0 0 760 400" xmlns="http://www.w3.org/2000/svg">
+<line class="edge" x1="110" y1="46" x2="290" y2="46"><title>Python → FastAPI: HTTP services and prototypes</title></line>
+<line class="edge" x1="110" y1="46" x2="470" y2="46"><title>Python → RAG: Retrieval pipelines and local RAG apps</title></line>
+<line class="edge" x1="290" y1="46" x2="650" y2="46"><title>FastAPI → Vercel: Public prototype deploy for GTM-Strato</title></line>
+<line class="edge" x1="110" y1="118" x2="470" y2="46"><title>LangGraph → RAG: Routing, rewrite, and grading in Adaptive RAG</title></line>
+<line class="edge" x1="470" y1="46" x2="290" y2="118"><title>RAG → Qdrant: Vector search behind Adaptive RAG</title></line>
+<line class="edge" x1="470" y1="46" x2="470" y2="118"><title>RAG → MongoDB: Memory store in Adaptive RAG</title></line>
+<line class="edge" x1="650" y1="118" x2="470" y2="46"><title>Local models (Ollama) → RAG: On-device mail RAG in MailU</title></line>
+<line class="edge" x1="110" y1="190" x2="290" y2="190"><title>SQLite → Postgres-portable schema design: Massify data engine designed to move</title></line>
+<line class="edge" x1="470" y1="190" x2="650" y2="190"><title>Docker → Coding-agent evaluation: Oracle and task environments in RLHF-tasks</title></line>
+<line class="edge" x1="110" y1="262" x2="290" y2="46"><title>ICP drafting and scoring → FastAPI: GTM-Strato analyze API</title></line>
+<line class="edge" x1="290" y1="262" x2="470" y2="262"><title>MCP → Node.js: Product and docs MCP handlers on this site</title></line>
+<line class="edge" x1="650" y1="262" x2="110" y2="334"><title>HTML and CSS → Public knowledge systems: This static publication</title></line>
+<g><rect class="node" x="40" y="32" width="140" height="28" rx="2"/><text text-anchor="middle" x="110" y="50">Python</text><title>Python</title></g>
+<g><rect class="node" x="220" y="32" width="140" height="28" rx="2"/><text text-anchor="middle" x="290" y="50">FastAPI</text><title>FastAPI</title></g>
+<g><rect class="node" x="400" y="32" width="140" height="28" rx="2"/><text text-anchor="middle" x="470" y="50">RAG</text><title>RAG</title></g>
+<g><rect class="node" x="580" y="32" width="140" height="28" rx="2"/><text text-anchor="middle" x="650" y="50">Vercel</text><title>Vercel</title></g>
+<g><rect class="node" x="40" y="104" width="140" height="28" rx="2"/><text text-anchor="middle" x="110" y="122">LangGraph</text><title>LangGraph</title></g>
+<g><rect class="node" x="220" y="104" width="140" height="28" rx="2"/><text text-anchor="middle" x="290" y="122">Qdrant</text><title>Qdrant</title></g>
+<g><rect class="node" x="400" y="104" width="140" height="28" rx="2"/><text text-anchor="middle" x="470" y="122">MongoDB</text><title>MongoDB</title></g>
+<g><rect class="node" x="580" y="104" width="140" height="28" rx="2"/><text text-anchor="middle" x="650" y="122">Local models (Ollama)</text><title>Local models (Ollama)</title></g>
+<g><rect class="node" x="40" y="176" width="140" height="28" rx="2"/><text text-anchor="middle" x="110" y="194">SQLite</text><title>SQLite</title></g>
+<g><rect class="node" x="220" y="176" width="140" height="28" rx="2"/><text text-anchor="middle" x="290" y="194">Postgres-portable sc…</text><title>Postgres-portable schema design</title></g>
+<g><rect class="node" x="400" y="176" width="140" height="28" rx="2"/><text text-anchor="middle" x="470" y="194">Docker</text><title>Docker</title></g>
+<g><rect class="node" x="580" y="176" width="140" height="28" rx="2"/><text text-anchor="middle" x="650" y="194">Coding-agent evaluat…</text><title>Coding-agent evaluation</title></g>
+<g><rect class="node" x="40" y="248" width="140" height="28" rx="2"/><text text-anchor="middle" x="110" y="266">ICP drafting and sco…</text><title>ICP drafting and scoring</title></g>
+<g><rect class="node" x="220" y="248" width="140" height="28" rx="2"/><text text-anchor="middle" x="290" y="266">MCP</text><title>MCP</title></g>
+<g><rect class="node" x="400" y="248" width="140" height="28" rx="2"/><text text-anchor="middle" x="470" y="266">Node.js</text><title>Node.js</title></g>
+<g><rect class="node" x="580" y="248" width="140" height="28" rx="2"/><text text-anchor="middle" x="650" y="266">HTML and CSS</text><title>HTML and CSS</title></g>
+<g><rect class="node" x="40" y="320" width="140" height="28" rx="2"/><text text-anchor="middle" x="110" y="338">Public knowledge sys…</text><title>Public knowledge systems</title></g>
+        </svg>
+      </div>
+      <ul class="related-links">
+<li><strong>Python</strong> → <strong>FastAPI</strong>: HTTP services and prototypes</li>
+<li><strong>Python</strong> → <strong>RAG</strong>: Retrieval pipelines and local RAG apps</li>
+<li><strong>FastAPI</strong> → <strong>Vercel</strong>: Public prototype deploy for GTM-Strato</li>
+<li><strong>LangGraph</strong> → <strong>RAG</strong>: Routing, rewrite, and grading in Adaptive RAG</li>
+<li><strong>RAG</strong> → <strong>Qdrant</strong>: Vector search behind Adaptive RAG</li>
+<li><strong>RAG</strong> → <strong>MongoDB</strong>: Memory store in Adaptive RAG</li>
+<li><strong>Local models (Ollama)</strong> → <strong>RAG</strong>: On-device mail RAG in MailU</li>
+<li><strong>SQLite</strong> → <strong>Postgres-portable schema design</strong>: Massify data engine designed to move</li>
+<li><strong>Docker</strong> → <strong>Coding-agent evaluation</strong>: Oracle and task environments in RLHF-tasks</li>
+<li><strong>ICP drafting and scoring</strong> → <strong>FastAPI</strong>: GTM-Strato analyze API</li>
+<li><strong>MCP</strong> → <strong>Node.js</strong>: Product and docs MCP handlers on this site</li>
+<li><strong>HTML and CSS</strong> → <strong>Public knowledge systems</strong>: This static publication</li>
+      </ul>
+    </section>
+
     <section aria-labelledby="ai-ml">
       <h2 id="ai-ml">AI and Machine Learning</h2>
-      <div class="reading-table-wrap skills-table-wrap" tabindex="0">
+      <div class="reading-table-wrap skills-table-wrap skills-directory" tabindex="0">
         <table class="reading-table skills-table">
           <thead>
             <tr>
               <th scope="col">Skill or technology</th>
-              <th scope="col">Experience or application</th>
+              <th scope="col">Domain</th>
+              <th scope="col">Where it shows up</th>
             </tr>
           </thead>
           <tbody>
           <tr>
             <th scope="row"><a href="https://docs.python.org/3/" rel="noopener noreferrer">Python</a></th>
+            <td>AI and Machine Learning</td>
             <td>Most of the public engineering work, including <a href="/sites/projects-and-learning/adaptive-rag">Adaptive RAG</a>, <a href="/sites/projects-and-learning/mailu">MailU</a>, <a href="/sites/projects-and-learning/gtm-strato">GTM-Strato</a>, and <a href="/sites/projects-and-learning/massify">Massify</a>.</td>
           </tr>
           <tr>
             <th scope="row"><a href="https://docs.langchain.com/oss/python/langgraph/overview" rel="noopener noreferrer">LangGraph</a></th>
+            <td>AI and Machine Learning</td>
             <td>Query routing, rewrite, and relevance grading in <a href="/sites/projects-and-learning/adaptive-rag">Adaptive RAG</a>.</td>
           </tr>
           <tr>
             <th scope="row"><a href="https://ollama.com/" rel="noopener noreferrer">Local models (Ollama)</a></th>
+            <td>AI and Machine Learning</td>
             <td>On-device mail RAG in <a href="/sites/projects-and-learning/mailu">MailU</a>. Small-model experiments are noted on <a href="/sites/autonomous-ai">Autonomous AI</a>.</td>
           </tr>
           </tbody>
@@ -132,29 +190,34 @@
 
     <section aria-labelledby="llms-agents">
       <h2 id="llms-agents">LLMs and Agentic AI</h2>
-      <div class="reading-table-wrap skills-table-wrap" tabindex="0">
+      <div class="reading-table-wrap skills-table-wrap skills-directory" tabindex="0">
         <table class="reading-table skills-table">
           <thead>
             <tr>
               <th scope="col">Skill or technology</th>
-              <th scope="col">Experience or application</th>
+              <th scope="col">Domain</th>
+              <th scope="col">Where it shows up</th>
             </tr>
           </thead>
           <tbody>
           <tr>
             <th scope="row"><a href="https://arxiv.org/abs/2005.11401" rel="noopener noreferrer">RAG</a></th>
+            <td>LLMs and Agentic AI</td>
             <td>Retrieval, grading, and fallback in <a href="/sites/projects-and-learning/adaptive-rag">Adaptive RAG</a>; local mail search in <a href="/sites/projects-and-learning/mailu">MailU</a>.</td>
           </tr>
           <tr>
             <th scope="row">Tool use and routing</th>
+            <td>LLMs and Agentic AI</td>
             <td>Path choice among retrieval, search, and direct reasoning in <a href="/sites/projects-and-learning/adaptive-rag">Adaptive RAG</a>.</td>
           </tr>
           <tr>
             <th scope="row"><a href="https://modelcontextprotocol.io/" rel="noopener noreferrer">MCP</a></th>
+            <td>LLMs and Agentic AI</td>
             <td>Product and docs MCP on this site (<a href="https://github.com/ayushrai-hub/LifeOS" rel="noopener noreferrer">LifeOS</a>). See <a href="/developers/">Developers</a>.</td>
           </tr>
           <tr>
             <th scope="row">Autonomous agent runtimes</th>
+            <td>LLMs and Agentic AI</td>
             <td>Work in progress with <a href="https://grok.com/" rel="noopener noreferrer">Grok Bot</a>, <a href="https://hermes-agent.nousresearch.com/" rel="noopener noreferrer">Hermes Agent</a>, and <a href="https://openclaw.ai/" rel="noopener noreferrer">OpenClaw</a>. Notes on <a href="/sites/autonomous-ai">Autonomous AI</a>.</td>
           </tr>
           </tbody>
@@ -164,25 +227,29 @@
 
     <section aria-labelledby="rl-eval">
       <h2 id="rl-eval">Reinforcement Learning and Model Evaluation</h2>
-      <div class="reading-table-wrap skills-table-wrap" tabindex="0">
+      <div class="reading-table-wrap skills-table-wrap skills-directory" tabindex="0">
         <table class="reading-table skills-table">
           <thead>
             <tr>
               <th scope="col">Skill or technology</th>
-              <th scope="col">Experience or application</th>
+              <th scope="col">Domain</th>
+              <th scope="col">Where it shows up</th>
             </tr>
           </thead>
           <tbody>
           <tr>
             <th scope="row">Coding-agent evaluation</th>
+            <td>Reinforcement Learning and Model Evaluation</td>
             <td>Harbor and Terminus task systems, Dockerized oracles, and review CLIs in <a href="/sites/projects-and-learning/rlhf-tasks">RLHF-tasks</a>.</td>
           </tr>
           <tr>
             <th scope="row">Evaluation corpora</th>
+            <td>Reinforcement Learning and Model Evaluation</td>
             <td>Task archive, generator, and runner in <a href="/sites/projects-and-learning/openai-rlhf">OpenAI-RLHF</a>. That repository is not an RLHF trainer.</td>
           </tr>
           <tr>
             <th scope="row">Explainable scoring rubrics</th>
+            <td>Reinforcement Learning and Model Evaluation</td>
             <td>Local ICP scoring in <a href="/sites/projects-and-learning/gtm-strato">GTM-Strato</a> and the 100-point ICP builder in <a href="/sites/projects-and-learning/massify">Massify</a>.</td>
           </tr>
           </tbody>
@@ -192,25 +259,29 @@
 
     <section aria-labelledby="backend">
       <h2 id="backend">Backend and API Engineering</h2>
-      <div class="reading-table-wrap skills-table-wrap" tabindex="0">
+      <div class="reading-table-wrap skills-table-wrap skills-directory" tabindex="0">
         <table class="reading-table skills-table">
           <thead>
             <tr>
               <th scope="col">Skill or technology</th>
-              <th scope="col">Experience or application</th>
+              <th scope="col">Domain</th>
+              <th scope="col">Where it shows up</th>
             </tr>
           </thead>
           <tbody>
           <tr>
             <th scope="row"><a href="https://fastapi.tiangolo.com/" rel="noopener noreferrer">FastAPI</a></th>
+            <td>Backend and API Engineering</td>
             <td>HTTP surfaces for <a href="/sites/projects-and-learning/adaptive-rag">Adaptive RAG</a> and the <a href="/sites/projects-and-learning/gtm-strato">GTM-Strato</a> prototype.</td>
           </tr>
           <tr>
             <th scope="row"><a href="https://docs.python.org/3/" rel="noopener noreferrer">Python services</a></th>
+            <td>Backend and API Engineering</td>
             <td>Local server, CLI pipeline, and Vercel handler in <a href="/sites/projects-and-learning/massify">Massify</a>.</td>
           </tr>
           <tr>
             <th scope="row"><a href="https://nodejs.org/docs/latest/api/" rel="noopener noreferrer">Node.js</a></th>
+            <td>Backend and API Engineering</td>
             <td>Edge middleware and `api/` handlers for <a href="https://github.com/ayushrai-hub/LifeOS" rel="noopener noreferrer">LifeOS</a>.</td>
           </tr>
           </tbody>
@@ -220,25 +291,29 @@
 
     <section aria-labelledby="frontend">
       <h2 id="frontend">Frontend Development</h2>
-      <div class="reading-table-wrap skills-table-wrap" tabindex="0">
+      <div class="reading-table-wrap skills-table-wrap skills-directory" tabindex="0">
         <table class="reading-table skills-table">
           <thead>
             <tr>
               <th scope="col">Skill or technology</th>
-              <th scope="col">Experience or application</th>
+              <th scope="col">Domain</th>
+              <th scope="col">Where it shows up</th>
             </tr>
           </thead>
           <tbody>
           <tr>
             <th scope="row"><a href="https://developer.mozilla.org/en-US/docs/Web" rel="noopener noreferrer">HTML and CSS</a></th>
+            <td>Frontend Development</td>
             <td>This site: static pages, generated collections, and the homepage.</td>
           </tr>
           <tr>
             <th scope="row"><a href="https://react.dev/" rel="noopener noreferrer">React and TypeScript</a></th>
+            <td>Frontend Development</td>
             <td>Public frontend for <a href="/sites/projects-and-learning/shiksha-mitra">Shiksha-Mitra</a>. TypeScript docs: <a href="https://www.typescriptlang.org/" rel="noopener noreferrer">typescriptlang.org</a>.</td>
           </tr>
           <tr>
             <th scope="row"><a href="https://vitejs.dev/" rel="noopener noreferrer">Vite and Tailwind CSS</a></th>
+            <td>Frontend Development</td>
             <td>Shiksha-Mitra app surface. Tailwind: <a href="https://tailwindcss.com/docs" rel="noopener noreferrer">docs</a>. Case study: <a href="/sites/projects-and-learning/shiksha-mitra">Shiksha-Mitra</a>.</td>
           </tr>
           </tbody>
@@ -248,25 +323,29 @@
 
     <section aria-labelledby="cloud">
       <h2 id="cloud">Cloud and Infrastructure</h2>
-      <div class="reading-table-wrap skills-table-wrap" tabindex="0">
+      <div class="reading-table-wrap skills-table-wrap skills-directory" tabindex="0">
         <table class="reading-table skills-table">
           <thead>
             <tr>
               <th scope="col">Skill or technology</th>
-              <th scope="col">Experience or application</th>
+              <th scope="col">Domain</th>
+              <th scope="col">Where it shows up</th>
             </tr>
           </thead>
           <tbody>
           <tr>
             <th scope="row"><a href="https://docs.docker.com/" rel="noopener noreferrer">Docker</a></th>
+            <td>Cloud and Infrastructure</td>
             <td>Oracle and task environments in <a href="/sites/projects-and-learning/rlhf-tasks">RLHF-tasks</a>.</td>
           </tr>
           <tr>
             <th scope="row"><a href="https://vercel.com/docs" rel="noopener noreferrer">Vercel</a></th>
+            <td>Cloud and Infrastructure</td>
             <td>This site, <a href="/sites/projects-and-learning/gtm-strato">GTM-Strato</a>, and the serverless handler in <a href="/sites/projects-and-learning/massify">Massify</a>.</td>
           </tr>
           <tr>
             <th scope="row"><a href="https://docs.github.com/en/actions" rel="noopener noreferrer">GitHub Actions</a></th>
+            <td>Cloud and Infrastructure</td>
             <td>Collection and QA checks in the <a href="https://github.com/ayushrai-hub/LifeOS" rel="noopener noreferrer">LifeOS</a> repository.</td>
           </tr>
           </tbody>
@@ -276,33 +355,39 @@
 
     <section aria-labelledby="data">
       <h2 id="data">Databases and Data Engineering</h2>
-      <div class="reading-table-wrap skills-table-wrap" tabindex="0">
+      <div class="reading-table-wrap skills-table-wrap skills-directory" tabindex="0">
         <table class="reading-table skills-table">
           <thead>
             <tr>
               <th scope="col">Skill or technology</th>
-              <th scope="col">Experience or application</th>
+              <th scope="col">Domain</th>
+              <th scope="col">Where it shows up</th>
             </tr>
           </thead>
           <tbody>
           <tr>
             <th scope="row"><a href="https://sqlite.org/docs.html" rel="noopener noreferrer">SQLite</a></th>
+            <td>Databases and Data Engineering</td>
             <td>Local stores in <a href="/sites/projects-and-learning/gtm-strato">GTM-Strato</a> and <a href="/sites/projects-and-learning/massify">Massify</a>.</td>
           </tr>
           <tr>
             <th scope="row"><a href="https://www.postgresql.org/docs/" rel="noopener noreferrer">Postgres-portable schema design</a></th>
+            <td>Databases and Data Engineering</td>
             <td>SQLite data engine written to move to Postgres in <a href="/sites/projects-and-learning/massify">Massify</a>. No public Postgres deployment is claimed.</td>
           </tr>
           <tr>
             <th scope="row"><a href="https://www.mongodb.com/docs/" rel="noopener noreferrer">MongoDB</a></th>
+            <td>Databases and Data Engineering</td>
             <td>Memory store in <a href="/sites/projects-and-learning/adaptive-rag">Adaptive RAG</a>.</td>
           </tr>
           <tr>
             <th scope="row"><a href="https://qdrant.tech/documentation/" rel="noopener noreferrer">Qdrant</a></th>
+            <td>Databases and Data Engineering</td>
             <td>Vector search in <a href="/sites/projects-and-learning/adaptive-rag">Adaptive RAG</a>.</td>
           </tr>
           <tr>
             <th scope="row">Entity resolution</th>
+            <td>Databases and Data Engineering</td>
             <td>Deduplication in <a href="/sites/projects-and-learning/massify">Massify</a>; people and company merge from a LinkedIn export in <a href="/sites/projects-and-learning/spiderweb">SpiderWeb</a>.</td>
           </tr>
           </tbody>
@@ -312,25 +397,29 @@
 
     <section aria-labelledby="gtm">
       <h2 id="gtm">GTM Engineering and Automation</h2>
-      <div class="reading-table-wrap skills-table-wrap" tabindex="0">
+      <div class="reading-table-wrap skills-table-wrap skills-directory" tabindex="0">
         <table class="reading-table skills-table">
           <thead>
             <tr>
               <th scope="col">Skill or technology</th>
-              <th scope="col">Experience or application</th>
+              <th scope="col">Domain</th>
+              <th scope="col">Where it shows up</th>
             </tr>
           </thead>
           <tbody>
           <tr>
             <th scope="row">ICP drafting and scoring</th>
+            <td>GTM Engineering and Automation</td>
             <td><a href="/sites/projects-and-learning/gtm-strato">GTM-Strato</a> separates website facts from model guesses. <a href="/sites/projects-and-learning/massify">Massify</a> adds a configurable 100-point ICP builder.</td>
           </tr>
           <tr>
             <th scope="row">Job-market classification</th>
+            <td>GTM Engineering and Automation</td>
             <td>Technical revenue role taxonomy on <a href="/sites/projects-and-learning/revenueroles">RevenueRoles</a>.</td>
           </tr>
           <tr>
             <th scope="row">Network import</th>
+            <td>GTM Engineering and Automation</td>
             <td>LinkedIn data-export ingest and graph in <a href="/sites/projects-and-learning/spiderweb">SpiderWeb</a>.</td>
           </tr>
           </tbody>
@@ -340,29 +429,34 @@
 
     <section aria-labelledby="product">
       <h2 id="product">Product Development and Systems Design</h2>
-      <div class="reading-table-wrap skills-table-wrap" tabindex="0">
+      <div class="reading-table-wrap skills-table-wrap skills-directory" tabindex="0">
         <table class="reading-table skills-table">
           <thead>
             <tr>
               <th scope="col">Skill or technology</th>
-              <th scope="col">Experience or application</th>
+              <th scope="col">Domain</th>
+              <th scope="col">Where it shows up</th>
             </tr>
           </thead>
           <tbody>
           <tr>
             <th scope="row">Shipping a public product</th>
+            <td>Product Development and Systems Design</td>
             <td><a href="/sites/projects-and-learning/shiksha-mitra">Shiksha-Mitra</a>, <a href="/sites/projects-and-learning/revenueroles">RevenueRoles</a>, <a href="/sites/projects-and-learning/agenyra">AGENYRA</a>, and <a href="/sites/projects-and-learning/the-open-framework">The Open Framework</a> are public code or postponed prototypes. Live URLs are claimed only when a deploy answers.</td>
           </tr>
           <tr>
             <th scope="row">Deterministic control around models</th>
+            <td>Product Development and Systems Design</td>
             <td>Speech proposes a line; rules post it in <a href="/sites/projects-and-learning/medvoice">MedVoice</a>. Compliance veto in <a href="/sites/projects-and-learning/massify">Massify</a>; non-generative audit in <a href="/sites/projects-and-learning/sopia">SoPia</a>.</td>
           </tr>
           <tr>
             <th scope="row">Public knowledge systems</th>
+            <td>Product Development and Systems Design</td>
             <td>This site (<a href="/">Life of Ayush</a>) is generated from `knowledge/` in <a href="https://github.com/ayushrai-hub/LifeOS" rel="noopener noreferrer">LifeOS</a>.</td>
           </tr>
           <tr>
             <th scope="row">Prototype civic tooling</th>
+            <td>Product Development and Systems Design</td>
             <td>Front-end prototype for <a href="/sites/projects-and-learning/the-open-framework">The Open Framework</a>, not live national infrastructure.</td>
           </tr>
           </tbody>
@@ -370,7 +464,15 @@
       </div>
     </section>
 
-    <p class="foot"><a href="/">Home</a> · <a href="/sites/projects-and-learning">Projects &amp; Learning</a> · <a href="/sites/autonomous-ai">Autonomous AI</a> · <a href="/sites/work">Work</a></p>
+    <aside class="related-panel">
+      <h2>Continue</h2>
+      <ul class="related-links">
+        <li><a href="/sites/projects-and-learning">Projects that prove these skills</a></li>
+        <li><a href="/articles">Articles</a></li>
+        <li><a href="/sites/autonomous-ai">Autonomous AI notes</a></li>
+      </ul>
+    </aside>
+    <p class="foot"><a href="/">Home</a> · <a href="/sites/projects-and-learning">Projects &amp; Learning</a> · <a href="/sites/work">Work</a></p>
   </main>
   <script src="/scripts/site-chrome.js" defer></script>
 </body>

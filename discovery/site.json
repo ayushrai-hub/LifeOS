@@ -2,7 +2,7 @@
   "generated_at": "2026-12-09",
   "origin": "https://life.ayushrai.site",
   "version": 1,
-  "page_count": 235,
+  "page_count": 236,
   "how_to_scrape": [
     "Prefer Accept: text/markdown on any HTML URL; middleware returns the markdown twin.",
     "Or fetch each markdown_url listed here.",
@@ -37,6 +37,13 @@
       "markdown_url": "https://life.ayushrai.site/sites/ai/portfolio/index.md",
       "chars": 139,
       "path": "sites/ai/portfolio/index.md"
+    },
+    {
+      "title": "Articles",
+      "html_url": "https://life.ayushrai.site/sites/articles",
+      "markdown_url": "https://life.ayushrai.site/sites/articles/index.md",
+      "chars": 695,
+      "path": "sites/articles/index.md"
     },
     {
       "title": "Auth",
@@ -1365,42 +1372,42 @@
       "title": "Adaptive RAG",
       "html_url": "https://life.ayushrai.site/sites/projects-and-learning/adaptive-rag",
       "markdown_url": "https://life.ayushrai.site/sites/projects-and-learning/adaptive-rag/index.md",
-      "chars": 1825,
+      "chars": 1850,
       "path": "sites/projects-and-learning/adaptive-rag/index.md"
     },
     {
       "title": "AGENYRA",
       "html_url": "https://life.ayushrai.site/sites/projects-and-learning/agenyra",
       "markdown_url": "https://life.ayushrai.site/sites/projects-and-learning/agenyra/index.md",
-      "chars": 1097,
+      "chars": 1114,
       "path": "sites/projects-and-learning/agenyra/index.md"
     },
     {
       "title": "amex",
       "html_url": "https://life.ayushrai.site/sites/projects-and-learning/amex",
       "markdown_url": "https://life.ayushrai.site/sites/projects-and-learning/amex/index.md",
-      "chars": 1090,
+      "chars": 1115,
       "path": "sites/projects-and-learning/amex/index.md"
     },
     {
       "title": "A book",
       "html_url": "https://life.ayushrai.site/sites/projects-and-learning/book",
       "markdown_url": "https://life.ayushrai.site/sites/projects-and-learning/book/index.md",
-      "chars": 598,
+      "chars": 615,
       "path": "sites/projects-and-learning/book/index.md"
     },
     {
       "title": "GTM-Strato",
       "html_url": "https://life.ayushrai.site/sites/projects-and-learning/gtm-strato",
       "markdown_url": "https://life.ayushrai.site/sites/projects-and-learning/gtm-strato/index.md",
-      "chars": 2453,
+      "chars": 2478,
       "path": "sites/projects-and-learning/gtm-strato/index.md"
     },
     {
       "title": "IAS-system",
       "html_url": "https://life.ayushrai.site/sites/projects-and-learning/ias-system",
       "markdown_url": "https://life.ayushrai.site/sites/projects-and-learning/ias-system/index.md",
-      "chars": 1179,
+      "chars": 1204,
       "path": "sites/projects-and-learning/ias-system/index.md"
     },
     {
@@ -1414,98 +1421,98 @@
       "title": "A long-running application",
       "html_url": "https://life.ayushrai.site/sites/projects-and-learning/long-running-application",
       "markdown_url": "https://life.ayushrai.site/sites/projects-and-learning/long-running-application/index.md",
-      "chars": 697,
+      "chars": 714,
       "path": "sites/projects-and-learning/long-running-application/index.md"
     },
     {
       "title": "MailU",
       "html_url": "https://life.ayushrai.site/sites/projects-and-learning/mailu",
       "markdown_url": "https://life.ayushrai.site/sites/projects-and-learning/mailu/index.md",
-      "chars": 1408,
+      "chars": 1433,
       "path": "sites/projects-and-learning/mailu/index.md"
     },
     {
       "title": "Massify",
       "html_url": "https://life.ayushrai.site/sites/projects-and-learning/massify",
       "markdown_url": "https://life.ayushrai.site/sites/projects-and-learning/massify/index.md",
-      "chars": 2880,
+      "chars": 2905,
       "path": "sites/projects-and-learning/massify/index.md"
     },
     {
       "title": "MedVoice",
       "html_url": "https://life.ayushrai.site/sites/projects-and-learning/medvoice",
       "markdown_url": "https://life.ayushrai.site/sites/projects-and-learning/medvoice/index.md",
-      "chars": 1132,
+      "chars": 1157,
       "path": "sites/projects-and-learning/medvoice/index.md"
     },
     {
       "title": "my-learning",
       "html_url": "https://life.ayushrai.site/sites/projects-and-learning/my-learning",
       "markdown_url": "https://life.ayushrai.site/sites/projects-and-learning/my-learning/index.md",
-      "chars": 881,
+      "chars": 898,
       "path": "sites/projects-and-learning/my-learning/index.md"
     },
     {
       "title": "OpenAI-RLHF",
       "html_url": "https://life.ayushrai.site/sites/projects-and-learning/openai-rlhf",
       "markdown_url": "https://life.ayushrai.site/sites/projects-and-learning/openai-rlhf/index.md",
-      "chars": 1556,
+      "chars": 1581,
       "path": "sites/projects-and-learning/openai-rlhf/index.md"
     },
     {
       "title": "Revenue Intelligence Engine",
       "html_url": "https://life.ayushrai.site/sites/projects-and-learning/revenue-intelligence-engine",
       "markdown_url": "https://life.ayushrai.site/sites/projects-and-learning/revenue-intelligence-engine/index.md",
-      "chars": 1186,
+      "chars": 1203,
       "path": "sites/projects-and-learning/revenue-intelligence-engine/index.md"
     },
     {
       "title": "RevenueRoles",
       "html_url": "https://life.ayushrai.site/sites/projects-and-learning/revenueroles",
       "markdown_url": "https://life.ayushrai.site/sites/projects-and-learning/revenueroles/index.md",
-      "chars": 1584,
+      "chars": 1609,
       "path": "sites/projects-and-learning/revenueroles/index.md"
     },
     {
       "title": "RLHF-tasks",
       "html_url": "https://life.ayushrai.site/sites/projects-and-learning/rlhf-tasks",
       "markdown_url": "https://life.ayushrai.site/sites/projects-and-learning/rlhf-tasks/index.md",
-      "chars": 1301,
+      "chars": 1326,
       "path": "sites/projects-and-learning/rlhf-tasks/index.md"
     },
     {
       "title": "security-audit",
       "html_url": "https://life.ayushrai.site/sites/projects-and-learning/security-audit",
       "markdown_url": "https://life.ayushrai.site/sites/projects-and-learning/security-audit/index.md",
-      "chars": 1192,
+      "chars": 1217,
       "path": "sites/projects-and-learning/security-audit/index.md"
     },
     {
       "title": "Shiksha-Mitra",
       "html_url": "https://life.ayushrai.site/sites/projects-and-learning/shiksha-mitra",
       "markdown_url": "https://life.ayushrai.site/sites/projects-and-learning/shiksha-mitra/index.md",
-      "chars": 1763,
+      "chars": 1788,
       "path": "sites/projects-and-learning/shiksha-mitra/index.md"
     },
     {
       "title": "SoPia",
       "html_url": "https://life.ayushrai.site/sites/projects-and-learning/sopia",
       "markdown_url": "https://life.ayushrai.site/sites/projects-and-learning/sopia/index.md",
-      "chars": 1130,
+      "chars": 1155,
       "path": "sites/projects-and-learning/sopia/index.md"
     },
     {
       "title": "SpiderWeb",
       "html_url": "https://life.ayushrai.site/sites/projects-and-learning/spiderweb",
       "markdown_url": "https://life.ayushrai.site/sites/projects-and-learning/spiderweb/index.md",
-      "chars": 1271,
+      "chars": 1288,
       "path": "sites/projects-and-learning/spiderweb/index.md"
     },
     {
       "title": "The Open Framework",
       "html_url": "https://life.ayushrai.site/sites/projects-and-learning/the-open-framework",
       "markdown_url": "https://life.ayushrai.site/sites/projects-and-learning/the-open-framework/index.md",
-      "chars": 1262,
+      "chars": 1279,
       "path": "sites/projects-and-learning/the-open-framework/index.md"
     },
     {
@@ -1589,7 +1596,7 @@
       "title": "Skills",
       "html_url": "https://life.ayushrai.site/skills",
       "markdown_url": "https://life.ayushrai.site/skills/index.md",
-      "chars": 7322,
+      "chars": 10591,
       "path": "sites/skills/index.md"
     },
     {
@@ -1638,7 +1645,7 @@
       "title": "Writing",
       "html_url": "https://life.ayushrai.site/sites/writing",
       "markdown_url": "https://life.ayushrai.site/sites/writing/index.md",
-      "chars": 491,
+      "chars": 566,
       "path": "sites/writing/index.md"
     },
     {

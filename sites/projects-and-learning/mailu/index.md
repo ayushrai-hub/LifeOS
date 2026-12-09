@@ -10,19 +10,19 @@ Intro: not published yet.
 
 Walkthrough: not published yet.
 
-## Problem
+## The problem
 
 Email search is keyword-bound, and cloud AI over personal mail raises privacy concerns. Intelligence over mail should stay local.
 
-## What I built
+## What exists
 
 Gmail ingestion through OAuth, semantic search, local RAG, analytics, categorization, and report generation. FastAPI, SQLite, ChromaDB, Docker, and Ollama.
 
-## Approach
+## Approach and decisions
 
 Keep the model and the index on the machine that owns the mailbox. Use OAuth for Gmail access. Do not publish unverified mailbox-size claims.
 
-## How it works
+## How the system works
 
 Mail is synced through the Gmail API, stored locally, embedded for semantic search, and queried through RAG on a local model.
 
