@@ -23,6 +23,8 @@
     "check:seo": "node scripts/seo/check.js",
     "build:search": "node scripts/build-search-index.js",
     "check:search": "node scripts/build-search-index.js --check && node scripts/check-search.js",
+    "build:resume": "node scripts/build-resume.js",
+    "check:resume": "node scripts/build-resume.js --check",
     "build:agent-view": "node scripts/build-agent-view.js",
     "check:agent-view": "node scripts/build-agent-view.js --check",
     "orank": "node scripts/orank-check.js",
@@ -41,6 +43,7 @@
   },
   "dependencies": {
     "@vercel/analytics": "^2.0.1",
-    "@vercel/functions": "^3.10.1"
+    "@vercel/functions": "^3.10.1",
+    "pdfkit": "^0.21.0"
   }
 }

@@ -47,6 +47,7 @@ doors_nav:
   - domains
   - products
   - resumes
+  - resume
   - impact
   - business
   - systems
@@ -98,6 +99,7 @@ doors:
   portfolios: "/sites/portfolios"
   domains: "/sites/domains"
   resumes: "/sites/career/resumes"
+  resume: "/resume"
   certifications: "/sites/certifications"
 
 contact:

@@ -1,0 +1,132 @@
+{
+  "id": "resume.canonical",
+  "updated": "2026-10-05",
+  "source": "Owner LaTeX resume (Resume.pdf, pdfTeX 2026-10-05)",
+  "pdf_filename": "Ayush_Rai_Resume.pdf",
+  "canonical_path": "/resume",
+  "profile": {
+    "name": "Ayush Rai",
+    "headline": null,
+    "summary": "AI engineer with hands-on experience building LLM-powered applications, retrieval systems, AI agents, data pipelines, APIs, and evaluation workflows. Experienced in taking ambiguous problems from system design through implementation, testing, deployment, monitoring, and iteration. Strong focus on AI reliability, provenance, human oversight, failure handling, and measurable operational value."
+  },
+  "contact": {
+    "email": "ayushrai0211@gmail.com",
+    "phone": "+91-7440567944",
+    "phone_href": "tel:+917440567944",
+    "links": [
+      {
+        "label": "github.com/ayushrai-hub",
+        "href": "https://github.com/ayushrai-hub"
+      },
+      {
+        "label": "linkedin.com/in/ayushrai02",
+        "href": "https://www.linkedin.com/in/ayushrai02"
+      },
+      {
+        "label": "ayushrai.site",
+        "href": "https://www.ayushrai.site/"
+      }
+    ]
+  },
+  "skills": [
+    {
+      "domain": "AI Engineering",
+      "items": "LLM Applications, RAG, AI Agents, Agentic Workflows, Tool Calling, Function Calling, Structured Outputs, Prompt Engineering, Context Management, Query Routing, Retrieval Evaluation"
+    },
+    {
+      "domain": "Backend",
+      "items": "Python, FastAPI, TypeScript, JavaScript, REST APIs, Webhooks, Authentication, Async Processing, API Integration, Service Architecture"
+    },
+    {
+      "domain": "Data",
+      "items": "SQL, PostgreSQL, Supabase, MongoDB, Qdrant, pgvector, Vector Search, Semantic Retrieval, Metadata Filtering, Data Normalization, Entity Resolution, Deduplication"
+    },
+    {
+      "domain": "Reliability",
+      "items": "AI Evaluation, Human Feedback, Response Comparison, Quality Gates, Provenance Tracking, Confidence / Verification States, Logging, Error Handling, Retry / Recovery Patterns, Testing"
+    },
+    {
+      "domain": "Infrastructure",
+      "items": "Docker, Basic AWS, Git, GitHub, Linux, CI/CD, Background Workers, Environment Configuration"
+    },
+    {
+      "domain": "AI Development",
+      "items": "Claude Code, Codex, Cursor, OpenAI-compatible APIs, LangChain, LangGraph"
+    }
+  ],
+  "experience": [
+    {
+      "title": "AI Software Engineer",
+      "org": "FoCDoT Technologies Pvt. Ltd., Bhopal",
+      "start": "Apr 2024",
+      "end": "Aug 2025",
+      "bullets": [
+        "Built and iterated on AI-powered applications and automation workflows, taking ownership across problem definition, technical design, implementation, testing, deployment, and ongoing refinement.",
+        "Developed LLM evaluation and human-feedback workflows using explicit rubrics, response comparison, error categorization, quality criteria, and prompt iteration to assess AI system behavior.",
+        "Built agentic workflows with multi-step orchestration, conditional routing, retrieval, tool/API interaction, state management, fallback paths, and structured outputs.",
+        "Developed backend services using Python, FastAPI, REST APIs, SQL, external API integrations, and structured data processing."
+      ]
+    },
+    {
+      "title": "Independent AI Engineer & Builder",
+      "org": null,
+      "start": "Aug 2025",
+      "end": "Present",
+      "bullets": []
+    }
+  ],
+  "projects": [
+    {
+      "title": "Adaptive RAG : Agentic Knowledge Retrieval System",
+      "kind": "Personal Project",
+      "year": "2026",
+      "link_label": "GitHub",
+      "href": "https://github.com/ayushrai-hub/adaptive-rag",
+      "bullets": [
+        "Built an end-to-end agentic RAG system that dynamically routes queries between indexed-document retrieval, general LLM reasoning, and web search based on query classification and retrieval quality.",
+        "Implemented a LangGraph workflow covering query analysis, classification, retrieval, relevance grading, query rewriting, fallback search, and response generation.",
+        "Built an API-first backend with FastAPI and integrated Qdrant vector search, MongoDB session state, OpenAI-compatible model APIs, and web-search tooling.",
+        "Added structured schemas and explicit routing decisions so individual workflow stages could be tested and modified independently."
+      ]
+    },
+    {
+      "title": "RevenueRoles : Revenue Role Intelligence Platform",
+      "kind": "Personal Product",
+      "year": "2026",
+      "link_label": "Live",
+      "href": "https://revenueroles.in/",
+      "bullets": [
+        "Built a production-oriented intelligence platform that automates discovery, extraction, classification, verification, and deduplication of revenue-role opportunities from multiple sources.",
+        "Designed a multi-service architecture spanning Next.js, TypeScript, Python FastAPI, PostgreSQL/Supabase, Inngest, background processing, and shared application packages.",
+        "Implemented structured processing pipelines that transform unstructured external data into normalized, queryable intelligence through extraction, classification, verification, and deduplication stages.",
+        "Used asynchronous workflows and queued processing for long-running jobs, scheduled tasks, and ingestion pipelines, while keeping API responsibilities separate from processing workloads."
+      ]
+    },
+    {
+      "title": "SpiderWeb : Professional Relationship Intelligence Platform",
+      "kind": "Personal Product : In - Progress",
+      "year": "2026",
+      "link_label": "GitHub",
+      "href": "https://github.com/ayushrai-hub/SpiderWeb",
+      "bullets": [
+        "Designed a multi-tenant professional intelligence platform that imports structured career data, normalizes entities, builds relationship signals, and provides an AI assistant for natural-language querying.",
+        "Implemented a service architecture using Next.js, Fastify, PostgreSQL, Redis/BullMQ workers, and dedicated AI, ingestion, analytics, and enrichment components.",
+        "Built workflows for ingestion, enrichment, analytics, embeddings, and asynchronous background processing instead of forcing all work through synchronous API requests.",
+        "Applied workspace isolation, role-based access control, encrypted credential storage, rate limiting, and audit logging for security-sensitive operations."
+      ]
+    }
+  ],
+  "education": [
+    {
+      "school": "Lakshmi Narain College of Technology, Bhopal",
+      "credential": "B.Tech in Computer Science and Engineering",
+      "start": "Sept 2020",
+      "end": "Jul 2024",
+      "gpa": "8.47 / 10"
+    }
+  ],
+  "seo": {
+    "title": "Resume; Ayush Rai",
+    "description": "Canonical ATS-friendly resume for Ayush Rai, AI Software Engineer: FoCDoT experience, Adaptive RAG, RevenueRoles, SpiderWeb, and B.Tech CSE from LNCT Bhopal."
+  }
+}

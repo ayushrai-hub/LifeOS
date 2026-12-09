@@ -12,6 +12,7 @@ Classification of public navigation and developer surfaces on life.ayushrai.site
 | Skills `/sites/skills` | Everyone, agents | Skills tied to projects | Functional (+ md/json) |
 | Work `/sites/work` | Everyone | Proof-of-work index | Functional |
 | Contact `/sites/contact` | Humans | Email, phone, Cal, Instagram, etc. | Functional |
+| Resume `/resume` | Recruiters, humans | Canonical ATS resume + PDF | Functional (`knowledge/career/resume/canonical.json`) |
 | Developers `/developers/` | Developers, agents | API quickstart | Functional |
 | llms.txt | Agents | Discovery index | Functional; Shiksha not claimed live |
 | OpenAPI `/openapi.json` | Developers | API contract | Functional (matches `api/` handlers) |

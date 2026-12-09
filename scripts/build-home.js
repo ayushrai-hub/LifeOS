@@ -485,6 +485,7 @@ const DOOR_LABELS = {
   "autonomous-ai": "Autonomous AI",
   story: "Story",
   search: "Search",
+  resume: "Resume",
 };
 
 function renderHtml(home) {

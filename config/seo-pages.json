@@ -309,6 +309,12 @@
       "description": "Books, papers, and notes from what Ayush Rai reads."
     },
     {
+      "file": "sites/resume/index.html",
+      "path": "/resume",
+      "title": "Resume; Ayush Rai",
+      "description": "Canonical ATS-friendly resume for Ayush Rai, AI Software Engineer: FoCDoT experience, Adaptive RAG, RevenueRoles, SpiderWeb, and B.Tech CSE from LNCT Bhopal."
+    },
+    {
       "file": "sites/research/index.html",
       "path": "/sites/research",
       "title": "Research; Ayush Rai",

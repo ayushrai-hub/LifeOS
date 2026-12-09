@@ -204,6 +204,11 @@ const CASES = [
     expectPathIncludes: "/sites/projects-and-learning/massify",
     note: "project title",
   },
+  {
+    q: "resume",
+    expectTop: "/resume",
+    note: "canonical resume",
+  },
 ];
 
 function main() {

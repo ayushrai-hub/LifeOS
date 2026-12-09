@@ -60,6 +60,7 @@ Do not use this site to send messages as Ayush, to collect secrets, or to answer
 - [Writing](https://life.ayushrai.site/sites/writing)
 - [Learning](https://life.ayushrai.site/sites/learning)
 - [Currently reading](https://life.ayushrai.site/sites/currently-reading)
+- [Resume (canonical HTML + PDF)](https://life.ayushrai.site/resume)
 - [Career](https://life.ayushrai.site/sites/career)
 - [Sitemap](https://life.ayushrai.site/sitemap.xml)
 - [Jobs API (202 Accepted + Location)](https://life.ayushrai.site/api/v1/jobs)
