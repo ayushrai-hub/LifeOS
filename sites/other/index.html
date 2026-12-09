@@ -22,7 +22,7 @@
       } catch (e) {}
     })();
   </script>
-  <link rel="stylesheet" href="/styles/site.css?v=20261209r">
+  <link rel="stylesheet" href="/styles/site.css?v=20261209s">
   <script defer src="/_vercel/insights/script.js"></script>
 </head>
 <body>
@@ -32,20 +32,38 @@
     <p class="kicker">Directory</p>
     <h1>Other</h1>
     <p class="tagline">Everything that used to crowd the homepage doors, plus a few standalone resources. The homepage stays short; this page is the full directory. Each link is a real page on this site.</p>
-    <nav class="reading-toc" aria-label="On this page">
-      <a href="#engineering-indexes">Engineering indexes</a>
-      <a href="#learning-reading">Learning and reading</a>
-      <a href="#writing-career">Writing and career</a>
-      <a href="#life-community">Life and community</a>
-      <a href="#site-agents">Site and agent resources</a>
-    </nav>
+    <div class="workbook">
+      <p class="workbook__meta">5 sheets · 39 rows · columns A Page, B Path, C What you will find</p>
+      <ul class="sheet-tabs" aria-label="Sheets">
+        <li><a href="#engineering-indexes" aria-current="true">Engineering indexes</a></li>
+        <li><a href="#learning-reading">Learning and reading</a></li>
+        <li><a href="#writing-career">Writing and career</a></li>
+        <li><a href="#life-community">Life and community</a></li>
+        <li><a href="#site-agents">Site and agent resources</a></li>
+      </ul>
 
-    <section aria-labelledby="engineering-indexes">
-      <h2 id="engineering-indexes">Engineering indexes</h2>
-      <div class="reading-table-wrap links-table-wrap" tabindex="0">
-        <table class="reading-table skills-table links-table">
+    <section class="sheet" id="engineering-indexes" aria-labelledby="engineering-indexes-label">
+      <div class="sheet-bar">
+        <h2 class="sheet-bar__name" id="engineering-indexes-label">Sheet 1: Engineering indexes</h2>
+        <span class="sheet-bar__count">8 rows · columns A-C</span>
+      </div>
+      <div class="sheet-scroll" tabindex="0">
+        <table class="sheet-grid">
+          <colgroup>
+            <col class="sheet-col-index">
+            <col class="sheet-col-page">
+            <col class="sheet-col-path">
+            <col class="sheet-col-find">
+          </colgroup>
           <thead>
+            <tr class="sheet-letters" aria-hidden="true">
+              <th class="sheet-corner" scope="col"></th>
+              <th scope="col">A</th>
+              <th scope="col">B</th>
+              <th scope="col">C</th>
+            </tr>
             <tr>
+              <th class="sheet-corner" scope="col">#</th>
               <th scope="col">Page</th>
               <th scope="col">Path</th>
               <th scope="col">What you will find</th>
@@ -53,42 +71,50 @@
           </thead>
           <tbody>
           <tr>
-            <th scope="row"><a href="/sites/projects">Projects (repository index)</a></th>
+            <th scope="row" class="sheet-row-num">1</th>
+            <td class="sheet-cell-page"><a href="/sites/projects">Projects (repository index)</a></td>
             <td><a href="/sites/projects"><code>/sites/projects</code></a></td>
             <td>Short index of public repositories. Full case studies with problem, approach, and Loom walkthroughs live on Projects and Learning.</td>
           </tr>
           <tr>
-            <th scope="row"><a href="/sites/products">Products</a></th>
+            <th scope="row" class="sheet-row-num">2</th>
+            <td class="sheet-cell-page"><a href="/sites/products">Products</a></td>
             <td><a href="/sites/products"><code>/sites/products</code></a></td>
             <td>Product work framed by problems and shipped surfaces. Detailed write-ups point back to Projects and Learning case studies.</td>
           </tr>
           <tr>
-            <th scope="row"><a href="/sites/engineering">Engineering</a></th>
+            <th scope="row" class="sheet-row-num">3</th>
+            <td class="sheet-cell-page"><a href="/sites/engineering">Engineering</a></td>
             <td><a href="/sites/engineering"><code>/sites/engineering</code></a></td>
             <td>Backend and systems notes: Python, FastAPI, APIs, and production AI infrastructure, with links into the deeper project pages.</td>
           </tr>
           <tr>
-            <th scope="row"><a href="/sites/ai">Artificial Intelligence</a></th>
+            <th scope="row" class="sheet-row-num">4</th>
+            <td class="sheet-cell-page"><a href="/sites/ai">Artificial Intelligence</a></td>
             <td><a href="/sites/ai"><code>/sites/ai</code></a></td>
             <td>LLM applications, RAG systems, evaluation pipelines, and agent experiments, linked to the public evidence behind them.</td>
           </tr>
           <tr>
-            <th scope="row"><a href="/sites/ml">Machine Learning</a></th>
+            <th scope="row" class="sheet-row-num">5</th>
+            <td class="sheet-cell-page"><a href="/sites/ml">Machine Learning</a></td>
             <td><a href="/sites/ml"><code>/sites/ml</code></a></td>
             <td>Models, data, and experiments with public evidence rather than a generic skills dump.</td>
           </tr>
           <tr>
-            <th scope="row"><a href="/sites/research">Research</a></th>
+            <th scope="row" class="sheet-row-num">6</th>
+            <td class="sheet-cell-page"><a href="/sites/research">Research</a></td>
             <td><a href="/sites/research"><code>/sites/research</code></a></td>
             <td>Research index that separates questions, experiments, and cautious claims from settled facts.</td>
           </tr>
           <tr>
-            <th scope="row"><a href="/sites/open-source">Open Source</a></th>
+            <th scope="row" class="sheet-row-num">7</th>
+            <td class="sheet-cell-page"><a href="/sites/open-source">Open Source</a></td>
             <td><a href="/sites/open-source"><code>/sites/open-source</code></a></td>
             <td>Public repositories and open-source contributions collected in one place.</td>
           </tr>
           <tr>
-            <th scope="row"><a href="/sites/systems">Systems</a></th>
+            <th scope="row" class="sheet-row-num">8</th>
+            <td class="sheet-cell-page"><a href="/sites/systems">Systems</a></td>
             <td><a href="/sites/systems"><code>/sites/systems</code></a></td>
             <td>Notes on how systems are designed, operated, and fail.</td>
           </tr>
@@ -97,12 +123,28 @@
       </div>
     </section>
 
-    <section aria-labelledby="learning-reading">
-      <h2 id="learning-reading">Learning and reading</h2>
-      <div class="reading-table-wrap links-table-wrap" tabindex="0">
-        <table class="reading-table skills-table links-table">
+    <section class="sheet" id="learning-reading" aria-labelledby="learning-reading-label">
+      <div class="sheet-bar">
+        <h2 class="sheet-bar__name" id="learning-reading-label">Sheet 2: Learning and reading</h2>
+        <span class="sheet-bar__count">7 rows · columns A-C</span>
+      </div>
+      <div class="sheet-scroll" tabindex="0">
+        <table class="sheet-grid">
+          <colgroup>
+            <col class="sheet-col-index">
+            <col class="sheet-col-page">
+            <col class="sheet-col-path">
+            <col class="sheet-col-find">
+          </colgroup>
           <thead>
+            <tr class="sheet-letters" aria-hidden="true">
+              <th class="sheet-corner" scope="col"></th>
+              <th scope="col">A</th>
+              <th scope="col">B</th>
+              <th scope="col">C</th>
+            </tr>
             <tr>
+              <th class="sheet-corner" scope="col">#</th>
               <th scope="col">Page</th>
               <th scope="col">Path</th>
               <th scope="col">What you will find</th>
@@ -110,37 +152,44 @@
           </thead>
           <tbody>
           <tr>
-            <th scope="row"><a href="/sites/learning">Learning</a></th>
+            <th scope="row" class="sheet-row-num">1</th>
+            <td class="sheet-cell-page"><a href="/sites/learning">Learning</a></td>
             <td><a href="/sites/learning"><code>/sites/learning</code></a></td>
             <td>What is being studied, practiced, and applied, tied to public evidence where it exists.</td>
           </tr>
           <tr>
-            <th scope="row"><a href="/sites/currently-reading">Currently reading</a></th>
+            <th scope="row" class="sheet-row-num">2</th>
+            <td class="sheet-cell-page"><a href="/sites/currently-reading">Currently reading</a></td>
             <td><a href="/sites/currently-reading"><code>/sites/currently-reading</code></a></td>
             <td>What is on the desk right now, with notes on what is being learned and built from it.</td>
           </tr>
           <tr>
-            <th scope="row"><a href="/sites/reading">Reading</a></th>
+            <th scope="row" class="sheet-row-num">3</th>
+            <td class="sheet-cell-page"><a href="/sites/reading">Reading</a></td>
             <td><a href="/sites/reading"><code>/sites/reading</code></a></td>
             <td>Books, papers, and notes from reading over time.</td>
           </tr>
           <tr>
-            <th scope="row"><a href="/sites/books">Books</a></th>
+            <th scope="row" class="sheet-row-num">4</th>
+            <td class="sheet-cell-page"><a href="/sites/books">Books</a></td>
             <td><a href="/sites/books"><code>/sites/books</code></a></td>
             <td>Reading list and book notes curated for this knowledge base.</td>
           </tr>
           <tr>
-            <th scope="row"><a href="/sites/domains">Knowledge domains</a></th>
+            <th scope="row" class="sheet-row-num">5</th>
+            <td class="sheet-cell-page"><a href="/sites/domains">Knowledge domains</a></td>
             <td><a href="/sites/domains"><code>/sites/domains</code></a></td>
             <td>Domain index for topics studied, practiced, and documented in the personal knowledge system.</td>
           </tr>
           <tr>
-            <th scope="row"><a href="/sites/autonomous-ai">Autonomous AI</a></th>
+            <th scope="row" class="sheet-row-num">6</th>
+            <td class="sheet-cell-page"><a href="/sites/autonomous-ai">Autonomous AI</a></td>
             <td><a href="/sites/autonomous-ai"><code>/sites/autonomous-ai</code></a></td>
             <td>Notes on Grokbot, Hermes Agent, OpenClaw, and small language models. Current exploration, not a shipped product.</td>
           </tr>
           <tr>
-            <th scope="row"><a href="/sites/conferences">Conferences</a></th>
+            <th scope="row" class="sheet-row-num">7</th>
+            <td class="sheet-cell-page"><a href="/sites/conferences">Conferences</a></td>
             <td><a href="/sites/conferences"><code>/sites/conferences</code></a></td>
             <td>Conference log: sessions, meetings, and what was learned when notes exist.</td>
           </tr>
@@ -149,12 +198,28 @@
       </div>
     </section>
 
-    <section aria-labelledby="writing-career">
-      <h2 id="writing-career">Writing and career</h2>
-      <div class="reading-table-wrap links-table-wrap" tabindex="0">
-        <table class="reading-table skills-table links-table">
+    <section class="sheet" id="writing-career" aria-labelledby="writing-career-label">
+      <div class="sheet-bar">
+        <h2 class="sheet-bar__name" id="writing-career-label">Sheet 3: Writing and career</h2>
+        <span class="sheet-bar__count">10 rows · columns A-C</span>
+      </div>
+      <div class="sheet-scroll" tabindex="0">
+        <table class="sheet-grid">
+          <colgroup>
+            <col class="sheet-col-index">
+            <col class="sheet-col-page">
+            <col class="sheet-col-path">
+            <col class="sheet-col-find">
+          </colgroup>
           <thead>
+            <tr class="sheet-letters" aria-hidden="true">
+              <th class="sheet-corner" scope="col"></th>
+              <th scope="col">A</th>
+              <th scope="col">B</th>
+              <th scope="col">C</th>
+            </tr>
             <tr>
+              <th class="sheet-corner" scope="col">#</th>
               <th scope="col">Page</th>
               <th scope="col">Path</th>
               <th scope="col">What you will find</th>
@@ -162,52 +227,62 @@
           </thead>
           <tbody>
           <tr>
-            <th scope="row"><a href="/sites/writing">Writing</a></th>
+            <th scope="row" class="sheet-row-num">1</th>
+            <td class="sheet-cell-page"><a href="/sites/writing">Writing</a></td>
             <td><a href="/sites/writing"><code>/sites/writing</code></a></td>
             <td>Hub for durable essays and careful notes. Published pieces with permanent URLs live under Articles.</td>
           </tr>
           <tr>
-            <th scope="row"><a href="/sites/blog">Blog</a></th>
+            <th scope="row" class="sheet-row-num">2</th>
+            <td class="sheet-cell-page"><a href="/sites/blog">Blog</a></td>
             <td><a href="/sites/blog"><code>/sites/blog</code></a></td>
             <td>Dated posts on engineering, AI systems, and related notes.</td>
           </tr>
           <tr>
-            <th scope="row"><a href="/sites/notes">Notes</a></th>
+            <th scope="row" class="sheet-row-num">3</th>
+            <td class="sheet-cell-page"><a href="/sites/notes">Notes</a></td>
             <td><a href="/sites/notes"><code>/sites/notes</code></a></td>
             <td>Evergreen and working notes from the knowledge system.</td>
           </tr>
           <tr>
-            <th scope="row"><a href="/sites/career">Career</a></th>
+            <th scope="row" class="sheet-row-num">4</th>
+            <td class="sheet-cell-page"><a href="/sites/career">Career</a></td>
             <td><a href="/sites/career"><code>/sites/career</code></a></td>
             <td>Work history, resume lenses, and career evidence for an AI Engineer based in Bhopal.</td>
           </tr>
           <tr>
-            <th scope="row"><a href="/sites/career/resumes">Resumes</a></th>
+            <th scope="row" class="sheet-row-num">5</th>
+            <td class="sheet-cell-page"><a href="/sites/career/resumes">Resumes</a></td>
             <td><a href="/sites/career/resumes"><code>/sites/career/resumes</code></a></td>
             <td>Role-specific resume versions. The canonical ATS resume and PDF remain at /resume.</td>
           </tr>
           <tr>
-            <th scope="row"><a href="/sites/certifications">Certifications</a></th>
+            <th scope="row" class="sheet-row-num">6</th>
+            <td class="sheet-cell-page"><a href="/sites/certifications">Certifications</a></td>
             <td><a href="/sites/certifications"><code>/sites/certifications</code></a></td>
             <td>Credentials with evidence, not decorative badges.</td>
           </tr>
           <tr>
-            <th scope="row"><a href="/sites/portfolios">Portfolios</a></th>
+            <th scope="row" class="sheet-row-num">7</th>
+            <td class="sheet-cell-page"><a href="/sites/portfolios">Portfolios</a></td>
             <td><a href="/sites/portfolios"><code>/sites/portfolios</code></a></td>
             <td>Faceted portfolios across crafts and domains in the public work.</td>
           </tr>
           <tr>
-            <th scope="row"><a href="/sites/timeline">Timeline</a></th>
+            <th scope="row" class="sheet-row-num">8</th>
+            <td class="sheet-cell-page"><a href="/sites/timeline">Timeline</a></td>
             <td><a href="/sites/timeline"><code>/sites/timeline</code></a></td>
             <td>Chronology of public work, learning, and career evidence.</td>
           </tr>
           <tr>
-            <th scope="row"><a href="/sites/impact">Impact</a></th>
+            <th scope="row" class="sheet-row-num">9</th>
+            <td class="sheet-cell-page"><a href="/sites/impact">Impact</a></td>
             <td><a href="/sites/impact"><code>/sites/impact</code></a></td>
             <td>Outcomes that can be pointed to with public evidence only.</td>
           </tr>
           <tr>
-            <th scope="row"><a href="/sites/speaking">Speaking</a></th>
+            <th scope="row" class="sheet-row-num">10</th>
+            <td class="sheet-cell-page"><a href="/sites/speaking">Speaking</a></td>
             <td><a href="/sites/speaking"><code>/sites/speaking</code></a></td>
             <td>Talks, presentations, and teaching sessions when they are documented.</td>
           </tr>
@@ -216,12 +291,28 @@
       </div>
     </section>
 
-    <section aria-labelledby="life-community">
-      <h2 id="life-community">Life and community</h2>
-      <div class="reading-table-wrap links-table-wrap" tabindex="0">
-        <table class="reading-table skills-table links-table">
+    <section class="sheet" id="life-community" aria-labelledby="life-community-label">
+      <div class="sheet-bar">
+        <h2 class="sheet-bar__name" id="life-community-label">Sheet 4: Life and community</h2>
+        <span class="sheet-bar__count">8 rows · columns A-C</span>
+      </div>
+      <div class="sheet-scroll" tabindex="0">
+        <table class="sheet-grid">
+          <colgroup>
+            <col class="sheet-col-index">
+            <col class="sheet-col-page">
+            <col class="sheet-col-path">
+            <col class="sheet-col-find">
+          </colgroup>
           <thead>
+            <tr class="sheet-letters" aria-hidden="true">
+              <th class="sheet-corner" scope="col"></th>
+              <th scope="col">A</th>
+              <th scope="col">B</th>
+              <th scope="col">C</th>
+            </tr>
             <tr>
+              <th class="sheet-corner" scope="col">#</th>
               <th scope="col">Page</th>
               <th scope="col">Path</th>
               <th scope="col">What you will find</th>
@@ -229,42 +320,50 @@
           </thead>
           <tbody>
           <tr>
-            <th scope="row"><a href="/sites/interests">Interests</a></th>
+            <th scope="row" class="sheet-row-num">1</th>
+            <td class="sheet-cell-page"><a href="/sites/interests">Interests</a></td>
             <td><a href="/sites/interests"><code>/sites/interests</code></a></td>
             <td>What happens beyond client and product work: fitness, travel, reading, writing, and ongoing personal projects.</td>
           </tr>
           <tr>
-            <th scope="row"><a href="/sites/influences">Influences</a></th>
+            <th scope="row" class="sheet-row-num">2</th>
+            <td class="sheet-cell-page"><a href="/sites/influences">Influences</a></td>
             <td><a href="/sites/influences"><code>/sites/influences</code></a></td>
             <td>People whose work is studied across society, business, and leadership, with sources.</td>
           </tr>
           <tr>
-            <th scope="row"><a href="/sites/communities">Communities</a></th>
+            <th scope="row" class="sheet-row-num">3</th>
+            <td class="sheet-cell-page"><a href="/sites/communities">Communities</a></td>
             <td><a href="/sites/communities"><code>/sites/communities</code></a></td>
             <td>Groups, events, and communities where there is a public record of showing up.</td>
           </tr>
           <tr>
-            <th scope="row"><a href="/sites/leadership">Leadership</a></th>
+            <th scope="row" class="sheet-row-num">4</th>
+            <td class="sheet-cell-page"><a href="/sites/leadership">Leadership</a></td>
             <td><a href="/sites/leadership"><code>/sites/leadership</code></a></td>
             <td>Teams, mentoring, and standards shown in practice.</td>
           </tr>
           <tr>
-            <th scope="row"><a href="/sites/management">Management</a></th>
+            <th scope="row" class="sheet-row-num">5</th>
+            <td class="sheet-cell-page"><a href="/sites/management">Management</a></td>
             <td><a href="/sites/management"><code>/sites/management</code></a></td>
             <td>Operating cadence, process, and delivery notes.</td>
           </tr>
           <tr>
-            <th scope="row"><a href="/sites/business">Business</a></th>
+            <th scope="row" class="sheet-row-num">6</th>
+            <td class="sheet-cell-page"><a href="/sites/business">Business</a></td>
             <td><a href="/sites/business"><code>/sites/business</code></a></td>
             <td>Notes on how products create value and how businesses work.</td>
           </tr>
           <tr>
-            <th scope="row"><a href="/sites/fitness">Fitness</a></th>
+            <th scope="row" class="sheet-row-num">7</th>
+            <td class="sheet-cell-page"><a href="/sites/fitness">Fitness</a></td>
             <td><a href="/sites/fitness"><code>/sites/fitness</code></a></td>
             <td>Training, habits, and what actually stuck.</td>
           </tr>
           <tr>
-            <th scope="row"><a href="/sites/gallery">Gallery</a></th>
+            <th scope="row" class="sheet-row-num">8</th>
+            <td class="sheet-cell-page"><a href="/sites/gallery">Gallery</a></td>
             <td><a href="/sites/gallery"><code>/sites/gallery</code></a></td>
             <td>Photographs and visual notes documenting people, places, and work.</td>
           </tr>
@@ -273,12 +372,28 @@
       </div>
     </section>
 
-    <section aria-labelledby="site-agents">
-      <h2 id="site-agents">Site and agent resources</h2>
-      <div class="reading-table-wrap links-table-wrap" tabindex="0">
-        <table class="reading-table skills-table links-table">
+    <section class="sheet" id="site-agents" aria-labelledby="site-agents-label">
+      <div class="sheet-bar">
+        <h2 class="sheet-bar__name" id="site-agents-label">Sheet 5: Site and agent resources</h2>
+        <span class="sheet-bar__count">6 rows · columns A-C</span>
+      </div>
+      <div class="sheet-scroll" tabindex="0">
+        <table class="sheet-grid">
+          <colgroup>
+            <col class="sheet-col-index">
+            <col class="sheet-col-page">
+            <col class="sheet-col-path">
+            <col class="sheet-col-find">
+          </colgroup>
           <thead>
+            <tr class="sheet-letters" aria-hidden="true">
+              <th class="sheet-corner" scope="col"></th>
+              <th scope="col">A</th>
+              <th scope="col">B</th>
+              <th scope="col">C</th>
+            </tr>
             <tr>
+              <th class="sheet-corner" scope="col">#</th>
               <th scope="col">Page</th>
               <th scope="col">Path</th>
               <th scope="col">What you will find</th>
@@ -286,32 +401,38 @@
           </thead>
           <tbody>
           <tr>
-            <th scope="row"><a href="/developers">Developers</a></th>
+            <th scope="row" class="sheet-row-num">1</th>
+            <td class="sheet-cell-page"><a href="/developers">Developers</a></td>
             <td><a href="/developers"><code>/developers</code></a></td>
             <td>API portal: sandbox, OpenAPI, auth, MCP, SDK, CLI, and deprecation policy for the free read-only API.</td>
           </tr>
           <tr>
-            <th scope="row"><a href="/mcp">MCP servers</a></th>
+            <th scope="row" class="sheet-row-num">2</th>
+            <td class="sheet-cell-page"><a href="/mcp">MCP servers</a></td>
             <td><a href="/mcp"><code>/mcp</code></a></td>
             <td>Official Model Context Protocol product and docs endpoints for this site.</td>
           </tr>
           <tr>
-            <th scope="row"><a href="/sdk">SDK</a></th>
+            <th scope="row" class="sheet-row-num">3</th>
+            <td class="sheet-cell-page"><a href="/sdk">SDK</a></td>
             <td><a href="/sdk"><code>/sdk</code></a></td>
             <td>Official JavaScript, Python, and Go clients for the public API.</td>
           </tr>
           <tr>
-            <th scope="row"><a href="/cli">CLI</a></th>
+            <th scope="row" class="sheet-row-num">4</th>
+            <td class="sheet-cell-page"><a href="/cli">CLI</a></td>
             <td><a href="/cli"><code>/cli</code></a></td>
             <td>Official life-ayushrai command-line client for ask, sandbox, and jobs.</td>
           </tr>
           <tr>
-            <th scope="row"><a href="/privacy">Privacy</a></th>
+            <th scope="row" class="sheet-row-num">5</th>
+            <td class="sheet-cell-page"><a href="/privacy">Privacy</a></td>
             <td><a href="/privacy"><code>/privacy</code></a></td>
             <td>How theme preference, analytics, and traffic classification work on this static site.</td>
           </tr>
           <tr>
-            <th scope="row"><a href="/links">Links</a></th>
+            <th scope="row" class="sheet-row-num">6</th>
+            <td class="sheet-cell-page"><a href="/links">Links</a></td>
             <td><a href="/links"><code>/links</code></a></td>
             <td>External websites, booking, GitHub, products, and checked public profiles, with status notes.</td>
           </tr>
@@ -319,8 +440,26 @@
         </table>
       </div>
     </section>
+    </div>
     <p class="foot"><a href="/">Home</a> · <a href="/links">Links</a> · <a href="/sites/search">Search</a></p>
   </main>
   <script src="/scripts/site-chrome.js" defer></script>
+  <script>
+    (function () {
+      var tabs = document.querySelectorAll(".sheet-tabs a");
+      if (!tabs.length) return;
+      function setCurrent() {
+        var hash = (location.hash || "").slice(1);
+        tabs.forEach(function (a) {
+          var id = (a.getAttribute("href") || "").slice(1);
+          if (id && id === hash) a.setAttribute("aria-current", "true");
+          else a.removeAttribute("aria-current");
+        });
+        if (!hash && tabs[0]) tabs[0].setAttribute("aria-current", "true");
+      }
+      window.addEventListener("hashchange", setCurrent);
+      setCurrent();
+    })();
+  </script>
 </body>
 </html>

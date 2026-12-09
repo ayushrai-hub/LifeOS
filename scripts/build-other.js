@@ -10,7 +10,7 @@ const ROOT = path.resolve(__dirname, "..");
 const DATA = "knowledge/other/directory.json";
 const OUT_DIR = "sites/other";
 const ORIGIN = "https://life.ayushrai.site";
-const STYLESHEET = "/styles/site.css?v=20261209r";
+const STYLESHEET = "/styles/site.css?v=20261209s";
 const CHECK = process.argv.includes("--check");
 
 function escapeHtml(s) {
@@ -37,28 +37,44 @@ function verifyHref(href) {
   return fs.existsSync(path.join(ROOT, rel));
 }
 
-function renderHtml(data) {
-  const toc = data.categories
-    .map((c) => `<a href="#${escapeHtml(c.id)}">${escapeHtml(c.label)}</a>`)
-    .join("\n      ");
-  const sections = data.categories
-    .map((c) => {
-      const rows = c.entries
-        .map(
-          (e) => `          <tr>
-            <th scope="row"><a href="${escapeHtml(e.href)}">${escapeHtml(e.title)}</a></th>
+function renderSheet(category, sheetIndex) {
+  const rows = category.entries
+    .map((e, i) => {
+      const n = i + 1;
+      return `          <tr>
+            <th scope="row" class="sheet-row-num">${n}</th>
+            <td class="sheet-cell-page"><a href="${escapeHtml(e.href)}">${escapeHtml(e.title)}</a></td>
             <td><a href="${escapeHtml(e.href)}"><code>${escapeHtml(e.href)}</code></a></td>
             <td>${escapeHtml(e.description)}</td>
-          </tr>`
-        )
-        .join("\n");
-      return `
-    <section aria-labelledby="${escapeHtml(c.id)}">
-      <h2 id="${escapeHtml(c.id)}">${escapeHtml(c.label)}</h2>
-      <div class="reading-table-wrap links-table-wrap" tabindex="0">
-        <table class="reading-table skills-table links-table">
+          </tr>`;
+    })
+    .join("\n");
+  const count = category.entries.length;
+  const countLabel = count === 1 ? "1 row" : `${count} rows`;
+
+  return `
+    <section class="sheet" id="${escapeHtml(category.id)}" aria-labelledby="${escapeHtml(category.id)}-label">
+      <div class="sheet-bar">
+        <h2 class="sheet-bar__name" id="${escapeHtml(category.id)}-label">Sheet ${sheetIndex}: ${escapeHtml(category.label)}</h2>
+        <span class="sheet-bar__count">${countLabel} · columns A-C</span>
+      </div>
+      <div class="sheet-scroll" tabindex="0">
+        <table class="sheet-grid">
+          <colgroup>
+            <col class="sheet-col-index">
+            <col class="sheet-col-page">
+            <col class="sheet-col-path">
+            <col class="sheet-col-find">
+          </colgroup>
           <thead>
+            <tr class="sheet-letters" aria-hidden="true">
+              <th class="sheet-corner" scope="col"></th>
+              <th scope="col">A</th>
+              <th scope="col">B</th>
+              <th scope="col">C</th>
+            </tr>
             <tr>
+              <th class="sheet-corner" scope="col">#</th>
               <th scope="col">Page</th>
               <th scope="col">Path</th>
               <th scope="col">What you will find</th>
@@ -70,8 +86,18 @@ ${rows}
         </table>
       </div>
     </section>`;
-    })
+}
+
+function renderHtml(data) {
+  const totalRows = data.categories.reduce((n, c) => n + c.entries.length, 0);
+  const sheetCount = data.categories.length;
+  const tabs = data.categories
+    .map(
+      (c, i) =>
+        `        <li><a href="#${escapeHtml(c.id)}"${i === 0 ? ' aria-current="true"' : ""}>${escapeHtml(c.label)}</a></li>`
+    )
     .join("\n");
+  const sheets = data.categories.map((c, i) => renderSheet(c, i + 1)).join("\n");
 
   return `<!DOCTYPE html>
 <html lang="en">
@@ -107,30 +133,56 @@ ${rows}
     <p class="kicker">Directory</p>
     <h1>Other</h1>
     <p class="tagline">${escapeHtml(data.intro)}</p>
-    <nav class="reading-toc" aria-label="On this page">
-      ${toc}
-    </nav>
-${sections}
+    <div class="workbook">
+      <p class="workbook__meta">${sheetCount} sheets · ${totalRows} rows · columns A Page, B Path, C What you will find</p>
+      <ul class="sheet-tabs" aria-label="Sheets">
+${tabs}
+      </ul>
+${sheets}
+    </div>
     <p class="foot"><a href="/">Home</a> · <a href="/links">Links</a> · <a href="/sites/search">Search</a></p>
   </main>
   <script src="/scripts/site-chrome.js" defer></script>
+  <script>
+    (function () {
+      var tabs = document.querySelectorAll(".sheet-tabs a");
+      if (!tabs.length) return;
+      function setCurrent() {
+        var hash = (location.hash || "").slice(1);
+        tabs.forEach(function (a) {
+          var id = (a.getAttribute("href") || "").slice(1);
+          if (id && id === hash) a.setAttribute("aria-current", "true");
+          else a.removeAttribute("aria-current");
+        });
+        if (!hash && tabs[0]) tabs[0].setAttribute("aria-current", "true");
+      }
+      window.addEventListener("hashchange", setCurrent);
+      setCurrent();
+    })();
+  </script>
 </body>
 </html>
 `;
 }
 
 function renderMarkdown(data) {
+  const totalRows = data.categories.reduce((n, c) => n + c.entries.length, 0);
   const blocks = data.categories
-    .map((c) => {
+    .map((c, idx) => {
       const rows = c.entries
-        .map((e) => `| [${e.title}](${ORIGIN}${e.href}) | \`${e.href}\` | ${e.description.replace(/\|/g, "/")} |`)
+        .map(
+          (e, i) =>
+            `| ${i + 1} | [${e.title}](${ORIGIN}${e.href}) | \`${e.href}\` | ${e.description.replace(/\|/g, "/")} |`
+        )
         .join("\n");
-      return `## ${c.label}\n\n| Page | Path | What you will find |\n| --- | --- | --- |\n${rows}`;
+      return `## Sheet ${idx + 1}: ${c.label}\n\n| # | A Page | B Path | C What you will find |\n| --- | --- | --- | --- |\n${rows}`;
     })
     .join("\n\n");
   return `# Other
 
 ${data.intro}
+
+Workbook: ${data.categories.length} sheets · ${totalRows} rows · columns A Page, B Path, C What you will find
 
 HTML page: ${ORIGIN}/other
 
