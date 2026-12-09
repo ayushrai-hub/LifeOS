@@ -44,6 +44,20 @@ module.exports = function sandbox(req, res) {
     notice: "Sandbox responses are the same public facts as production. There is no private dataset and nothing here writes data.",
     resource: `${ORIGIN}/api/v1/sandbox`,
     summary: profileText(),
+    pricing: {
+      model: "free",
+      free_tier: true,
+      signup_required: false,
+      url: `${ORIGIN}/pricing`,
+    },
+    auth: {
+      self_serve: true,
+      register: `${ORIGIN}/oauth/register`,
+      token: `${ORIGIN}/oauth/token`,
+      docs: `${ORIGIN}/auth.md`,
+      public_read_scope: "knowledge:read",
+      note: "POST /oauth/register then POST /oauth/token for the non-secret bearer public-read. Sandbox needs no token.",
+    },
     pages: sliced.items,
     pagination: sliced.pagination,
   });

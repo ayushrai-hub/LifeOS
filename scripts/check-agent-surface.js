@@ -82,6 +82,8 @@ async function main() {
   check("homepage markdown negotiation", () => {
     assert.equal(decide({ pathname: "/", accept: "text/markdown" }).action, "markdown");
     assert.equal(decide({ pathname: "/", accept: "text/html", userAgent: "ClaudeBot/1.0" }).action, "markdown");
+    assert.equal(decide({ pathname: "/", accept: "*/*", userAgent: "Claude-User" }).action, "markdown");
+    assert.equal(decide({ pathname: "/", accept: "*/*", userAgent: "Perplexity-User" }).action, "markdown");
     assert.equal(decide({ pathname: "/", mode: "agent", accept: "text/html" }).action, "agent-view");
     assert.equal(decide({ pathname: "/", mode: "agent", accept: "*/*" }).action, "agent-view");
     assert.equal(decide({ pathname: "/", mode: "agent", accept: "" }).action, "agent-view");
@@ -376,7 +378,11 @@ async function main() {
   check("sandbox", () => {
     assert.equal(box.statusCode, 200);
     assert.equal(box.headers["x-sandbox"], "true");
-    assert.equal(JSON.parse(box.body).sandbox, true);
+    const payload = JSON.parse(box.body);
+    assert.equal(payload.sandbox, true);
+    assert.equal(payload.pricing.free_tier, true);
+    assert.equal(payload.auth.self_serve, true);
+    assert.match(payload.auth.register, /\/oauth\/register$/);
   });
 
   const missing = await invoke(notFound, {

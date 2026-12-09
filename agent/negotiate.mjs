@@ -31,7 +31,7 @@ export function deprecationHeaders(pathname) {
 }
 
 export const BOT_UA =
-  /GPTBot|ClaudeBot|ChatGPT-User|PerplexityBot|Google-Extended|Applebot-Extended|ora-agent|DeepSeekBot/i;
+  /GPTBot|ClaudeBot|Claude-User|ChatGPT-User|PerplexityBot|Perplexity-User|Google-Extended|Applebot-Extended|ora-agent|DeepSeekBot/i;
 
 function bare(pathname) {
   if (!pathname || pathname === "/") return "/";
