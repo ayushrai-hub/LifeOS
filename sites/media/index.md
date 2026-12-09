@@ -1,7 +1,16 @@
 # Media
 
-Media knowledge index.
+ Images, certificates, slides, videos, and diagrams with metadata.
 
-HTML page: https://life.ayushrai.site/sites/media/
+ Media items are knowledge entities. They carry captions, dates, licenses, and relationships to projects, talks, and people. The [gallery](/sites/gallery/) is the photographic doorway; this page is the broader media index.
 
-This markdown twin is for agents. The HTML page is the reading view.
+ - [Gallery](/sites/gallery/)
+
+ - [Speaking and slides](/sites/speaking/)
+
+ - [Certificates](/sites/certifications/)
+
+ [Home](/)
+
+HTML page: https://life.ayushrai.site/sites/media
+Markdown twin: https://life.ayushrai.site/sites/media/index.md

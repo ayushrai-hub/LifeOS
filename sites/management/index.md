@@ -1,7 +1,13 @@
 # Management
 
-Operating cadence, process, and delivery.
+ Operating cadence, process, and delivery.
 
-HTML page: https://life.ayushrai.site/sites/management/
+ Management is the craft of making delivery predictable without lying about status. Evidence lives in cadence notes, postmortems, and projects that finished.
 
-This markdown twin is for agents. The HTML page is the reading view.
+- [Project management portfolio](/sites/portfolios/project-management/)
+- [Leadership](/sites/leadership/)
+
+ [Home](/)
+
+HTML page: https://life.ayushrai.site/sites/management
+Markdown twin: https://life.ayushrai.site/sites/management/index.md

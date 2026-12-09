@@ -1,7 +1,16 @@
 # Business
 
-How products create value and how businesses work.
+ How products create value and how businesses work.
 
-HTML page: https://life.ayushrai.site/sites/business/
+ Business problems show up in scoring functions, compliance constraints, and product scope. I learn business by shipping under those constraints and writing down the tradeoffs.
 
-This markdown twin is for agents. The HTML page is the reading view.
+ - [Business portfolio](/sites/portfolios/business/)
+
+ - [Business domain](/sites/domains/business/)
+
+ - [Products](/sites/products/)
+
+ [Home](/)
+
+HTML page: https://life.ayushrai.site/sites/business
+Markdown twin: https://life.ayushrai.site/sites/business/index.md

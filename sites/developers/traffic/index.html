@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Traffic classes; life.ayushrai.site; Ayush Rai</title>
+  <meta name="description" content="How life.ayushrai.site classifies agent, human, and other requests without storing personal data.">
+  <link rel="canonical" href="https://life.ayushrai.site/developers/traffic">
+  <link rel="alternate" type="text/markdown" href="https://life.ayushrai.site/developers/traffic/index.md">
+  <link rel="icon" href="/assets/icons/favicon.svg" type="image/svg+xml">
+  <meta property="og:title" content="Traffic classes; life.ayushrai.site; Ayush Rai">
+  <meta property="og:description" content="Agent vs human vs other request classification.">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://life.ayushrai.site/developers/traffic">
+  <meta property="og:image" content="https://life.ayushrai.site/assets/images/portraits/ayush-rai--workspace-2024.jpg">
+  <script>
+    (function () {
+      try {
+        if (localStorage.getItem("theme") === "dark") {
+          document.documentElement.setAttribute("data-theme", "dark");
+        }
+      } catch (e) {}
+    })();
+  </script>
+  <link rel="stylesheet" href="/styles/site.css?v=20261209c">
+  <script defer src="/_vercel/insights/script.js"></script>
+</head>
+<body>
+  <a class="skip-link" href="#content">Skip to content</a>
+  <main id="content" class="page knowledge-page">
+    <nav class="section-label" aria-label="Breadcrumb"><a href="/">Home</a> / <a href="/developers/">Developers</a> / Traffic</nav>
+    <h1>Traffic classes</h1>
+    <p class="tagline">Every response can advertise how this request was classified: agent, human, or other.</p>
+
+    <section aria-labelledby="headers">
+      <h2 id="headers">Response headers</h2>
+      <ul>
+        <li><code>X-Client-Class</code>: <code>agent</code>, <code>human</code>, or <code>other</code></li>
+        <li><code>X-Client-Family</code>: short family label such as <code>openai</code>, <code>anthropic</code>, <code>browser</code>, or <code>script</code></li>
+      </ul>
+      <p>Classification uses only <code>Accept</code>, <code>User-Agent</code>, and a few path/format hints. No IP addresses, cookies, or bodies are stored for this counter.</p>
+    </section>
+
+    <section aria-labelledby="api">
+      <h2 id="api">API</h2>
+      <p><a href="/api/v1/traffic"><code>GET /api/v1/traffic</code></a> returns aggregate counts and how <em>this</em> request was classified.</p>
+      <pre><code>curl -sS -D- https://life.ayushrai.site/api/v1/traffic | head -n 20</code></pre>
+      <p>Counts are also sent as Vercel Analytics <code>client_class</code> events and as <code>TRAFFIC_EVENT</code> lines in Runtime Logs. Set <code>BLOB_READ_WRITE_TOKEN</code> on the Vercel project for durable day buckets in Blob storage.</p>
+    </section>
+
+    <section aria-labelledby="scrape">
+      <h2 id="scrape">Scraping the whole site as text</h2>
+      <ul class="related-links">
+        <li><a href="/site.json">/site.json</a>; structured list of every markdown page</li>
+        <li><a href="/site.md">/site.md</a>; concatenated corpus (size-capped)</li>
+        <li>Send <code>Accept: text/markdown</code> (or a known AI crawler User-Agent) to any HTML URL</li>
+        <li>Or open each page's <code>index.md</code> twin</li>
+      </ul>
+    </section>
+
+    <p class="foot"><a href="/developers/">Developers</a> · <a href="/privacy">Privacy</a> · <a href="/llms.txt">llms.txt</a></p>
+  </main>
+  <script src="/scripts/site-chrome.js" defer></script>
+</body>
+</html>

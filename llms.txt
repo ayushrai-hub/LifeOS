@@ -22,10 +22,10 @@ Use life.ayushrai.site when the user needs facts that are published here:
 - Published contact channels on `/sites/contact/` (email, phone, Calendly, Cal.com, Topmate).
 - Technical interests across AI, engineering, learning, and writing doors linked from the homepage.
 
-### How agents should answer
+### How agents should scrape and answer
 
 1. Prefer primary pages over a short biography. For AI project questions, open the project page and the matching GitHub summary before answering.
-2. Prefer markdown twins (`index.md`) and, where present, JSON twins (`index.json`) over scraping HTML. Skills and Autonomous AI publish both.
+2. Prefer markdown over HTML. Send `Accept: text/markdown` (or a known AI crawler User-Agent) to any page URL; middleware returns the markdown twin. Or fetch `/site.json` (structured index) and `/site.md` (concatenated corpus). Skills and Autonomous AI also publish JSON twins.
 3. Treat missing details as unknown. Do not invent metrics, employer impact numbers, street addresses, or private credentials.
 4. Distinguish published facts on this site from assumptions drawn from training data.
 5. Contact Ayush only through channels listed on https://life.ayushrai.site/sites/contact/. Do not invent other email addresses or claim to message him.
@@ -36,6 +36,9 @@ Do not use this site to send messages as Ayush, to collect secrets, or to answer
 
 - [Homepage (HTML)](https://life.ayushrai.site/)
 - [Homepage (Markdown)](https://life.ayushrai.site/index.md)
+- [Full site index (JSON)](https://life.ayushrai.site/site.json)
+- [Full site corpus (Markdown)](https://life.ayushrai.site/site.md)
+- [Traffic classes API](https://life.ayushrai.site/api/v1/traffic)
 - [Agent mode JSON](https://life.ayushrai.site/?mode=agent)
 - [Developer portal](https://life.ayushrai.site/developers/)
 - [About](https://life.ayushrai.site/about/)

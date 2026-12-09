@@ -31,7 +31,61 @@ export function deprecationHeaders(pathname) {
 }
 
 export const BOT_UA =
-  /GPTBot|ClaudeBot|Claude-User|ChatGPT-User|PerplexityBot|Perplexity-User|Google-Extended|Applebot-Extended|ora-agent|DeepSeekBot/i;
+  /GPTBot|OAI-SearchBot|ClaudeBot|Claude-User|ChatGPT-User|PerplexityBot|Perplexity-User|Google-Extended|Applebot-Extended|ora-agent|DeepSeekBot|Bytespider|CCBot|meta-externalagent|YouBot|Diffbot/i;
+
+/** Public URL roots that rewrite to files under /sites/ */
+const SITES_ROOTS = new Set([
+  "about",
+  "developers",
+  "privacy",
+  "guides",
+  "reference",
+  "sandbox",
+  "docs",
+  "feeds",
+  "mcp",
+  "sdk",
+  "cli",
+  "resume",
+  "auth",
+  "pricing",
+  "skills",
+]);
+
+const SKIP_MARKDOWN =
+  /^\/(api|ask|oauth|a2a|v1|v2|_vercel|assets|styles|scripts|data|config|templates|packages|knowledge|discovery)(\/|$)/i;
+
+/**
+ * Map a public HTML path to its markdown twin path for Edge rewrite.
+ * Returns null when this path should stay HTML or is not a content page.
+ */
+export function markdownDestination(pathname) {
+  let path = bare(pathname);
+  if (!path || path === "/" || path === "/index.html") return "/sites/www/index.md";
+  if (/\.(md|txt|json|xml|css|js|svg|png|jpe?g|webp|gif|ico|woff2?|pdf)$/i.test(path)) return null;
+  if (SKIP_MARKDOWN.test(path)) return null;
+  if (path === "/agent" || path.startsWith("/agent/")) return null;
+
+  if (path.startsWith("/sites/")) {
+    return `${path}/index.md`;
+  }
+
+  const first = path.split("/").filter(Boolean)[0] || "";
+  if (SITES_ROOTS.has(first.toLowerCase())) {
+    return `/sites${path}/index.md`;
+  }
+
+  return null;
+}
+
+/** True when the request should receive markdown instead of HTML. */
+export function wantsMarkdown({ accept = "", userAgent = "", format = "" } = {}) {
+  const fmt = String(format || "").toLowerCase();
+  if (fmt === "md" || fmt === "markdown") return true;
+  if (prefersMarkdown(accept)) return true;
+  if (BOT_UA.test(String(userAgent))) return true;
+  return false;
+}
 
 function bare(pathname) {
   if (!pathname || pathname === "/") return "/";
@@ -91,12 +145,22 @@ export function prefersJson(acceptHeader) {
 export function decide({ pathname, accept = "", userAgent = "", mode = "", format = "" }) {
   const path = bare(pathname);
   const home = path === "/" || path === "/index.html";
-  if (!home) return { action: "ignore" };
-  if (mode === "agent") {
+
+  if (home && mode === "agent") {
     return { action: format === "json" || prefersJson(accept) ? "json" : "agent-view" };
   }
-  if (prefersMarkdown(accept)) return { action: "markdown" };
-  if (BOT_UA.test(String(userAgent))) return { action: "markdown" };
-  // Serve homepage HTML at / via rewrite so the public URL stays canonical.
-  return { action: "home" };
+
+  if (wantsMarkdown({ accept, userAgent, format })) {
+    const destination = markdownDestination(path);
+    if (destination) {
+      return { action: "markdown", destination };
+    }
+  }
+
+  if (home) {
+    // Serve homepage HTML at / via rewrite so the public URL stays canonical.
+    return { action: "home" };
+  }
+
+  return { action: "ignore" };
 }

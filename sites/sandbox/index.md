@@ -1,5 +1,10 @@
 # Sandbox
 
-`GET https://life.ayushrai.site/api/v1/sandbox` returns public facts and the header `X-Sandbox: true`. It does not write data. No token is required.
+ Call [`GET /api/v1/sandbox`](/api/v1/sandbox) to exercise the API without a token. The JSON body is the public profile and page list. The response header `X-Sandbox: true` marks the call. There is no separate private dataset, and the handler does not write, delete, or send messages.
 
-See also the [developer portal](https://life.ayushrai.site/developers/).
+ Use the sandbox when you want a safe first request. Use [auth.md](/auth.md) only if you are practicing the 401 discovery flow against `/api/v1`. Both return public facts.
+
+ [Developers](/developers/) · [Home](/sites/www/)
+
+HTML page: https://life.ayushrai.site/sites/sandbox
+Markdown twin: https://life.ayushrai.site/sites/sandbox/index.md

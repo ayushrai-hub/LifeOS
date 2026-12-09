@@ -1,7 +1,14 @@
 # Leadership
 
-Teams, mentoring, and standards shown in practice.
+ Teams, mentoring, and standards shown in practice.
 
-HTML page: https://life.ayushrai.site/sites/leadership/
+ Leadership appears through execution and shared standards, not slogans. Mentoring, review habits, and hard decisions belong here when they can be evidenced.
 
-This markdown twin is for agents. The HTML page is the reading view.
+- [Leadership portfolio](/sites/leadership/portfolio/)
+- [Leadership craft portfolio](/sites/portfolios/leadership/)
+- [Leadership domain](/sites/domains/leadership/)
+
+ [Home](/)
+
+HTML page: https://life.ayushrai.site/sites/leadership
+Markdown twin: https://life.ayushrai.site/sites/leadership/index.md

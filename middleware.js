@@ -1,9 +1,12 @@
-import { next, rewrite } from "@vercel/functions";
+import { next, rewrite, waitUntil } from "@vercel/functions";
+import { classifyClient } from "./agent/client-class.mjs";
 import { aliasRedirect, decide, deprecationHeaders, prefersMarkdown } from "./agent/negotiate.mjs";
 
 const LINK = [
   '</sitemap.xml>; rel="sitemap"',
   '</index.md>; rel="alternate"; type="text/markdown"',
+  '</site.md>; rel="alternate"; type="text/markdown"',
+  '</site.json>; rel="describedby"; type="application/json"',
   '</llms.txt>; rel="describedby"',
   '</.well-known/api-catalog>; rel="api-catalog"',
   '</openapi.json>; rel="service-desc"; type="application/openapi+json"',
@@ -11,7 +14,7 @@ const LINK = [
 ].join(", ");
 
 const ORIGIN = "https://life.ayushrai.site";
-const STATIC_FILE = /\.(md|txt|json|xml|css|js|svg|png|jpe?g|webp|gif|ico|woff2?)$/i;
+const STATIC_FILE = /\.(md|txt|json|xml|css|js|svg|png|jpe?g|webp|gif|ico|woff2?|pdf)$/i;
 const KNOWN_SEGMENTS = new Set([
   "sites",
   "about",
@@ -46,6 +49,8 @@ const KNOWN_SEGMENTS = new Set([
   "auth",
   "pricing",
   "skills",
+  "site.md",
+  "site.json",
   ".well-known",
 ]);
 
@@ -54,11 +59,42 @@ export const config = {
   matcher: ["/((?!assets/|styles/|scripts/|_vercel/|llms\\.txt$|robots\\.txt$|sitemap\\.xml$).*)"],
 };
 
-function varyLink(extraLink) {
+function clientHeaders(classified, extraLink) {
   return {
     vary: "Accept, User-Agent",
     link: extraLink || LINK,
+    "x-client-class": classified.class,
+    "x-client-family": classified.family,
   };
+}
+
+function shouldCount(pathname) {
+  if (!pathname || pathname === "/api/traffic" || pathname.startsWith("/api/v1/traffic")) return false;
+  if (STATIC_FILE.test(pathname) && !/\.(md|txt|json)$/i.test(pathname)) return false;
+  if (pathname.startsWith("/_vercel")) return false;
+  return true;
+}
+
+function recordTraffic(request, classified) {
+  if (!shouldCount(new URL(request.url).pathname)) return;
+  const path = new URL(request.url).pathname;
+  const url = new URL("/api/traffic", request.url);
+  waitUntil(
+    fetch(url, {
+      method: "POST",
+      headers: {
+        "content-type": "application/json",
+        "user-agent": "life-ayushrai-traffic/1",
+        "x-traffic-path": path,
+      },
+      body: JSON.stringify({
+        class: classified.class,
+        family: classified.family,
+        reasons: classified.reasons,
+        path,
+      }),
+    }).catch(() => {})
+  );
 }
 
 function handle(request) {
@@ -66,9 +102,27 @@ function handle(request) {
   if (canonical) return Response.redirect(canonical, 308);
 
   const url = new URL(request.url);
+  const accept = request.headers.get("accept") || "";
+  const userAgent = request.headers.get("user-agent") || "";
+  const classified = classifyClient({
+    accept,
+    userAgent,
+    mode: url.searchParams.get("mode") || "",
+    format: url.searchParams.get("format") || "",
+    path: url.pathname,
+  });
 
   const deprecated = deprecationHeaders(url.pathname);
-  if (deprecated) return next({ headers: deprecated });
+  if (deprecated) {
+    recordTraffic(request, classified);
+    return next({
+      headers: {
+        ...deprecated,
+        "x-client-class": classified.class,
+        "x-client-family": classified.family,
+      },
+    });
+  }
 
   const barePath = url.pathname.replace(/\/+$/, "") || "/";
   if (barePath === "/sites/www" || barePath === "/sites/www/index.html") {
@@ -83,33 +137,38 @@ function handle(request) {
     return rewrite(dest);
   }
 
-  const action = decide({
+  const decision = decide({
     pathname: url.pathname,
-    accept: request.headers.get("accept") || "",
-    userAgent: request.headers.get("user-agent") || "",
+    accept,
+    userAgent,
     mode: url.searchParams.get("mode") || "",
     format: url.searchParams.get("format") || "",
-  }).action;
+  });
+  const action = decision.action;
 
   if (action === "agent-view") {
+    recordTraffic(request, classified);
     return rewrite(new URL("/agent/mode", request.url), {
-      headers: varyLink(`${LINK}, </agent/mode.json>; rel="alternate"; type="application/json"`),
+      headers: clientHeaders(classified, `${LINK}, </agent/mode.json>; rel="alternate"; type="application/json"`),
     });
   }
 
   if (action === "json") {
-    return rewrite(new URL("/agent/mode.json", request.url), { headers: varyLink() });
+    recordTraffic(request, classified);
+    return rewrite(new URL("/agent/mode.json", request.url), { headers: clientHeaders(classified) });
   }
 
   if (action === "markdown") {
-    return rewrite(new URL("/sites/www/index.md", request.url), { headers: varyLink() });
+    recordTraffic(request, classified);
+    const dest = decision.destination || "/sites/www/index.md";
+    return rewrite(new URL(dest, request.url), { headers: clientHeaders(classified) });
   }
 
   if (action === "home") {
-    return rewrite(new URL("/sites/www", request.url), { headers: varyLink() });
+    recordTraffic(request, classified);
+    return rewrite(new URL("/sites/www", request.url), { headers: clientHeaders(classified) });
   }
 
-  const accept = request.headers.get("accept") || "";
   // /mcp is the HTML index. Accept: application/json (without text/html) or ?format=json → plugin map.
   if (barePath === "/mcp") {
     const header = accept.toLowerCase();
@@ -117,8 +176,9 @@ function handle(request) {
       url.searchParams.get("format") === "json" ||
       (/application\/(json|mcp\+json)/.test(header) && !/text\/html/.test(header));
     if (wantsJson) {
+      recordTraffic(request, classified);
       return rewrite(new URL("/mcp.json", request.url), {
-        headers: varyLink('</mcp.json>; rel="alternate"; type="application/json"'),
+        headers: clientHeaders(classified, '</mcp.json>; rel="alternate"; type="application/json"'),
       });
     }
   }
@@ -126,21 +186,28 @@ function handle(request) {
   const segment = url.pathname.split("/").filter(Boolean)[0] || "";
   const known = KNOWN_SEGMENTS.has(segment.toLowerCase()) || STATIC_FILE.test(url.pathname);
   if (!known && prefersMarkdown(accept)) {
+    recordTraffic(request, classified);
     const missing = url.pathname.endsWith("/") || url.pathname === "/" ? url.pathname : `${url.pathname}/`;
     return new Response(
-      `# Not found\n\nThe page \`${missing}\` could not be found on this site.\n\nTry the [homepage](${ORIGIN}/), the [agent index](${ORIGIN}/llms.txt), or the [sitemap](${ORIGIN}/sitemap.xml).\n`,
+      `# Not found\n\nThe page \`${missing}\` could not be found on this site.\n\nTry the [homepage](${ORIGIN}/), the [agent index](${ORIGIN}/llms.txt), the [site corpus](${ORIGIN}/site.md), or the [sitemap](${ORIGIN}/sitemap.xml).\n`,
       {
         status: 404,
         headers: {
           "content-type": "text/markdown; charset=utf-8",
-          vary: "Accept",
-          link: LINK,
+          ...clientHeaders(classified),
         },
       }
     );
   }
 
-  return next();
+  recordTraffic(request, classified);
+  return next({
+    headers: {
+      "x-client-class": classified.class,
+      "x-client-family": classified.family,
+      vary: "Accept, User-Agent",
+    },
+  });
 }
 
 export default function middleware(request) {

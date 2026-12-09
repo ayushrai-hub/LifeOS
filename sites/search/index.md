@@ -1,15 +1,47 @@
 # Search
 
-Deterministic keyword search across life.ayushrai.site.
 
-- HTML UI: https://life.ayushrai.site/sites/search
-- Index JSON: https://life.ayushrai.site/sites/search/index.json
+ Find a page, project, skill, or docs topic on this site.
 
-The index is generated at build time from public pages, project case studies, skills, and developer docs. No LLM is used. Missing keywords return no results plus related suggestions.
 
-Examples:
+ This search is deterministic: exact and partial keyword matches against a build-time index. It does not call an LLM and it does not invent pages. Press / from any page for the same search.
 
-- [Where is the story page?](https://life.ayushrai.site/sites/search?q=Where%20is%20the%20story%20page) → `/about/story`
-- [LangGraph](https://life.ayushrai.site/sites/search?q=LangGraph) → Adaptive RAG
-- [GTM](https://life.ayushrai.site/sites/search?q=GTM) → GTM-Strato / Massify / work
-- [What is MCP?](https://life.ayushrai.site/sites/search?q=What%20is%20MCP) → Developers / MCP
+
+
+ 
+ Search this site 
+ 
+ 
+ Search 
+ 
+ 
+
+ 
+
+ 
+
+## Try
+
+
+
+
+ - [Where is the story page?](/sites/search?q=Where%20is%20the%20story%20page)
+
+ - [LangGraph](/sites/search?q=LangGraph)
+
+ - [reinforcement learning](/sites/search?q=reinforcement%20learning)
+
+ - [GTM](/sites/search?q=GTM)
+
+ - [What is MCP?](/sites/search?q=What%20is%20MCP)
+
+ - [contact](/sites/search?q=contact)
+
+
+
+ 
+
+ [Home](/) · [About](/about) · [Story](/about/story) · [Projects & Learning](/sites/projects-and-learning)
+
+HTML page: https://life.ayushrai.site/sites/search
+Markdown twin: https://life.ayushrai.site/sites/search/index.md

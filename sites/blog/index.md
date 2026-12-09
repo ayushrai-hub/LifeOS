@@ -1,7 +1,13 @@
 # Blog
 
-Dated posts.
+ Dated posts.
 
-HTML page: https://life.ayushrai.site/sites/blog/
+ The blog is for dated thinking. Evergreen notes live under writing and notes. Posts should still answer what happened, why it mattered, and what changed next.
 
-This markdown twin is for agents. The HTML page is the reading view.
+- [Writing](/sites/writing/)
+- [Notes](/sites/notes/)
+
+ [Home](/)
+
+HTML page: https://life.ayushrai.site/sites/blog
+Markdown twin: https://life.ayushrai.site/sites/blog/index.md

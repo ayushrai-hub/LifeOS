@@ -77,7 +77,8 @@ function invoke(handler, { method = "GET", url = "/", headers = {}, body = "", q
 }
 
 async function main() {
-  const { decide, prefersMarkdown } = await import("../agent/negotiate.mjs");
+  const { decide, prefersMarkdown, markdownDestination } = await import("../agent/negotiate.mjs");
+  const { classifyClient } = await import("../agent/client-class.mjs");
 
   check("homepage markdown negotiation", () => {
     assert.equal(decide({ pathname: "/", accept: "text/markdown" }).action, "markdown");
@@ -92,10 +93,29 @@ async function main() {
     assert.equal(decide({ pathname: "/", mode: "agent", accept: "text/html", format: "json" }).action, "json");
     assert.equal(decide({ pathname: "/", mode: "agent", accept: "text/html,application/json;q=0.9" }).action, "agent-view");
     assert.equal(decide({ pathname: "/", accept: "text/html", userAgent: "Mozilla/5.0" }).action, "home");
-    // /sites/www is redirected in middleware; negotiate treats it as non-home.
+    // /sites/www is redirected in middleware; negotiate treats it as non-home for HTML.
     assert.equal(decide({ pathname: "/sites/www/", accept: "text/html" }).action, "ignore");
     assert.equal(decide({ pathname: "/", accept: "text/html,application/xhtml+xml,*/*;q=0.8" }).action, "home");
     assert.equal(decide({ pathname: "/", accept: "text/markdown;q=0.1, text/html" }).action, "home");
+  });
+
+  check("site-wide markdown negotiation", () => {
+    const story = decide({ pathname: "/about/story", accept: "text/markdown" });
+    assert.equal(story.action, "markdown");
+    assert.equal(story.destination, "/sites/about/story/index.md");
+    const bot = decide({ pathname: "/sites/contact", accept: "text/html", userAgent: "ClaudeBot/1.0" });
+    assert.equal(bot.action, "markdown");
+    assert.equal(bot.destination, "/sites/contact/index.md");
+    assert.equal(decide({ pathname: "/about/story", accept: "text/html", userAgent: "Mozilla/5.0" }).action, "ignore");
+    assert.equal(markdownDestination("/developers"), "/sites/developers/index.md");
+    assert.equal(markdownDestination("/api/v1/sandbox"), null);
+  });
+
+  check("client classification", () => {
+    assert.equal(classifyClient({ userAgent: "ClaudeBot/1.0" }).class, "agent");
+    assert.equal(classifyClient({ accept: "text/markdown" }).class, "agent");
+    assert.equal(classifyClient({ userAgent: "Mozilla/5.0 (Macintosh; Intel Mac OS X) Chrome/120.0.0.0" }).class, "human");
+    assert.equal(classifyClient({ userAgent: "curl/8.0" }).class, "other");
   });
 
   check("Accept media-type parsing", () => {
@@ -107,13 +127,24 @@ async function main() {
     assert.equal(prefersMarkdown(""), false);
   });
 
+  check("site corpus exists", () => {
+    assert.match(read("discovery/site.md"), /^# life\.ayushrai\.site full site corpus/m);
+    const site = JSON.parse(read("discovery/site.json"));
+    assert.ok(site.page_count >= 50);
+    assert.ok(Array.isArray(site.pages));
+    assert.match(read("llms.txt"), /site\.json/);
+    assert.match(read("llms.txt"), /site\.md/);
+    assert.ok(fs.existsSync(path.join(ROOT, "sites/developers/traffic/index.html")));
+    assert.ok(fs.existsSync(path.join(ROOT, "api/traffic.js")));
+  });
+
   check("llms.txt is a real index", () => {
     const text = read("llms.txt");
     assert.ok(text.startsWith("# "));
     assert.ok(text.length >= 100 && text.length < 30000);
     assert.match(text, /\[.+\]\(https?:\/\/.+\)/);
     assert.match(text, /When to use this site/i);
-    assert.match(text, /How agents should answer/i);
+    assert.match(text, /How agents should scrape and answer/i);
     assert.match(text, /sitemap\.xml/);
     assert.match(text, /\/docs\/llms\.txt/);
     assert.match(text, /\/api\/llms\.txt/);

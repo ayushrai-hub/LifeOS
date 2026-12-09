@@ -1,7 +1,18 @@
 # Products
 
-Products migrated from ayushrai.site
+[Migrated content index](/sites/migrated/)
 
-HTML page: https://life.ayushrai.site/sites/migrated/products/
+ Source: https://www.ayushrai.site/ (crawled 2026-07-23). Marketing fluff and empty aggregate metrics removed. Claims retained only as published there.
 
-This markdown twin is for agents. The HTML page is the reading view.
+# Products and platforms
+
+ - [Shiksha-Mitra](/sites/migrated/products/shiksha-mitra.html)
+
+ - [RevenueRoles](/sites/migrated/products/revenueroles.html)
+
+ - [The Open Framework](/sites/migrated/products/the-open-framework.html)
+
+ - [AyushMushrooms](/sites/migrated/products/ayush-mushrooms.html)
+
+HTML page: https://life.ayushrai.site/sites/migrated/products
+Markdown twin: https://life.ayushrai.site/sites/migrated/products/index.md

@@ -1,7 +1,16 @@
 # Systems
 
-Notes on how systems are designed, operated, and fail.
+ Notes on how systems are designed, operated, and fail.
 
-HTML page: https://life.ayushrai.site/sites/systems/
+ Systems thinking shows up when a small design choice cascades. These pages collect architecture notes, failure writeups, and the projects that forced clearer boundaries.
 
-This markdown twin is for agents. The HTML page is the reading view.
+ - [Systems design portfolio](/sites/portfolios/systems-design/)
+
+ - [System design domain](/sites/domains/system-design/)
+
+ - [Distributed systems](/sites/domains/distributed-systems/)
+
+ [Home](/)
+
+HTML page: https://life.ayushrai.site/sites/systems
+Markdown twin: https://life.ayushrai.site/sites/systems/index.md

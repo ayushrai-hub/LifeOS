@@ -33,6 +33,7 @@
       <h2 id="analytics">Request analytics</h2>
       <p>Pages load Vercel Web Analytics from <code>/_vercel/insights/script.js</code> with <code>defer</code>, so it does not block first paint. It is first-party on this host. It is used for aggregated page views and performance, not for advertising profiles. This site does not set advertising cookies and does not sell visitor data.</p>
       <p>Hosting infrastructure may retain standard server logs (time, path, status, coarse user-agent, approximate network region) for security and reliability. Those logs are not used to build marketing audiences.</p>
+      <p>Edge middleware also classifies each request as <code>agent</code>, <code>human</code>, or <code>other</code> from <code>Accept</code> and <code>User-Agent</code> only, and advertises that on <code>X-Client-Class</code> / <code>X-Client-Family</code>. Aggregate counts are available at <a href="/api/v1/traffic"><code>/api/v1/traffic</code></a> and explained on <a href="/developers/traffic">Developers / Traffic</a>. Those counters do not store IP addresses, cookies, or request bodies.</p>
     </section>
 
     <section aria-labelledby="offsite">

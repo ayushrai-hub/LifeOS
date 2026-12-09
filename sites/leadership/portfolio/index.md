@@ -1,5 +1,4 @@
 # Redirect
 
-HTML page: https://life.ayushrai.site/sites/leadership/portfolio/
-
-This markdown twin is for agents. The HTML page is the reading view.
+HTML page: https://life.ayushrai.site/sites/leadership/portfolio
+Markdown twin: https://life.ayushrai.site/sites/leadership/portfolio/index.md

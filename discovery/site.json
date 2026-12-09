@@ -1,0 +1,1659 @@
+{
+  "generated_at": "2026-12-09",
+  "origin": "https://life.ayushrai.site",
+  "version": 1,
+  "page_count": 235,
+  "how_to_scrape": [
+    "Prefer Accept: text/markdown on any HTML URL; middleware returns the markdown twin.",
+    "Or fetch each markdown_url listed here.",
+    "Or fetch /site.md for a concatenated corpus (capped).",
+    "Or crawl /sitemap.xml and append /index.md for directory pages."
+  ],
+  "pages": [
+    {
+      "title": "About",
+      "html_url": "https://life.ayushrai.site/about",
+      "markdown_url": "https://life.ayushrai.site/about/index.md",
+      "chars": 2584,
+      "path": "sites/about/index.md"
+    },
+    {
+      "title": "Story",
+      "html_url": "https://life.ayushrai.site/about/story",
+      "markdown_url": "https://life.ayushrai.site/about/story/index.md",
+      "chars": 1993,
+      "path": "sites/about/story/index.md"
+    },
+    {
+      "title": "Artificial Intelligence",
+      "html_url": "https://life.ayushrai.site/sites/ai",
+      "markdown_url": "https://life.ayushrai.site/sites/ai/index.md",
+      "chars": 1655,
+      "path": "sites/ai/index.md"
+    },
+    {
+      "title": "Redirect",
+      "html_url": "https://life.ayushrai.site/sites/ai/portfolio",
+      "markdown_url": "https://life.ayushrai.site/sites/ai/portfolio/index.md",
+      "chars": 139,
+      "path": "sites/ai/portfolio/index.md"
+    },
+    {
+      "title": "Auth",
+      "html_url": "https://life.ayushrai.site/auth",
+      "markdown_url": "https://life.ayushrai.site/auth/index.md",
+      "chars": 1715,
+      "path": "sites/auth/index.md"
+    },
+    {
+      "title": "Autonomous AI",
+      "html_url": "https://life.ayushrai.site/sites/autonomous-ai",
+      "markdown_url": "https://life.ayushrai.site/sites/autonomous-ai/index.md",
+      "chars": 3186,
+      "path": "sites/autonomous-ai/index.md"
+    },
+    {
+      "title": "Blog",
+      "html_url": "https://life.ayushrai.site/sites/blog",
+      "markdown_url": "https://life.ayushrai.site/sites/blog/index.md",
+      "chars": 362,
+      "path": "sites/blog/index.md"
+    },
+    {
+      "title": "Books and ideas",
+      "html_url": "https://life.ayushrai.site/sites/books",
+      "markdown_url": "https://life.ayushrai.site/sites/books/index.md",
+      "chars": 726,
+      "path": "sites/books/index.md"
+    },
+    {
+      "title": "Business",
+      "html_url": "https://life.ayushrai.site/sites/business",
+      "markdown_url": "https://life.ayushrai.site/sites/business/index.md",
+      "chars": 509,
+      "path": "sites/business/index.md"
+    },
+    {
+      "title": "Career",
+      "html_url": "https://life.ayushrai.site/sites/career",
+      "markdown_url": "https://life.ayushrai.site/sites/career/index.md",
+      "chars": 1347,
+      "path": "sites/career/index.md"
+    },
+    {
+      "title": "Resume",
+      "html_url": "https://life.ayushrai.site/sites/career/resume",
+      "markdown_url": "https://life.ayushrai.site/sites/career/resume.md",
+      "chars": 133,
+      "path": "sites/career/resume.md"
+    },
+    {
+      "title": "AI Resume",
+      "html_url": "https://life.ayushrai.site/sites/career/resumes/ai",
+      "markdown_url": "https://life.ayushrai.site/sites/career/resumes/ai.md",
+      "chars": 2477,
+      "path": "sites/career/resumes/ai.md"
+    },
+    {
+      "title": "Resumes",
+      "html_url": "https://life.ayushrai.site/sites/career/resumes",
+      "markdown_url": "https://life.ayushrai.site/sites/career/resumes/index.md",
+      "chars": 779,
+      "path": "sites/career/resumes/index.md"
+    },
+    {
+      "title": "Product Resume",
+      "html_url": "https://life.ayushrai.site/sites/career/resumes/product",
+      "markdown_url": "https://life.ayushrai.site/sites/career/resumes/product.md",
+      "chars": 1104,
+      "path": "sites/career/resumes/product.md"
+    },
+    {
+      "title": "Research Resume",
+      "html_url": "https://life.ayushrai.site/sites/career/resumes/research",
+      "markdown_url": "https://life.ayushrai.site/sites/career/resumes/research.md",
+      "chars": 1138,
+      "path": "sites/career/resumes/research.md"
+    },
+    {
+      "title": "Resume",
+      "html_url": "https://life.ayushrai.site/sites/career/resumes/resume",
+      "markdown_url": "https://life.ayushrai.site/sites/career/resumes/resume.md",
+      "chars": 1149,
+      "path": "sites/career/resumes/resume.md"
+    },
+    {
+      "title": "Security Resume",
+      "html_url": "https://life.ayushrai.site/sites/career/resumes/security",
+      "markdown_url": "https://life.ayushrai.site/sites/career/resumes/security.md",
+      "chars": 1106,
+      "path": "sites/career/resumes/security.md"
+    },
+    {
+      "title": "Software Engineering Resume",
+      "html_url": "https://life.ayushrai.site/sites/career/resumes/software-engineering",
+      "markdown_url": "https://life.ayushrai.site/sites/career/resumes/software-engineering.md",
+      "chars": 1157,
+      "path": "sites/career/resumes/software-engineering.md"
+    },
+    {
+      "title": "Timeline",
+      "html_url": "https://life.ayushrai.site/sites/career/timeline",
+      "markdown_url": "https://life.ayushrai.site/sites/career/timeline.md",
+      "chars": 139,
+      "path": "sites/career/timeline.md"
+    },
+    {
+      "title": "Certifications",
+      "html_url": "https://life.ayushrai.site/sites/certifications",
+      "markdown_url": "https://life.ayushrai.site/sites/certifications/index.md",
+      "chars": 992,
+      "path": "sites/certifications/index.md"
+    },
+    {
+      "title": "life.ayushrai.site CLI",
+      "html_url": "https://life.ayushrai.site/cli",
+      "markdown_url": "https://life.ayushrai.site/cli/index.md",
+      "chars": 634,
+      "path": "sites/cli/index.md"
+    },
+    {
+      "title": "Communities",
+      "html_url": "https://life.ayushrai.site/sites/communities",
+      "markdown_url": "https://life.ayushrai.site/sites/communities/index.md",
+      "chars": 514,
+      "path": "sites/communities/index.md"
+    },
+    {
+      "title": "Devcon 8",
+      "html_url": "https://life.ayushrai.site/sites/conferences/devcon-8",
+      "markdown_url": "https://life.ayushrai.site/sites/conferences/devcon-8/index.md",
+      "chars": 695,
+      "path": "sites/conferences/devcon-8/index.md"
+    },
+    {
+      "title": "Conferences",
+      "html_url": "https://life.ayushrai.site/sites/conferences",
+      "markdown_url": "https://life.ayushrai.site/sites/conferences/index.md",
+      "chars": 616,
+      "path": "sites/conferences/index.md"
+    },
+    {
+      "title": "Contact",
+      "html_url": "https://life.ayushrai.site/sites/contact",
+      "markdown_url": "https://life.ayushrai.site/sites/contact/index.md",
+      "chars": 1013,
+      "path": "sites/contact/index.md"
+    },
+    {
+      "title": "Currently Reading",
+      "html_url": "https://life.ayushrai.site/sites/currently-reading",
+      "markdown_url": "https://life.ayushrai.site/sites/currently-reading/index.md",
+      "chars": 1616,
+      "path": "sites/currently-reading/index.md"
+    },
+    {
+      "title": "API versioning and deprecation",
+      "html_url": "https://life.ayushrai.site/developers/deprecation",
+      "markdown_url": "https://life.ayushrai.site/developers/deprecation.md",
+      "chars": 1028,
+      "path": "sites/developers/deprecation.md"
+    },
+    {
+      "title": "life.ayushrai.site API versioning and deprecation policy",
+      "html_url": "https://life.ayushrai.site/developers/deprecation",
+      "markdown_url": "https://life.ayushrai.site/developers/deprecation/index.md",
+      "chars": 1648,
+      "path": "sites/developers/deprecation/index.md"
+    },
+    {
+      "title": "life.ayushrai.site API",
+      "html_url": "https://life.ayushrai.site/developers",
+      "markdown_url": "https://life.ayushrai.site/developers/index.md",
+      "chars": 6052,
+      "path": "sites/developers/index.md"
+    },
+    {
+      "title": "Jobs API",
+      "html_url": "https://life.ayushrai.site/developers/jobs",
+      "markdown_url": "https://life.ayushrai.site/developers/jobs/index.md",
+      "chars": 1172,
+      "path": "sites/developers/jobs/index.md"
+    },
+    {
+      "title": "Developers",
+      "html_url": "https://life.ayushrai.site/developers/llms",
+      "markdown_url": "https://life.ayushrai.site/developers/llms.md",
+      "chars": 646,
+      "path": "sites/developers/llms.md"
+    },
+    {
+      "title": "OpenAPI",
+      "html_url": "https://life.ayushrai.site/developers/openapi",
+      "markdown_url": "https://life.ayushrai.site/developers/openapi/index.md",
+      "chars": 1069,
+      "path": "sites/developers/openapi/index.md"
+    },
+    {
+      "title": "Traffic classes",
+      "html_url": "https://life.ayushrai.site/developers/traffic",
+      "markdown_url": "https://life.ayushrai.site/developers/traffic/index.md",
+      "chars": 1381,
+      "path": "sites/developers/traffic/index.md"
+    },
+    {
+      "title": "Agents",
+      "html_url": "https://life.ayushrai.site/sites/domains/agents",
+      "markdown_url": "https://life.ayushrai.site/sites/domains/agents/index.md",
+      "chars": 1550,
+      "path": "sites/domains/agents/index.md"
+    },
+    {
+      "title": "Algorithms",
+      "html_url": "https://life.ayushrai.site/sites/domains/algorithms",
+      "markdown_url": "https://life.ayushrai.site/sites/domains/algorithms/index.md",
+      "chars": 1566,
+      "path": "sites/domains/algorithms/index.md"
+    },
+    {
+      "title": "Application Security",
+      "html_url": "https://life.ayushrai.site/sites/domains/application-security",
+      "markdown_url": "https://life.ayushrai.site/sites/domains/application-security/index.md",
+      "chars": 1606,
+      "path": "sites/domains/application-security/index.md"
+    },
+    {
+      "title": "Artificial Intelligence",
+      "html_url": "https://life.ayushrai.site/sites/domains/artificial-intelligence",
+      "markdown_url": "https://life.ayushrai.site/sites/domains/artificial-intelligence/index.md",
+      "chars": 1618,
+      "path": "sites/domains/artificial-intelligence/index.md"
+    },
+    {
+      "title": "AWS",
+      "html_url": "https://life.ayushrai.site/sites/domains/aws",
+      "markdown_url": "https://life.ayushrai.site/sites/domains/aws/index.md",
+      "chars": 1538,
+      "path": "sites/domains/aws/index.md"
+    },
+    {
+      "title": "Azure",
+      "html_url": "https://life.ayushrai.site/sites/domains/azure",
+      "markdown_url": "https://life.ayushrai.site/sites/domains/azure/index.md",
+      "chars": 1546,
+      "path": "sites/domains/azure/index.md"
+    },
+    {
+      "title": "Backend",
+      "html_url": "https://life.ayushrai.site/sites/domains/backend",
+      "markdown_url": "https://life.ayushrai.site/sites/domains/backend/index.md",
+      "chars": 1554,
+      "path": "sites/domains/backend/index.md"
+    },
+    {
+      "title": "Business",
+      "html_url": "https://life.ayushrai.site/sites/domains/business",
+      "markdown_url": "https://life.ayushrai.site/sites/domains/business/index.md",
+      "chars": 1558,
+      "path": "sites/domains/business/index.md"
+    },
+    {
+      "title": "CI/CD",
+      "html_url": "https://life.ayushrai.site/sites/domains/ci-cd",
+      "markdown_url": "https://life.ayushrai.site/sites/domains/ci-cd/index.md",
+      "chars": 1546,
+      "path": "sites/domains/ci-cd/index.md"
+    },
+    {
+      "title": "Cloud",
+      "html_url": "https://life.ayushrai.site/sites/domains/cloud",
+      "markdown_url": "https://life.ayushrai.site/sites/domains/cloud/index.md",
+      "chars": 1546,
+      "path": "sites/domains/cloud/index.md"
+    },
+    {
+      "title": "Communication",
+      "html_url": "https://life.ayushrai.site/sites/domains/communication",
+      "markdown_url": "https://life.ayushrai.site/sites/domains/communication/index.md",
+      "chars": 1578,
+      "path": "sites/domains/communication/index.md"
+    },
+    {
+      "title": "Computer Networks",
+      "html_url": "https://life.ayushrai.site/sites/domains/computer-networks",
+      "markdown_url": "https://life.ayushrai.site/sites/domains/computer-networks/index.md",
+      "chars": 1594,
+      "path": "sites/domains/computer-networks/index.md"
+    },
+    {
+      "title": "C++",
+      "html_url": "https://life.ayushrai.site/sites/domains/cpp",
+      "markdown_url": "https://life.ayushrai.site/sites/domains/cpp/index.md",
+      "chars": 1538,
+      "path": "sites/domains/cpp/index.md"
+    },
+    {
+      "title": "Cyber Security",
+      "html_url": "https://life.ayushrai.site/sites/domains/cyber-security",
+      "markdown_url": "https://life.ayushrai.site/sites/domains/cyber-security/index.md",
+      "chars": 1582,
+      "path": "sites/domains/cyber-security/index.md"
+    },
+    {
+      "title": "Databases",
+      "html_url": "https://life.ayushrai.site/sites/domains/databases",
+      "markdown_url": "https://life.ayushrai.site/sites/domains/databases/index.md",
+      "chars": 1562,
+      "path": "sites/domains/databases/index.md"
+    },
+    {
+      "title": "Deep Learning",
+      "html_url": "https://life.ayushrai.site/sites/domains/deep-learning",
+      "markdown_url": "https://life.ayushrai.site/sites/domains/deep-learning/index.md",
+      "chars": 1578,
+      "path": "sites/domains/deep-learning/index.md"
+    },
+    {
+      "title": "DevOps",
+      "html_url": "https://life.ayushrai.site/sites/domains/devops",
+      "markdown_url": "https://life.ayushrai.site/sites/domains/devops/index.md",
+      "chars": 1550,
+      "path": "sites/domains/devops/index.md"
+    },
+    {
+      "title": "Distributed Systems",
+      "html_url": "https://life.ayushrai.site/sites/domains/distributed-systems",
+      "markdown_url": "https://life.ayushrai.site/sites/domains/distributed-systems/index.md",
+      "chars": 1602,
+      "path": "sites/domains/distributed-systems/index.md"
+    },
+    {
+      "title": "Docker",
+      "html_url": "https://life.ayushrai.site/sites/domains/docker",
+      "markdown_url": "https://life.ayushrai.site/sites/domains/docker/index.md",
+      "chars": 1550,
+      "path": "sites/domains/docker/index.md"
+    },
+    {
+      "title": "Fitness",
+      "html_url": "https://life.ayushrai.site/sites/domains/fitness",
+      "markdown_url": "https://life.ayushrai.site/sites/domains/fitness/index.md",
+      "chars": 1554,
+      "path": "sites/domains/fitness/index.md"
+    },
+    {
+      "title": "Frontend",
+      "html_url": "https://life.ayushrai.site/sites/domains/frontend",
+      "markdown_url": "https://life.ayushrai.site/sites/domains/frontend/index.md",
+      "chars": 1558,
+      "path": "sites/domains/frontend/index.md"
+    },
+    {
+      "title": "GCP",
+      "html_url": "https://life.ayushrai.site/sites/domains/gcp",
+      "markdown_url": "https://life.ayushrai.site/sites/domains/gcp/index.md",
+      "chars": 1538,
+      "path": "sites/domains/gcp/index.md"
+    },
+    {
+      "title": "Knowledge domains",
+      "html_url": "https://life.ayushrai.site/sites/domains",
+      "markdown_url": "https://life.ayushrai.site/sites/domains/index.md",
+      "chars": 2311,
+      "path": "sites/domains/index.md"
+    },
+    {
+      "title": "Java",
+      "html_url": "https://life.ayushrai.site/sites/domains/java",
+      "markdown_url": "https://life.ayushrai.site/sites/domains/java/index.md",
+      "chars": 1542,
+      "path": "sites/domains/java/index.md"
+    },
+    {
+      "title": "JavaScript",
+      "html_url": "https://life.ayushrai.site/sites/domains/javascript",
+      "markdown_url": "https://life.ayushrai.site/sites/domains/javascript/index.md",
+      "chars": 1566,
+      "path": "sites/domains/javascript/index.md"
+    },
+    {
+      "title": "Kubernetes",
+      "html_url": "https://life.ayushrai.site/sites/domains/kubernetes",
+      "markdown_url": "https://life.ayushrai.site/sites/domains/kubernetes/index.md",
+      "chars": 1566,
+      "path": "sites/domains/kubernetes/index.md"
+    },
+    {
+      "title": "Leadership",
+      "html_url": "https://life.ayushrai.site/sites/domains/leadership",
+      "markdown_url": "https://life.ayushrai.site/sites/domains/leadership/index.md",
+      "chars": 1566,
+      "path": "sites/domains/leadership/index.md"
+    },
+    {
+      "title": "Linux",
+      "html_url": "https://life.ayushrai.site/sites/domains/linux",
+      "markdown_url": "https://life.ayushrai.site/sites/domains/linux/index.md",
+      "chars": 1546,
+      "path": "sites/domains/linux/index.md"
+    },
+    {
+      "title": "Large Language Models",
+      "html_url": "https://life.ayushrai.site/sites/domains/llms",
+      "markdown_url": "https://life.ayushrai.site/sites/domains/llms/index.md",
+      "chars": 1576,
+      "path": "sites/domains/llms/index.md"
+    },
+    {
+      "title": "Machine Learning",
+      "html_url": "https://life.ayushrai.site/sites/domains/machine-learning",
+      "markdown_url": "https://life.ayushrai.site/sites/domains/machine-learning/index.md",
+      "chars": 1590,
+      "path": "sites/domains/machine-learning/index.md"
+    },
+    {
+      "title": "Operating Systems",
+      "html_url": "https://life.ayushrai.site/sites/domains/operating-systems",
+      "markdown_url": "https://life.ayushrai.site/sites/domains/operating-systems/index.md",
+      "chars": 1594,
+      "path": "sites/domains/operating-systems/index.md"
+    },
+    {
+      "title": "Product Engineering",
+      "html_url": "https://life.ayushrai.site/sites/domains/product-engineering",
+      "markdown_url": "https://life.ayushrai.site/sites/domains/product-engineering/index.md",
+      "chars": 1602,
+      "path": "sites/domains/product-engineering/index.md"
+    },
+    {
+      "title": "Project Management",
+      "html_url": "https://life.ayushrai.site/sites/domains/project-management",
+      "markdown_url": "https://life.ayushrai.site/sites/domains/project-management/index.md",
+      "chars": 1598,
+      "path": "sites/domains/project-management/index.md"
+    },
+    {
+      "title": "Prompt Engineering",
+      "html_url": "https://life.ayushrai.site/sites/domains/prompt-engineering",
+      "markdown_url": "https://life.ayushrai.site/sites/domains/prompt-engineering/index.md",
+      "chars": 1598,
+      "path": "sites/domains/prompt-engineering/index.md"
+    },
+    {
+      "title": "Python",
+      "html_url": "https://life.ayushrai.site/sites/domains/python",
+      "markdown_url": "https://life.ayushrai.site/sites/domains/python/index.md",
+      "chars": 1550,
+      "path": "sites/domains/python/index.md"
+    },
+    {
+      "title": "React",
+      "html_url": "https://life.ayushrai.site/sites/domains/react",
+      "markdown_url": "https://life.ayushrai.site/sites/domains/react/index.md",
+      "chars": 1546,
+      "path": "sites/domains/react/index.md"
+    },
+    {
+      "title": "Reading",
+      "html_url": "https://life.ayushrai.site/sites/domains/reading",
+      "markdown_url": "https://life.ayushrai.site/sites/domains/reading/index.md",
+      "chars": 1554,
+      "path": "sites/domains/reading/index.md"
+    },
+    {
+      "title": "Research",
+      "html_url": "https://life.ayushrai.site/sites/domains/research",
+      "markdown_url": "https://life.ayushrai.site/sites/domains/research/index.md",
+      "chars": 1558,
+      "path": "sites/domains/research/index.md"
+    },
+    {
+      "title": "Software Engineering",
+      "html_url": "https://life.ayushrai.site/sites/domains/software-engineering",
+      "markdown_url": "https://life.ayushrai.site/sites/domains/software-engineering/index.md",
+      "chars": 1606,
+      "path": "sites/domains/software-engineering/index.md"
+    },
+    {
+      "title": "System Design",
+      "html_url": "https://life.ayushrai.site/sites/domains/system-design",
+      "markdown_url": "https://life.ayushrai.site/sites/domains/system-design/index.md",
+      "chars": 1578,
+      "path": "sites/domains/system-design/index.md"
+    },
+    {
+      "title": "Teaching",
+      "html_url": "https://life.ayushrai.site/sites/domains/teaching",
+      "markdown_url": "https://life.ayushrai.site/sites/domains/teaching/index.md",
+      "chars": 1558,
+      "path": "sites/domains/teaching/index.md"
+    },
+    {
+      "title": "TypeScript",
+      "html_url": "https://life.ayushrai.site/sites/domains/typescript",
+      "markdown_url": "https://life.ayushrai.site/sites/domains/typescript/index.md",
+      "chars": 1566,
+      "path": "sites/domains/typescript/index.md"
+    },
+    {
+      "title": "Writing",
+      "html_url": "https://life.ayushrai.site/sites/domains/writing",
+      "markdown_url": "https://life.ayushrai.site/sites/domains/writing/index.md",
+      "chars": 1554,
+      "path": "sites/domains/writing/index.md"
+    },
+    {
+      "title": "Engineering",
+      "html_url": "https://life.ayushrai.site/sites/engineering",
+      "markdown_url": "https://life.ayushrai.site/sites/engineering/index.md",
+      "chars": 1253,
+      "path": "sites/engineering/index.md"
+    },
+    {
+      "title": "Redirect",
+      "html_url": "https://life.ayushrai.site/sites/engineering/portfolio",
+      "markdown_url": "https://life.ayushrai.site/sites/engineering/portfolio/index.md",
+      "chars": 157,
+      "path": "sites/engineering/portfolio/index.md"
+    },
+    {
+      "title": "Fitness",
+      "html_url": "https://life.ayushrai.site/sites/fitness",
+      "markdown_url": "https://life.ayushrai.site/sites/fitness/index.md",
+      "chars": 546,
+      "path": "sites/fitness/index.md"
+    },
+    {
+      "title": "Gallery",
+      "html_url": "https://life.ayushrai.site/sites/gallery",
+      "markdown_url": "https://life.ayushrai.site/sites/gallery/index.md",
+      "chars": 581,
+      "path": "sites/gallery/index.md"
+    },
+    {
+      "title": "Guides",
+      "html_url": "https://life.ayushrai.site/guides",
+      "markdown_url": "https://life.ayushrai.site/guides/index.md",
+      "chars": 260,
+      "path": "sites/guides/index.md"
+    },
+    {
+      "title": "Impact",
+      "html_url": "https://life.ayushrai.site/sites/impact",
+      "markdown_url": "https://life.ayushrai.site/sites/impact/index.md",
+      "chars": 468,
+      "path": "sites/impact/index.md"
+    },
+    {
+      "title": "People whose work I learn from",
+      "html_url": "https://life.ayushrai.site/sites/influences",
+      "markdown_url": "https://life.ayushrai.site/sites/influences/index.md",
+      "chars": 731,
+      "path": "sites/influences/index.md"
+    },
+    {
+      "title": "Interests",
+      "html_url": "https://life.ayushrai.site/sites/interests",
+      "markdown_url": "https://life.ayushrai.site/sites/interests/index.md",
+      "chars": 2075,
+      "path": "sites/interests/index.md"
+    },
+    {
+      "title": "Leadership",
+      "html_url": "https://life.ayushrai.site/sites/leadership",
+      "markdown_url": "https://life.ayushrai.site/sites/leadership/index.md",
+      "chars": 529,
+      "path": "sites/leadership/index.md"
+    },
+    {
+      "title": "Redirect",
+      "html_url": "https://life.ayushrai.site/sites/leadership/portfolio",
+      "markdown_url": "https://life.ayushrai.site/sites/leadership/portfolio/index.md",
+      "chars": 155,
+      "path": "sites/leadership/portfolio/index.md"
+    },
+    {
+      "title": "Learning",
+      "html_url": "https://life.ayushrai.site/sites/learning",
+      "markdown_url": "https://life.ayushrai.site/sites/learning/index.md",
+      "chars": 1825,
+      "path": "sites/learning/index.md"
+    },
+    {
+      "title": "Management",
+      "html_url": "https://life.ayushrai.site/sites/management",
+      "markdown_url": "https://life.ayushrai.site/sites/management/index.md",
+      "chars": 460,
+      "path": "sites/management/index.md"
+    },
+    {
+      "title": "life.ayushrai.site MCP servers",
+      "html_url": "https://life.ayushrai.site/mcp",
+      "markdown_url": "https://life.ayushrai.site/mcp/index.md",
+      "chars": 824,
+      "path": "sites/mcp/index.md"
+    },
+    {
+      "title": "Media",
+      "html_url": "https://life.ayushrai.site/sites/media",
+      "markdown_url": "https://life.ayushrai.site/sites/media/index.md",
+      "chars": 544,
+      "path": "sites/media/index.md"
+    },
+    {
+      "title": "About",
+      "html_url": "https://life.ayushrai.site/sites/migrated/about",
+      "markdown_url": "https://life.ayushrai.site/sites/migrated/about/index.md",
+      "chars": 1096,
+      "path": "sites/migrated/about/index.md"
+    },
+    {
+      "title": "Awards",
+      "html_url": "https://life.ayushrai.site/sites/migrated/awards",
+      "markdown_url": "https://life.ayushrai.site/sites/migrated/awards/index.md",
+      "chars": 872,
+      "path": "sites/migrated/awards/index.md"
+    },
+    {
+      "title": "30 Days of Google Cloud",
+      "html_url": "https://life.ayushrai.site/sites/migrated/certifications/30-days-of-google-cloud",
+      "markdown_url": "https://life.ayushrai.site/sites/migrated/certifications/30-days-of-google-cloud.md",
+      "chars": 714,
+      "path": "sites/migrated/certifications/30-days-of-google-cloud.md"
+    },
+    {
+      "title": "CyberOps Associate",
+      "html_url": "https://life.ayushrai.site/sites/migrated/certifications/cyberops-associate",
+      "markdown_url": "https://life.ayushrai.site/sites/migrated/certifications/cyberops-associate.md",
+      "chars": 833,
+      "path": "sites/migrated/certifications/cyberops-associate.md"
+    },
+    {
+      "title": "Foundations: Data, Everywhere",
+      "html_url": "https://life.ayushrai.site/sites/migrated/certifications/foundations-data-everywhere",
+      "markdown_url": "https://life.ayushrai.site/sites/migrated/certifications/foundations-data-everywhere.md",
+      "chars": 712,
+      "path": "sites/migrated/certifications/foundations-data-everywhere.md"
+    },
+    {
+      "title": "Certifications",
+      "html_url": "https://life.ayushrai.site/sites/migrated/certifications",
+      "markdown_url": "https://life.ayushrai.site/sites/migrated/certifications/index.md",
+      "chars": 1311,
+      "path": "sites/migrated/certifications/index.md"
+    },
+    {
+      "title": "Introduction to Cybersecurity",
+      "html_url": "https://life.ayushrai.site/sites/migrated/certifications/introduction-to-cybersecurity",
+      "markdown_url": "https://life.ayushrai.site/sites/migrated/certifications/introduction-to-cybersecurity.md",
+      "chars": 723,
+      "path": "sites/migrated/certifications/introduction-to-cybersecurity.md"
+    },
+    {
+      "title": "Introduction to Machine Learning",
+      "html_url": "https://life.ayushrai.site/sites/migrated/certifications/introduction-to-machine-learning-aws",
+      "markdown_url": "https://life.ayushrai.site/sites/migrated/certifications/introduction-to-machine-learning-aws.md",
+      "chars": 740,
+      "path": "sites/migrated/certifications/introduction-to-machine-learning-aws.md"
+    },
+    {
+      "title": "Introduction to Packet Tracer",
+      "html_url": "https://life.ayushrai.site/sites/migrated/certifications/introduction-to-packet-tracer",
+      "markdown_url": "https://life.ayushrai.site/sites/migrated/certifications/introduction-to-packet-tracer.md",
+      "chars": 737,
+      "path": "sites/migrated/certifications/introduction-to-packet-tracer.md"
+    },
+    {
+      "title": "Leadership and Talent Management",
+      "html_url": "https://life.ayushrai.site/sites/migrated/certifications/leadership-and-talent-management",
+      "markdown_url": "https://life.ayushrai.site/sites/migrated/certifications/leadership-and-talent-management.md",
+      "chars": 752,
+      "path": "sites/migrated/certifications/leadership-and-talent-management.md"
+    },
+    {
+      "title": "Contact",
+      "html_url": "https://life.ayushrai.site/sites/migrated/contact",
+      "markdown_url": "https://life.ayushrai.site/sites/migrated/contact/index.md",
+      "chars": 1418,
+      "path": "sites/migrated/contact/index.md"
+    },
+    {
+      "title": "BS Data Science and Applications",
+      "html_url": "https://life.ayushrai.site/sites/migrated/education/bs-data-science-iitm",
+      "markdown_url": "https://life.ayushrai.site/sites/migrated/education/bs-data-science-iitm.md",
+      "chars": 669,
+      "path": "sites/migrated/education/bs-data-science-iitm.md"
+    },
+    {
+      "title": "B.Tech Computer Science Engineering",
+      "html_url": "https://life.ayushrai.site/sites/migrated/education/btech-cse-lncts",
+      "markdown_url": "https://life.ayushrai.site/sites/migrated/education/btech-cse-lncts.md",
+      "chars": 738,
+      "path": "sites/migrated/education/btech-cse-lncts.md"
+    },
+    {
+      "title": "Higher Secondary (PCM)",
+      "html_url": "https://life.ayushrai.site/sites/migrated/education/higher-secondary-seoni",
+      "markdown_url": "https://life.ayushrai.site/sites/migrated/education/higher-secondary-seoni.md",
+      "chars": 611,
+      "path": "sites/migrated/education/higher-secondary-seoni.md"
+    },
+    {
+      "title": "Education",
+      "html_url": "https://life.ayushrai.site/sites/migrated/education",
+      "markdown_url": "https://life.ayushrai.site/sites/migrated/education/index.md",
+      "chars": 628,
+      "path": "sites/migrated/education/index.md"
+    },
+    {
+      "title": "AI Engineer",
+      "html_url": "https://life.ayushrai.site/sites/migrated/experience/focdot-sde-ai-engineer",
+      "markdown_url": "https://life.ayushrai.site/sites/migrated/experience/focdot-sde-ai-engineer.md",
+      "chars": 1165,
+      "path": "sites/migrated/experience/focdot-sde-ai-engineer.md"
+    },
+    {
+      "title": "Experience",
+      "html_url": "https://life.ayushrai.site/sites/migrated/experience",
+      "markdown_url": "https://life.ayushrai.site/sites/migrated/experience/index.md",
+      "chars": 998,
+      "path": "sites/migrated/experience/index.md"
+    },
+    {
+      "title": "WebOps Member",
+      "html_url": "https://life.ayushrai.site/sites/migrated/experience/kanha-house-webops",
+      "markdown_url": "https://life.ayushrai.site/sites/migrated/experience/kanha-house-webops.md",
+      "chars": 733,
+      "path": "sites/migrated/experience/kanha-house-webops.md"
+    },
+    {
+      "title": "Generative AI Engineer",
+      "html_url": "https://life.ayushrai.site/sites/migrated/experience/outlier-generative-ai-engineer",
+      "markdown_url": "https://life.ayushrai.site/sites/migrated/experience/outlier-generative-ai-engineer.md",
+      "chars": 1058,
+      "path": "sites/migrated/experience/outlier-generative-ai-engineer.md"
+    },
+    {
+      "title": "Web Developer",
+      "html_url": "https://life.ayushrai.site/sites/migrated/experience/rasor-iitm-web-developer",
+      "markdown_url": "https://life.ayushrai.site/sites/migrated/experience/rasor-iitm-web-developer.md",
+      "chars": 738,
+      "path": "sites/migrated/experience/rasor-iitm-web-developer.md"
+    },
+    {
+      "title": "Virtual Intern",
+      "html_url": "https://life.ayushrai.site/sites/migrated/experience/salesforce-virtual-intern",
+      "markdown_url": "https://life.ayushrai.site/sites/migrated/experience/salesforce-virtual-intern.md",
+      "chars": 721,
+      "path": "sites/migrated/experience/salesforce-virtual-intern.md"
+    },
+    {
+      "title": "Student Developer Champion",
+      "html_url": "https://life.ayushrai.site/sites/migrated/experience/uipath-student-developer-champion",
+      "markdown_url": "https://life.ayushrai.site/sites/migrated/experience/uipath-student-developer-champion.md",
+      "chars": 786,
+      "path": "sites/migrated/experience/uipath-student-developer-champion.md"
+    },
+    {
+      "title": "BachpanShala",
+      "html_url": "https://life.ayushrai.site/sites/migrated/extracurriculars/bachpanshala",
+      "markdown_url": "https://life.ayushrai.site/sites/migrated/extracurriculars/bachpanshala.md",
+      "chars": 588,
+      "path": "sites/migrated/extracurriculars/bachpanshala.md"
+    },
+    {
+      "title": "Beyond The Words",
+      "html_url": "https://life.ayushrai.site/sites/migrated/extracurriculars/beyond-the-words",
+      "markdown_url": "https://life.ayushrai.site/sites/migrated/extracurriculars/beyond-the-words.md",
+      "chars": 562,
+      "path": "sites/migrated/extracurriculars/beyond-the-words.md"
+    },
+    {
+      "title": "Management Team Member",
+      "html_url": "https://life.ayushrai.site/sites/migrated/extracurriculars/curious-organization",
+      "markdown_url": "https://life.ayushrai.site/sites/migrated/extracurriculars/curious-organization.md",
+      "chars": 645,
+      "path": "sites/migrated/extracurriculars/curious-organization.md"
+    },
+    {
+      "title": "Dragonfly Festival",
+      "html_url": "https://life.ayushrai.site/sites/migrated/extracurriculars/dragonfly-festival",
+      "markdown_url": "https://life.ayushrai.site/sites/migrated/extracurriculars/dragonfly-festival.md",
+      "chars": 655,
+      "path": "sites/migrated/extracurriculars/dragonfly-festival.md"
+    },
+    {
+      "title": "Hack2Skill",
+      "html_url": "https://life.ayushrai.site/sites/migrated/extracurriculars/hack2skill",
+      "markdown_url": "https://life.ayushrai.site/sites/migrated/extracurriculars/hack2skill.md",
+      "chars": 603,
+      "path": "sites/migrated/extracurriculars/hack2skill.md"
+    },
+    {
+      "title": "Extra-curriculars",
+      "html_url": "https://life.ayushrai.site/sites/migrated/extracurriculars",
+      "markdown_url": "https://life.ayushrai.site/sites/migrated/extracurriculars/index.md",
+      "chars": 1105,
+      "path": "sites/migrated/extracurriculars/index.md"
+    },
+    {
+      "title": "Model United Nations",
+      "html_url": "https://life.ayushrai.site/sites/migrated/extracurriculars/model-united-nations",
+      "markdown_url": "https://life.ayushrai.site/sites/migrated/extracurriculars/model-united-nations.md",
+      "chars": 613,
+      "path": "sites/migrated/extracurriculars/model-united-nations.md"
+    },
+    {
+      "title": "Raahat",
+      "html_url": "https://life.ayushrai.site/sites/migrated/extracurriculars/raahat",
+      "markdown_url": "https://life.ayushrai.site/sites/migrated/extracurriculars/raahat.md",
+      "chars": 612,
+      "path": "sites/migrated/extracurriculars/raahat.md"
+    },
+    {
+      "title": "Speak Up Tara",
+      "html_url": "https://life.ayushrai.site/sites/migrated/extracurriculars/speak-up-tara",
+      "markdown_url": "https://life.ayushrai.site/sites/migrated/extracurriculars/speak-up-tara.md",
+      "chars": 574,
+      "path": "sites/migrated/extracurriculars/speak-up-tara.md"
+    },
+    {
+      "title": "We Care",
+      "html_url": "https://life.ayushrai.site/sites/migrated/extracurriculars/we-care",
+      "markdown_url": "https://life.ayushrai.site/sites/migrated/extracurriculars/we-care.md",
+      "chars": 556,
+      "path": "sites/migrated/extracurriculars/we-care.md"
+    },
+    {
+      "title": "Migrated content",
+      "html_url": "https://life.ayushrai.site/sites/migrated",
+      "markdown_url": "https://life.ayushrai.site/sites/migrated/index.md",
+      "chars": 1267,
+      "path": "sites/migrated/index.md"
+    },
+    {
+      "title": "Community Tech Outreach Program",
+      "html_url": "https://life.ayushrai.site/sites/migrated/leadership/community-tech-outreach",
+      "markdown_url": "https://life.ayushrai.site/sites/migrated/leadership/community-tech-outreach.md",
+      "chars": 670,
+      "path": "sites/migrated/leadership/community-tech-outreach.md"
+    },
+    {
+      "title": "Digital Skills Training Coordinator",
+      "html_url": "https://life.ayushrai.site/sites/migrated/leadership/digital-skills-training-coordinator",
+      "markdown_url": "https://life.ayushrai.site/sites/migrated/leadership/digital-skills-training-coordinator.md",
+      "chars": 719,
+      "path": "sites/migrated/leadership/digital-skills-training-coordinator.md"
+    },
+    {
+      "title": "Google Developer Student Club Lead",
+      "html_url": "https://life.ayushrai.site/sites/migrated/leadership/gdsc-lead",
+      "markdown_url": "https://life.ayushrai.site/sites/migrated/leadership/gdsc-lead.md",
+      "chars": 689,
+      "path": "sites/migrated/leadership/gdsc-lead.md"
+    },
+    {
+      "title": "Leadership",
+      "html_url": "https://life.ayushrai.site/sites/migrated/leadership",
+      "markdown_url": "https://life.ayushrai.site/sites/migrated/leadership/index.md",
+      "chars": 1610,
+      "path": "sites/migrated/leadership/index.md"
+    },
+    {
+      "title": "Microsoft Learn Student Ambassador",
+      "html_url": "https://life.ayushrai.site/sites/migrated/leadership/microsoft-learn-student-ambassador",
+      "markdown_url": "https://life.ayushrai.site/sites/migrated/leadership/microsoft-learn-student-ambassador.md",
+      "chars": 693,
+      "path": "sites/migrated/leadership/microsoft-learn-student-ambassador.md"
+    },
+    {
+      "title": "Open Source Workshop Series",
+      "html_url": "https://life.ayushrai.site/sites/migrated/leadership/open-source-workshop-series",
+      "markdown_url": "https://life.ayushrai.site/sites/migrated/leadership/open-source-workshop-series.md",
+      "chars": 672,
+      "path": "sites/migrated/leadership/open-source-workshop-series.md"
+    },
+    {
+      "title": "Tech Innovation Hub Coordinator",
+      "html_url": "https://life.ayushrai.site/sites/migrated/leadership/tech-innovation-hub-coordinator",
+      "markdown_url": "https://life.ayushrai.site/sites/migrated/leadership/tech-innovation-hub-coordinator.md",
+      "chars": 792,
+      "path": "sites/migrated/leadership/tech-innovation-hub-coordinator.md"
+    },
+    {
+      "title": "AyushMushrooms",
+      "html_url": "https://life.ayushrai.site/sites/migrated/products/ayush-mushrooms",
+      "markdown_url": "https://life.ayushrai.site/sites/migrated/products/ayush-mushrooms.md",
+      "chars": 985,
+      "path": "sites/migrated/products/ayush-mushrooms.md"
+    },
+    {
+      "title": "Products",
+      "html_url": "https://life.ayushrai.site/sites/migrated/products",
+      "markdown_url": "https://life.ayushrai.site/sites/migrated/products/index.md",
+      "chars": 643,
+      "path": "sites/migrated/products/index.md"
+    },
+    {
+      "title": "RevenueRoles",
+      "html_url": "https://life.ayushrai.site/sites/migrated/products/revenueroles",
+      "markdown_url": "https://life.ayushrai.site/sites/migrated/products/revenueroles.md",
+      "chars": 681,
+      "path": "sites/migrated/products/revenueroles.md"
+    },
+    {
+      "title": "Shiksha-Mitra",
+      "html_url": "https://life.ayushrai.site/sites/migrated/products/shiksha-mitra",
+      "markdown_url": "https://life.ayushrai.site/sites/migrated/products/shiksha-mitra.md",
+      "chars": 741,
+      "path": "sites/migrated/products/shiksha-mitra.md"
+    },
+    {
+      "title": "The Open Framework",
+      "html_url": "https://life.ayushrai.site/sites/migrated/products/the-open-framework",
+      "markdown_url": "https://life.ayushrai.site/sites/migrated/products/the-open-framework.md",
+      "chars": 1089,
+      "path": "sites/migrated/products/the-open-framework.md"
+    },
+    {
+      "title": "Expert-O",
+      "html_url": "https://life.ayushrai.site/sites/migrated/projects/expert-o",
+      "markdown_url": "https://life.ayushrai.site/sites/migrated/projects/expert-o.md",
+      "chars": 769,
+      "path": "sites/migrated/projects/expert-o.md"
+    },
+    {
+      "title": "Iha-By-Himani Art Studio Website",
+      "html_url": "https://life.ayushrai.site/sites/migrated/projects/iha-by-himani-art-studio",
+      "markdown_url": "https://life.ayushrai.site/sites/migrated/projects/iha-by-himani-art-studio.md",
+      "chars": 722,
+      "path": "sites/migrated/projects/iha-by-himani-art-studio.md"
+    },
+    {
+      "title": "Projects",
+      "html_url": "https://life.ayushrai.site/sites/migrated/projects",
+      "markdown_url": "https://life.ayushrai.site/sites/migrated/projects/index.md",
+      "chars": 914,
+      "path": "sites/migrated/projects/index.md"
+    },
+    {
+      "title": "my-learning",
+      "html_url": "https://life.ayushrai.site/sites/migrated/projects/my-learning",
+      "markdown_url": "https://life.ayushrai.site/sites/migrated/projects/my-learning.md",
+      "chars": 690,
+      "path": "sites/migrated/projects/my-learning.md"
+    },
+    {
+      "title": "Overlay Text Box Extension",
+      "html_url": "https://life.ayushrai.site/sites/migrated/projects/overlay-text-box-extension",
+      "markdown_url": "https://life.ayushrai.site/sites/migrated/projects/overlay-text-box-extension.md",
+      "chars": 891,
+      "path": "sites/migrated/projects/overlay-text-box-extension.md"
+    },
+    {
+      "title": "Personal Portfolio Website",
+      "html_url": "https://life.ayushrai.site/sites/migrated/projects/personal-portfolio-website",
+      "markdown_url": "https://life.ayushrai.site/sites/migrated/projects/personal-portfolio-website.md",
+      "chars": 850,
+      "path": "sites/migrated/projects/personal-portfolio-website.md"
+    },
+    {
+      "title": "Praful H. Professional Website",
+      "html_url": "https://life.ayushrai.site/sites/migrated/projects/praful-h-professional-website",
+      "markdown_url": "https://life.ayushrai.site/sites/migrated/projects/praful-h-professional-website.md",
+      "chars": 769,
+      "path": "sites/migrated/projects/praful-h-professional-website.md"
+    },
+    {
+      "title": "Shiksha-Mitra",
+      "html_url": "https://life.ayushrai.site/sites/migrated/projects/shiksha-mitra",
+      "markdown_url": "https://life.ayushrai.site/sites/migrated/projects/shiksha-mitra.md",
+      "chars": 978,
+      "path": "sites/migrated/projects/shiksha-mitra.md"
+    },
+    {
+      "title": "AI-Powered Agricultural Advisory System",
+      "html_url": "https://life.ayushrai.site/sites/migrated/research/ai-powered-agricultural-advisory",
+      "markdown_url": "https://life.ayushrai.site/sites/migrated/research/ai-powered-agricultural-advisory.md",
+      "chars": 801,
+      "path": "sites/migrated/research/ai-powered-agricultural-advisory.md"
+    },
+    {
+      "title": "Research",
+      "html_url": "https://life.ayushrai.site/sites/migrated/research",
+      "markdown_url": "https://life.ayushrai.site/sites/migrated/research/index.md",
+      "chars": 798,
+      "path": "sites/migrated/research/index.md"
+    },
+    {
+      "title": "NLP for Legal Document Analysis",
+      "html_url": "https://life.ayushrai.site/sites/migrated/research/nlp-legal-document-analysis",
+      "markdown_url": "https://life.ayushrai.site/sites/migrated/research/nlp-legal-document-analysis.md",
+      "chars": 753,
+      "path": "sites/migrated/research/nlp-legal-document-analysis.md"
+    },
+    {
+      "title": "Smart Campus Energy Management",
+      "html_url": "https://life.ayushrai.site/sites/migrated/research/smart-campus-energy-management",
+      "markdown_url": "https://life.ayushrai.site/sites/migrated/research/smart-campus-energy-management.md",
+      "chars": 749,
+      "path": "sites/migrated/research/smart-campus-energy-management.md"
+    },
+    {
+      "title": "Services",
+      "html_url": "https://life.ayushrai.site/sites/migrated/services",
+      "markdown_url": "https://life.ayushrai.site/sites/migrated/services/index.md",
+      "chars": 1150,
+      "path": "sites/migrated/services/index.md"
+    },
+    {
+      "title": "Skills",
+      "html_url": "https://life.ayushrai.site/sites/migrated/skills",
+      "markdown_url": "https://life.ayushrai.site/sites/migrated/skills/index.md",
+      "chars": 873,
+      "path": "sites/migrated/skills/index.md"
+    },
+    {
+      "title": "Timeline",
+      "html_url": "https://life.ayushrai.site/sites/migrated/timeline",
+      "markdown_url": "https://life.ayushrai.site/sites/migrated/timeline/index.md",
+      "chars": 1569,
+      "path": "sites/migrated/timeline/index.md"
+    },
+    {
+      "title": "Machine Learning",
+      "html_url": "https://life.ayushrai.site/sites/ml",
+      "markdown_url": "https://life.ayushrai.site/sites/ml/index.md",
+      "chars": 460,
+      "path": "sites/ml/index.md"
+    },
+    {
+      "title": "Notes",
+      "html_url": "https://life.ayushrai.site/sites/notes",
+      "markdown_url": "https://life.ayushrai.site/sites/notes/index.md",
+      "chars": 403,
+      "path": "sites/notes/index.md"
+    },
+    {
+      "title": "Open Source",
+      "html_url": "https://life.ayushrai.site/sites/open-source",
+      "markdown_url": "https://life.ayushrai.site/sites/open-source/index.md",
+      "chars": 512,
+      "path": "sites/open-source/index.md"
+    },
+    {
+      "title": "Application Security",
+      "html_url": "https://life.ayushrai.site/sites/portfolios/application-security",
+      "markdown_url": "https://life.ayushrai.site/sites/portfolios/application-security/index.md",
+      "chars": 1536,
+      "path": "sites/portfolios/application-security/index.md"
+    },
+    {
+      "title": "Artificial Intelligence",
+      "html_url": "https://life.ayushrai.site/sites/portfolios/artificial-intelligence",
+      "markdown_url": "https://life.ayushrai.site/sites/portfolios/artificial-intelligence/index.md",
+      "chars": 1581,
+      "path": "sites/portfolios/artificial-intelligence/index.md"
+    },
+    {
+      "title": "Automation",
+      "html_url": "https://life.ayushrai.site/sites/portfolios/automation",
+      "markdown_url": "https://life.ayushrai.site/sites/portfolios/automation/index.md",
+      "chars": 1520,
+      "path": "sites/portfolios/automation/index.md"
+    },
+    {
+      "title": "Backend Engineering",
+      "html_url": "https://life.ayushrai.site/sites/portfolios/backend-engineering",
+      "markdown_url": "https://life.ayushrai.site/sites/portfolios/backend-engineering/index.md",
+      "chars": 1551,
+      "path": "sites/portfolios/backend-engineering/index.md"
+    },
+    {
+      "title": "Business",
+      "html_url": "https://life.ayushrai.site/sites/portfolios/business",
+      "markdown_url": "https://life.ayushrai.site/sites/portfolios/business/index.md",
+      "chars": 1507,
+      "path": "sites/portfolios/business/index.md"
+    },
+    {
+      "title": "Cloud Computing",
+      "html_url": "https://life.ayushrai.site/sites/portfolios/cloud-computing",
+      "markdown_url": "https://life.ayushrai.site/sites/portfolios/cloud-computing/index.md",
+      "chars": 1524,
+      "path": "sites/portfolios/cloud-computing/index.md"
+    },
+    {
+      "title": "Community",
+      "html_url": "https://life.ayushrai.site/sites/portfolios/community",
+      "markdown_url": "https://life.ayushrai.site/sites/portfolios/community/index.md",
+      "chars": 1498,
+      "path": "sites/portfolios/community/index.md"
+    },
+    {
+      "title": "Cyber Security",
+      "html_url": "https://life.ayushrai.site/sites/portfolios/cyber-security",
+      "markdown_url": "https://life.ayushrai.site/sites/portfolios/cyber-security/index.md",
+      "chars": 1543,
+      "path": "sites/portfolios/cyber-security/index.md"
+    },
+    {
+      "title": "Data Engineering",
+      "html_url": "https://life.ayushrai.site/sites/portfolios/data-engineering",
+      "markdown_url": "https://life.ayushrai.site/sites/portfolios/data-engineering/index.md",
+      "chars": 1532,
+      "path": "sites/portfolios/data-engineering/index.md"
+    },
+    {
+      "title": "Data Science",
+      "html_url": "https://life.ayushrai.site/sites/portfolios/data-science",
+      "markdown_url": "https://life.ayushrai.site/sites/portfolios/data-science/index.md",
+      "chars": 1539,
+      "path": "sites/portfolios/data-science/index.md"
+    },
+    {
+      "title": "Deep Learning",
+      "html_url": "https://life.ayushrai.site/sites/portfolios/deep-learning",
+      "markdown_url": "https://life.ayushrai.site/sites/portfolios/deep-learning/index.md",
+      "chars": 1535,
+      "path": "sites/portfolios/deep-learning/index.md"
+    },
+    {
+      "title": "Design",
+      "html_url": "https://life.ayushrai.site/sites/portfolios/design",
+      "markdown_url": "https://life.ayushrai.site/sites/portfolios/design/index.md",
+      "chars": 1518,
+      "path": "sites/portfolios/design/index.md"
+    },
+    {
+      "title": "Developer Tools",
+      "html_url": "https://life.ayushrai.site/sites/portfolios/developer-tools",
+      "markdown_url": "https://life.ayushrai.site/sites/portfolios/developer-tools/index.md",
+      "chars": 1537,
+      "path": "sites/portfolios/developer-tools/index.md"
+    },
+    {
+      "title": "DevOps",
+      "html_url": "https://life.ayushrai.site/sites/portfolios/devops",
+      "markdown_url": "https://life.ayushrai.site/sites/portfolios/devops/index.md",
+      "chars": 1497,
+      "path": "sites/portfolios/devops/index.md"
+    },
+    {
+      "title": "DevSecOps",
+      "html_url": "https://life.ayushrai.site/sites/portfolios/devsecops",
+      "markdown_url": "https://life.ayushrai.site/sites/portfolios/devsecops/index.md",
+      "chars": 1512,
+      "path": "sites/portfolios/devsecops/index.md"
+    },
+    {
+      "title": "Fitness",
+      "html_url": "https://life.ayushrai.site/sites/portfolios/fitness",
+      "markdown_url": "https://life.ayushrai.site/sites/portfolios/fitness/index.md",
+      "chars": 1495,
+      "path": "sites/portfolios/fitness/index.md"
+    },
+    {
+      "title": "Frontend Engineering",
+      "html_url": "https://life.ayushrai.site/sites/portfolios/frontend-engineering",
+      "markdown_url": "https://life.ayushrai.site/sites/portfolios/frontend-engineering/index.md",
+      "chars": 1539,
+      "path": "sites/portfolios/frontend-engineering/index.md"
+    },
+    {
+      "title": "Full Stack Development",
+      "html_url": "https://life.ayushrai.site/sites/portfolios/full-stack-development",
+      "markdown_url": "https://life.ayushrai.site/sites/portfolios/full-stack-development/index.md",
+      "chars": 1551,
+      "path": "sites/portfolios/full-stack-development/index.md"
+    },
+    {
+      "title": "Portfolios",
+      "html_url": "https://life.ayushrai.site/sites/portfolios",
+      "markdown_url": "https://life.ayushrai.site/sites/portfolios/index.md",
+      "chars": 4503,
+      "path": "sites/portfolios/index.md"
+    },
+    {
+      "title": "Large Language Models",
+      "html_url": "https://life.ayushrai.site/sites/portfolios/large-language-models",
+      "markdown_url": "https://life.ayushrai.site/sites/portfolios/large-language-models/index.md",
+      "chars": 1571,
+      "path": "sites/portfolios/large-language-models/index.md"
+    },
+    {
+      "title": "Leadership",
+      "html_url": "https://life.ayushrai.site/sites/portfolios/leadership",
+      "markdown_url": "https://life.ayushrai.site/sites/portfolios/leadership/index.md",
+      "chars": 1515,
+      "path": "sites/portfolios/leadership/index.md"
+    },
+    {
+      "title": "Machine Learning",
+      "html_url": "https://life.ayushrai.site/sites/portfolios/machine-learning",
+      "markdown_url": "https://life.ayushrai.site/sites/portfolios/machine-learning/index.md",
+      "chars": 1535,
+      "path": "sites/portfolios/machine-learning/index.md"
+    },
+    {
+      "title": "Open Source",
+      "html_url": "https://life.ayushrai.site/sites/portfolios/open-source",
+      "markdown_url": "https://life.ayushrai.site/sites/portfolios/open-source/index.md",
+      "chars": 1525,
+      "path": "sites/portfolios/open-source/index.md"
+    },
+    {
+      "title": "Product Engineering",
+      "html_url": "https://life.ayushrai.site/sites/portfolios/product-engineering",
+      "markdown_url": "https://life.ayushrai.site/sites/portfolios/product-engineering/index.md",
+      "chars": 1561,
+      "path": "sites/portfolios/product-engineering/index.md"
+    },
+    {
+      "title": "Product Management",
+      "html_url": "https://life.ayushrai.site/sites/portfolios/product-management",
+      "markdown_url": "https://life.ayushrai.site/sites/portfolios/product-management/index.md",
+      "chars": 1543,
+      "path": "sites/portfolios/product-management/index.md"
+    },
+    {
+      "title": "Project Management",
+      "html_url": "https://life.ayushrai.site/sites/portfolios/project-management",
+      "markdown_url": "https://life.ayushrai.site/sites/portfolios/project-management/index.md",
+      "chars": 1527,
+      "path": "sites/portfolios/project-management/index.md"
+    },
+    {
+      "title": "Reinforcement Learning",
+      "html_url": "https://life.ayushrai.site/sites/portfolios/reinforcement-learning",
+      "markdown_url": "https://life.ayushrai.site/sites/portfolios/reinforcement-learning/index.md",
+      "chars": 1573,
+      "path": "sites/portfolios/reinforcement-learning/index.md"
+    },
+    {
+      "title": "Research",
+      "html_url": "https://life.ayushrai.site/sites/portfolios/research",
+      "markdown_url": "https://life.ayushrai.site/sites/portfolios/research/index.md",
+      "chars": 1509,
+      "path": "sites/portfolios/research/index.md"
+    },
+    {
+      "title": "Site Reliability Engineering",
+      "html_url": "https://life.ayushrai.site/sites/portfolios/site-reliability-engineering",
+      "markdown_url": "https://life.ayushrai.site/sites/portfolios/site-reliability-engineering/index.md",
+      "chars": 1575,
+      "path": "sites/portfolios/site-reliability-engineering/index.md"
+    },
+    {
+      "title": "Software Engineering",
+      "html_url": "https://life.ayushrai.site/sites/portfolios/software-engineering",
+      "markdown_url": "https://life.ayushrai.site/sites/portfolios/software-engineering/index.md",
+      "chars": 1536,
+      "path": "sites/portfolios/software-engineering/index.md"
+    },
+    {
+      "title": "Systems Design",
+      "html_url": "https://life.ayushrai.site/sites/portfolios/systems-design",
+      "markdown_url": "https://life.ayushrai.site/sites/portfolios/systems-design/index.md",
+      "chars": 1535,
+      "path": "sites/portfolios/systems-design/index.md"
+    },
+    {
+      "title": "Teaching",
+      "html_url": "https://life.ayushrai.site/sites/portfolios/teaching",
+      "markdown_url": "https://life.ayushrai.site/sites/portfolios/teaching/index.md",
+      "chars": 1507,
+      "path": "sites/portfolios/teaching/index.md"
+    },
+    {
+      "title": "UI Engineering",
+      "html_url": "https://life.ayushrai.site/sites/portfolios/ui-engineering",
+      "markdown_url": "https://life.ayushrai.site/sites/portfolios/ui-engineering/index.md",
+      "chars": 1532,
+      "path": "sites/portfolios/ui-engineering/index.md"
+    },
+    {
+      "title": "Volunteer Work",
+      "html_url": "https://life.ayushrai.site/sites/portfolios/volunteer-work",
+      "markdown_url": "https://life.ayushrai.site/sites/portfolios/volunteer-work/index.md",
+      "chars": 1526,
+      "path": "sites/portfolios/volunteer-work/index.md"
+    },
+    {
+      "title": "Writing",
+      "html_url": "https://life.ayushrai.site/sites/portfolios/writing",
+      "markdown_url": "https://life.ayushrai.site/sites/portfolios/writing/index.md",
+      "chars": 1509,
+      "path": "sites/portfolios/writing/index.md"
+    },
+    {
+      "title": "Pricing",
+      "html_url": "https://life.ayushrai.site/pricing",
+      "markdown_url": "https://life.ayushrai.site/pricing/index.md",
+      "chars": 1016,
+      "path": "sites/pricing/index.md"
+    },
+    {
+      "title": "Privacy",
+      "html_url": "https://life.ayushrai.site/privacy",
+      "markdown_url": "https://life.ayushrai.site/privacy/index.md",
+      "chars": 1066,
+      "path": "sites/privacy/index.md"
+    },
+    {
+      "title": "Products",
+      "html_url": "https://life.ayushrai.site/sites/products",
+      "markdown_url": "https://life.ayushrai.site/sites/products/index.md",
+      "chars": 1996,
+      "path": "sites/products/index.md"
+    },
+    {
+      "title": "RevenueRoles",
+      "html_url": "https://life.ayushrai.site/sites/products/revenueroles",
+      "markdown_url": "https://life.ayushrai.site/sites/products/revenueroles.md",
+      "chars": 784,
+      "path": "sites/products/revenueroles.md"
+    },
+    {
+      "title": "Shiksha-Mitra",
+      "html_url": "https://life.ayushrai.site/sites/products/shiksha-mitra",
+      "markdown_url": "https://life.ayushrai.site/sites/products/shiksha-mitra.md",
+      "chars": 668,
+      "path": "sites/products/shiksha-mitra.md"
+    },
+    {
+      "title": "Adaptive RAG",
+      "html_url": "https://life.ayushrai.site/sites/projects-and-learning/adaptive-rag",
+      "markdown_url": "https://life.ayushrai.site/sites/projects-and-learning/adaptive-rag/index.md",
+      "chars": 1825,
+      "path": "sites/projects-and-learning/adaptive-rag/index.md"
+    },
+    {
+      "title": "AGENYRA",
+      "html_url": "https://life.ayushrai.site/sites/projects-and-learning/agenyra",
+      "markdown_url": "https://life.ayushrai.site/sites/projects-and-learning/agenyra/index.md",
+      "chars": 1097,
+      "path": "sites/projects-and-learning/agenyra/index.md"
+    },
+    {
+      "title": "amex",
+      "html_url": "https://life.ayushrai.site/sites/projects-and-learning/amex",
+      "markdown_url": "https://life.ayushrai.site/sites/projects-and-learning/amex/index.md",
+      "chars": 1090,
+      "path": "sites/projects-and-learning/amex/index.md"
+    },
+    {
+      "title": "A book",
+      "html_url": "https://life.ayushrai.site/sites/projects-and-learning/book",
+      "markdown_url": "https://life.ayushrai.site/sites/projects-and-learning/book/index.md",
+      "chars": 598,
+      "path": "sites/projects-and-learning/book/index.md"
+    },
+    {
+      "title": "GTM-Strato",
+      "html_url": "https://life.ayushrai.site/sites/projects-and-learning/gtm-strato",
+      "markdown_url": "https://life.ayushrai.site/sites/projects-and-learning/gtm-strato/index.md",
+      "chars": 2453,
+      "path": "sites/projects-and-learning/gtm-strato/index.md"
+    },
+    {
+      "title": "IAS-system",
+      "html_url": "https://life.ayushrai.site/sites/projects-and-learning/ias-system",
+      "markdown_url": "https://life.ayushrai.site/sites/projects-and-learning/ias-system/index.md",
+      "chars": 1179,
+      "path": "sites/projects-and-learning/ias-system/index.md"
+    },
+    {
+      "title": "Projects & Learning",
+      "html_url": "https://life.ayushrai.site/sites/projects-and-learning",
+      "markdown_url": "https://life.ayushrai.site/sites/projects-and-learning/index.md",
+      "chars": 6442,
+      "path": "sites/projects-and-learning/index.md"
+    },
+    {
+      "title": "A long-running application",
+      "html_url": "https://life.ayushrai.site/sites/projects-and-learning/long-running-application",
+      "markdown_url": "https://life.ayushrai.site/sites/projects-and-learning/long-running-application/index.md",
+      "chars": 697,
+      "path": "sites/projects-and-learning/long-running-application/index.md"
+    },
+    {
+      "title": "MailU",
+      "html_url": "https://life.ayushrai.site/sites/projects-and-learning/mailu",
+      "markdown_url": "https://life.ayushrai.site/sites/projects-and-learning/mailu/index.md",
+      "chars": 1408,
+      "path": "sites/projects-and-learning/mailu/index.md"
+    },
+    {
+      "title": "Massify",
+      "html_url": "https://life.ayushrai.site/sites/projects-and-learning/massify",
+      "markdown_url": "https://life.ayushrai.site/sites/projects-and-learning/massify/index.md",
+      "chars": 2880,
+      "path": "sites/projects-and-learning/massify/index.md"
+    },
+    {
+      "title": "MedVoice",
+      "html_url": "https://life.ayushrai.site/sites/projects-and-learning/medvoice",
+      "markdown_url": "https://life.ayushrai.site/sites/projects-and-learning/medvoice/index.md",
+      "chars": 1132,
+      "path": "sites/projects-and-learning/medvoice/index.md"
+    },
+    {
+      "title": "my-learning",
+      "html_url": "https://life.ayushrai.site/sites/projects-and-learning/my-learning",
+      "markdown_url": "https://life.ayushrai.site/sites/projects-and-learning/my-learning/index.md",
+      "chars": 881,
+      "path": "sites/projects-and-learning/my-learning/index.md"
+    },
+    {
+      "title": "OpenAI-RLHF",
+      "html_url": "https://life.ayushrai.site/sites/projects-and-learning/openai-rlhf",
+      "markdown_url": "https://life.ayushrai.site/sites/projects-and-learning/openai-rlhf/index.md",
+      "chars": 1556,
+      "path": "sites/projects-and-learning/openai-rlhf/index.md"
+    },
+    {
+      "title": "Revenue Intelligence Engine",
+      "html_url": "https://life.ayushrai.site/sites/projects-and-learning/revenue-intelligence-engine",
+      "markdown_url": "https://life.ayushrai.site/sites/projects-and-learning/revenue-intelligence-engine/index.md",
+      "chars": 1186,
+      "path": "sites/projects-and-learning/revenue-intelligence-engine/index.md"
+    },
+    {
+      "title": "RevenueRoles",
+      "html_url": "https://life.ayushrai.site/sites/projects-and-learning/revenueroles",
+      "markdown_url": "https://life.ayushrai.site/sites/projects-and-learning/revenueroles/index.md",
+      "chars": 1584,
+      "path": "sites/projects-and-learning/revenueroles/index.md"
+    },
+    {
+      "title": "RLHF-tasks",
+      "html_url": "https://life.ayushrai.site/sites/projects-and-learning/rlhf-tasks",
+      "markdown_url": "https://life.ayushrai.site/sites/projects-and-learning/rlhf-tasks/index.md",
+      "chars": 1301,
+      "path": "sites/projects-and-learning/rlhf-tasks/index.md"
+    },
+    {
+      "title": "security-audit",
+      "html_url": "https://life.ayushrai.site/sites/projects-and-learning/security-audit",
+      "markdown_url": "https://life.ayushrai.site/sites/projects-and-learning/security-audit/index.md",
+      "chars": 1192,
+      "path": "sites/projects-and-learning/security-audit/index.md"
+    },
+    {
+      "title": "Shiksha-Mitra",
+      "html_url": "https://life.ayushrai.site/sites/projects-and-learning/shiksha-mitra",
+      "markdown_url": "https://life.ayushrai.site/sites/projects-and-learning/shiksha-mitra/index.md",
+      "chars": 1763,
+      "path": "sites/projects-and-learning/shiksha-mitra/index.md"
+    },
+    {
+      "title": "SoPia",
+      "html_url": "https://life.ayushrai.site/sites/projects-and-learning/sopia",
+      "markdown_url": "https://life.ayushrai.site/sites/projects-and-learning/sopia/index.md",
+      "chars": 1130,
+      "path": "sites/projects-and-learning/sopia/index.md"
+    },
+    {
+      "title": "SpiderWeb",
+      "html_url": "https://life.ayushrai.site/sites/projects-and-learning/spiderweb",
+      "markdown_url": "https://life.ayushrai.site/sites/projects-and-learning/spiderweb/index.md",
+      "chars": 1271,
+      "path": "sites/projects-and-learning/spiderweb/index.md"
+    },
+    {
+      "title": "The Open Framework",
+      "html_url": "https://life.ayushrai.site/sites/projects-and-learning/the-open-framework",
+      "markdown_url": "https://life.ayushrai.site/sites/projects-and-learning/the-open-framework/index.md",
+      "chars": 1262,
+      "path": "sites/projects-and-learning/the-open-framework/index.md"
+    },
+    {
+      "title": "Example project",
+      "html_url": "https://life.ayushrai.site/sites/projects/case-studies/example-project",
+      "markdown_url": "https://life.ayushrai.site/sites/projects/case-studies/example-project.md",
+      "chars": 821,
+      "path": "sites/projects/case-studies/example-project.md"
+    },
+    {
+      "title": "Projects",
+      "html_url": "https://life.ayushrai.site/sites/projects",
+      "markdown_url": "https://life.ayushrai.site/sites/projects/index.md",
+      "chars": 2123,
+      "path": "sites/projects/index.md"
+    },
+    {
+      "title": "my-learning",
+      "html_url": "https://life.ayushrai.site/sites/projects/my-learning",
+      "markdown_url": "https://life.ayushrai.site/sites/projects/my-learning.md",
+      "chars": 665,
+      "path": "sites/projects/my-learning.md"
+    },
+    {
+      "title": "Reading",
+      "html_url": "https://life.ayushrai.site/sites/reading",
+      "markdown_url": "https://life.ayushrai.site/sites/reading/index.md",
+      "chars": 725,
+      "path": "sites/reading/index.md"
+    },
+    {
+      "title": "Reference",
+      "html_url": "https://life.ayushrai.site/reference",
+      "markdown_url": "https://life.ayushrai.site/reference/index.md",
+      "chars": 338,
+      "path": "sites/reference/index.md"
+    },
+    {
+      "title": "Research",
+      "html_url": "https://life.ayushrai.site/sites/research",
+      "markdown_url": "https://life.ayushrai.site/sites/research/index.md",
+      "chars": 1096,
+      "path": "sites/research/index.md"
+    },
+    {
+      "title": "Redirect",
+      "html_url": "https://life.ayushrai.site/sites/research/portfolio",
+      "markdown_url": "https://life.ayushrai.site/sites/research/portfolio/index.md",
+      "chars": 151,
+      "path": "sites/research/portfolio/index.md"
+    },
+    {
+      "title": "Ayush Rai",
+      "html_url": "https://life.ayushrai.site/resume",
+      "markdown_url": "https://life.ayushrai.site/resume/index.md",
+      "chars": 5205,
+      "path": "sites/resume/index.md"
+    },
+    {
+      "title": "Sandbox",
+      "html_url": "https://life.ayushrai.site/sandbox",
+      "markdown_url": "https://life.ayushrai.site/sandbox/index.md",
+      "chars": 638,
+      "path": "sites/sandbox/index.md"
+    },
+    {
+      "title": "life.ayushrai.site SDK",
+      "html_url": "https://life.ayushrai.site/sdk",
+      "markdown_url": "https://life.ayushrai.site/sdk/index.md",
+      "chars": 882,
+      "path": "sites/sdk/index.md"
+    },
+    {
+      "title": "Search",
+      "html_url": "https://life.ayushrai.site/sites/search",
+      "markdown_url": "https://life.ayushrai.site/sites/search/index.md",
+      "chars": 890,
+      "path": "sites/search/index.md"
+    },
+    {
+      "title": "Skills",
+      "html_url": "https://life.ayushrai.site/skills",
+      "markdown_url": "https://life.ayushrai.site/skills/index.md",
+      "chars": 7322,
+      "path": "sites/skills/index.md"
+    },
+    {
+      "title": "Speaking",
+      "html_url": "https://life.ayushrai.site/sites/speaking",
+      "markdown_url": "https://life.ayushrai.site/sites/speaking/index.md",
+      "chars": 572,
+      "path": "sites/speaking/index.md"
+    },
+    {
+      "title": "Systems",
+      "html_url": "https://life.ayushrai.site/sites/systems",
+      "markdown_url": "https://life.ayushrai.site/sites/systems/index.md",
+      "chars": 556,
+      "path": "sites/systems/index.md"
+    },
+    {
+      "title": "Technologies",
+      "html_url": "https://life.ayushrai.site/sites/technologies",
+      "markdown_url": "https://life.ayushrai.site/sites/technologies/index.md",
+      "chars": 486,
+      "path": "sites/technologies/index.md"
+    },
+    {
+      "title": "Timeline",
+      "html_url": "https://life.ayushrai.site/sites/timeline",
+      "markdown_url": "https://life.ayushrai.site/sites/timeline/index.md",
+      "chars": 523,
+      "path": "sites/timeline/index.md"
+    },
+    {
+      "title": "Work",
+      "html_url": "https://life.ayushrai.site/sites/work",
+      "markdown_url": "https://life.ayushrai.site/sites/work/index.md",
+      "chars": 12697,
+      "path": "sites/work/index.md"
+    },
+    {
+      "title": "Public policy",
+      "html_url": "https://life.ayushrai.site/sites/work/public-policy",
+      "markdown_url": "https://life.ayushrai.site/sites/work/public-policy/index.md",
+      "chars": 2077,
+      "path": "sites/work/public-policy/index.md"
+    },
+    {
+      "title": "Writing",
+      "html_url": "https://life.ayushrai.site/sites/writing",
+      "markdown_url": "https://life.ayushrai.site/sites/writing/index.md",
+      "chars": 491,
+      "path": "sites/writing/index.md"
+    },
+    {
+      "title": "Redirect",
+      "html_url": "https://life.ayushrai.site/sites/writing/portfolio",
+      "markdown_url": "https://life.ayushrai.site/sites/writing/portfolio/index.md",
+      "chars": 149,
+      "path": "sites/writing/portfolio/index.md"
+    },
+    {
+      "title": "Ayush Rai",
+      "html_url": "https://life.ayushrai.site",
+      "markdown_url": "https://life.ayushrai.site/index.md",
+      "chars": 2940,
+      "path": "sites/www/index.md"
+    }
+  ]
+}

@@ -1,9 +1,18 @@
 # Communities
 
-Groups, events, and places I show up.
+ Groups, events, and places I show up.
 
-HTML page: https://life.ayushrai.site/sites/communities/
+ Communities teach through proximity. This page will document groups, events, and volunteer contexts with evidence, not affiliation theater.
 
-Conference attendance lives at [Conferences](https://life.ayushrai.site/sites/conferences).
+ - [Conferences](/sites/conferences)
 
-This markdown twin is for agents. The HTML page is the reading view.
+ - [Community portfolio](/sites/portfolios/community)
+
+ - [Volunteer work](/sites/portfolios/volunteer-work)
+
+ - [Timeline](/sites/timeline)
+
+ [Home](/)
+
+HTML page: https://life.ayushrai.site/sites/communities
+Markdown twin: https://life.ayushrai.site/sites/communities/index.md

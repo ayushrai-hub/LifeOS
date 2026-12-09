@@ -1,7 +1,18 @@
 # Fitness
 
-Training, habits, and what actually stuck.
+ Training, habits, and what actually stuck.
 
-HTML page: https://life.ayushrai.site/sites/fitness/
+ Fitness belongs in the knowledge system because it shapes attention, energy, and honesty about long projects. This page will collect what I tried, what failed, and what became routine. No slogans.
 
-This markdown twin is for agents. The HTML page is the reading view.
+ - [Fitness portfolio](/sites/portfolios/fitness)
+
+ - [Timeline](/sites/timeline)
+
+ - [Fitness domain](/sites/domains/fitness)
+
+ - [Interests](/sites/interests)
+
+ [Home](/)
+
+HTML page: https://life.ayushrai.site/sites/fitness
+Markdown twin: https://life.ayushrai.site/sites/fitness/index.md

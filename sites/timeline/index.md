@@ -1,7 +1,16 @@
 # Timeline
 
-A chronological record of work and life events.
+ A chronological record of work and life events.
 
-HTML page: https://life.ayushrai.site/sites/timeline/
+ The timeline is how later me remembers sequence. Events should say what happened, why it mattered, what I learned, and how it changed the next chapter. Until entities are published, this page stays sparse on purpose.
 
-This markdown twin is for agents. The HTML page is the reading view.
+ - [Career timeline](/sites/career/timeline.html)
+
+ - [Career](/sites/career/)
+
+ - [Gallery](/sites/gallery/)
+
+ [Home](/)
+
+HTML page: https://life.ayushrai.site/sites/timeline
+Markdown twin: https://life.ayushrai.site/sites/timeline/index.md

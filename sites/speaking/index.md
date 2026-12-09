@@ -1,9 +1,18 @@
 # Speaking
 
-Talks, presentations, and teaching sessions.
+ Talks, presentations, and teaching sessions.
 
-HTML page: https://life.ayushrai.site/sites/speaking/
+ Talks should leave slides, notes, and a clear claim about audience and outcome. Until those entities exist, this page points to the structures that will hold them.
 
-Conference attendance lives at [Conferences](https://life.ayushrai.site/sites/conferences), starting with Devcon 8 in Mumbai.
+ - [Conferences](/sites/conferences) ; attendance log, sessions, meetings, and takeaways
 
-This markdown twin is for agents. The HTML page is the reading view.
+ - [Media](/sites/media)
+
+ - [Teaching portfolio](/sites/portfolios/teaching)
+
+ - [Teaching domain](/sites/domains/teaching)
+
+ [Home](/)
+
+HTML page: https://life.ayushrai.site/sites/speaking
+Markdown twin: https://life.ayushrai.site/sites/speaking/index.md
