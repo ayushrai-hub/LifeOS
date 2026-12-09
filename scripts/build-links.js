@@ -28,20 +28,35 @@ function renderHtml(data) {
     .join("\n      ");
   const sections = data.categories
     .map((c) => {
-      const items = c.entries
-        .map(
-          (e) => `      <li class="other-item">
-        <p class="other-item__title"><a href="${escapeHtml(e.href)}"${/^https?:\/\//.test(e.href) ? ' rel="noopener noreferrer"' : ""}>${escapeHtml(e.title)}</a></p>
-        <p>${escapeHtml(e.description)}</p>
-      </li>`
-        )
+      const rows = c.entries
+        .map((e) => {
+          const ext = /^https?:\/\//.test(e.href);
+          const rel = ext ? ' rel="noopener noreferrer"' : "";
+          const host = ext ? e.href.replace(/^https?:\/\//, "").replace(/\/$/, "") : e.href;
+          return `          <tr>
+            <th scope="row"><a href="${escapeHtml(e.href)}"${rel}>${escapeHtml(e.title)}</a></th>
+            <td><a href="${escapeHtml(e.href)}"${rel}><code>${escapeHtml(host)}</code></a></td>
+            <td>${escapeHtml(e.description)}</td>
+          </tr>`;
+        })
         .join("\n");
       return `
     <section aria-labelledby="${escapeHtml(c.id)}">
       <h2 id="${escapeHtml(c.id)}">${escapeHtml(c.label)}</h2>
-      <ul class="other-list">
-${items}
-      </ul>
+      <div class="reading-table-wrap links-table-wrap" tabindex="0">
+        <table class="reading-table skills-table links-table">
+          <thead>
+            <tr>
+              <th scope="col">Name</th>
+              <th scope="col">URL</th>
+              <th scope="col">Notes</th>
+            </tr>
+          </thead>
+          <tbody>
+${rows}
+          </tbody>
+        </table>
+      </div>
     </section>`;
     })
     .join("\n");
@@ -75,7 +90,7 @@ ${items}
 </head>
 <body>
   <a class="skip-link" href="#content">Skip to content</a>
-  <main id="content" class="page knowledge-page">
+  <main id="content" class="page knowledge-page page-wide">
     <nav class="section-label" aria-label="Breadcrumb"><a href="/">Home</a> / Links</nav>
     <p class="kicker">Directory</p>
     <h1>Links</h1>
@@ -96,8 +111,10 @@ ${sections}
 function renderMarkdown(data) {
   const blocks = data.categories
     .map((c) => {
-      const items = c.entries.map((e) => `- [${e.title}](${e.href}): ${e.description}`).join("\n");
-      return `## ${c.label}\n\n${items}`;
+      const rows = c.entries
+        .map((e) => `| [${e.title}](${e.href}) | ${e.href} | ${e.description.replace(/\|/g, "/")} |`)
+        .join("\n");
+      return `## ${c.label}\n\n| Name | URL | Notes |\n| --- | --- | --- |\n${rows}`;
     })
     .join("\n\n");
   return `# Links\n\n${data.intro}\n\nHTML page: ${ORIGIN}/links\n\n${blocks}\n`;

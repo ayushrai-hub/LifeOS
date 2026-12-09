@@ -1027,6 +1027,29 @@ html.site-search-open {
 
 /* ── Editorial surfaces (no site-wide top nav; only Search + theme) ─── */
 
+.page-wide {
+  width: var(--measure-wide);
+  max-width: 100%;
+}
+
+.links-table {
+  width: 100%;
+}
+
+.links-table th[scope="row"] {
+  white-space: normal;
+  min-width: 10rem;
+}
+
+.links-table td:nth-child(2) {
+  font-size: var(--text-small);
+  word-break: break-all;
+}
+
+.links-table td:nth-child(3) {
+  min-width: 12rem;
+}
+
 .other-list {
   list-style: none;
   padding: 0;
