@@ -142,11 +142,20 @@
     }
   }
 
+  function loadSiteSearch() {
+    if (document.querySelector('script[src*="site-search.js"]')) return;
+    var s = document.createElement("script");
+    s.src = "/scripts/site-search.js?v=20261209";
+    s.defer = true;
+    document.head.appendChild(s);
+  }
+
   function start() {
     ensureChrome();
     applyTheme(getTheme());
     bindToggle();
     registerModelTools();
+    loadSiteSearch();
   }
 
   if (document.readyState === "loading") {

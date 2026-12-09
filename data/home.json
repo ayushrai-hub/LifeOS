@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-08",
+  "generated_at": "2026-12-09",
   "name": "Ayush Rai",
   "brand": "Life and Work Blog Website.",
   "tagline": "Indie Builder (Engineer) shipping products, services, then AI Engineer designing and shipping production LLM applications, RAG systems, and evaluation pipelines.",
@@ -10,6 +10,8 @@
   ],
   "doors": {
     "about": "/about",
+    "story": "/about/story",
+    "search": "/sites/search",
     "work": "/sites/work",
     "conferences": "/sites/conferences",
     "interests": "/sites/interests",
@@ -48,6 +50,7 @@
   },
   "doors_nav": [
     "about",
+    "story",
     "work",
     "conferences",
     "projects-and-learning",
@@ -72,7 +75,8 @@
     "gallery",
     "fitness",
     "reading",
-    "contact"
+    "contact",
+    "search"
   ],
   "current_focus": [
     {

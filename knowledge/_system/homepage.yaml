@@ -31,6 +31,7 @@ intro:
 # Primary browse links on the homepage (order matters).
 doors_nav:
   - about
+  - story
   - work
   - conferences
   - projects-and-learning
@@ -56,10 +57,13 @@ doors_nav:
   - fitness
   - reading
   - contact
+  - search
 
 # Root-absolute paths so links work when the homepage is served at / (canonical).
 doors:
   about: "/about"
+  story: "/about/story"
+  search: "/sites/search"
   work: "/sites/work"
   conferences: "/sites/conferences"
   interests: "/sites/interests"

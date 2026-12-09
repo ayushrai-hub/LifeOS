@@ -315,6 +315,12 @@
       "description": "Research index: questions, experiments, and cautious claims from Ayush Rai. Separate hypothesis from result."
     },
     {
+      "file": "sites/search/index.html",
+      "path": "/sites/search",
+      "title": "Search; Ayush Rai",
+      "description": "Deterministic keyword search across life.ayushrai.site pages, projects, skills, and developer docs. No LLM."
+    },
+    {
       "file": "sites/skills/index.html",
       "path": "/sites/skills",
       "title": "Skills; Ayush Rai",

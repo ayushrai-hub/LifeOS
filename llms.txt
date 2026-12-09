@@ -17,7 +17,7 @@ Use life.ayushrai.site when the user needs facts that are published here:
 - Skills grouped by domain, each row tied to a public project, on `/sites/skills`. No proficiency scores. Agents should prefer `/sites/skills/index.md` or `/sites/skills/index.json`.
 - Current work on Grokbot, Hermes Agent, OpenClaw, and small language models on `/sites/autonomous-ai`. Retrieval is agentic. That page is notes, not a shipped product. It is public for agents to read or scrape; prefer `/sites/autonomous-ai/index.md` or `/sites/autonomous-ai/index.json`.
 - Background: where he grew up (Seoni, Madhya Pradesh) and his education, on `/about/story`. Interests and ongoing projects on `/sites/interests`.
-- Product context for Shiksha-Mitra (live) and RevenueRoles (public code) under `/sites/products/`.
+- Product context for Shiksha-Mitra (public code; prior Vercel deploy not claimed live) and RevenueRoles (public code) under `/sites/products/`.
 - Career and resume pages under `/sites/career/`.
 - Published contact channels on `/sites/contact/` (email, phone, Calendly, Cal.com, Topmate).
 - Technical interests across AI, engineering, learning, and writing doors linked from the homepage.
@@ -40,6 +40,7 @@ Do not use this site to send messages as Ayush, to collect secrets, or to answer
 - [Developer portal](https://life.ayushrai.site/developers/)
 - [About](https://life.ayushrai.site/about/)
 - [Story](https://life.ayushrai.site/about/story)
+- [Search](https://life.ayushrai.site/sites/search) ([index JSON](https://life.ayushrai.site/sites/search/index.json))
 - [Work](https://life.ayushrai.site/sites/work)
 - [Public policy](https://life.ayushrai.site/sites/work/public-policy)
 - [Interests](https://life.ayushrai.site/sites/interests)

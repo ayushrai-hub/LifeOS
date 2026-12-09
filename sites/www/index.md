@@ -2,7 +2,7 @@
 title: Ayush Rai
 description: Indie Builder (Engineer) shipping products, services, then AI Engineer designing and shipping production LLM applications, RAG systems, and evaluation pipelines.
 canonical: https://life.ayushrai.site/index.md
-last-updated: 2026-12-08
+last-updated: 2026-12-09
 ---
 
 # Ayush Rai

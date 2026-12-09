@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Search; Ayush Rai</title>
+  <meta name="description" content="Deterministic keyword search across life.ayushrai.site pages, projects, skills, and developer docs. No LLM.">
+  <link rel="canonical" href="https://life.ayushrai.site/sites/search">
+  <link rel="icon" href="/assets/icons/favicon.svg" type="image/svg+xml">
+  <meta property="og:title" content="Search; Ayush Rai">
+  <meta property="og:description" content="Deterministic keyword search across life.ayushrai.site pages, projects, skills, and developer docs. No LLM.">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://life.ayushrai.site/sites/search">
+  <meta property="og:image" content="https://life.ayushrai.site/assets/images/portraits/ayush-rai--workspace-2024.jpg">
+  <script>
+    (function () {
+      try {
+        if (localStorage.getItem("theme") === "dark") {
+          document.documentElement.setAttribute("data-theme", "dark");
+        }
+      } catch (e) {}
+    })();
+  </script>
+  <link rel="stylesheet" href="/styles/site.css?v=20261209s">
+  <script defer src="/_vercel/insights/script.js"></script>
+  <meta name="twitter:card" content="summary">
+  <meta name="twitter:title" content="Search; Ayush Rai">
+  <meta name="twitter:description" content="Deterministic keyword search across life.ayushrai.site pages, projects, skills, and developer docs. No LLM.">
+  <meta name="twitter:image" content="https://life.ayushrai.site/assets/images/portraits/ayush-rai--workspace-2024.jpg">
+</head>
+<body>
+  <a class="skip-link" href="#content">Skip to content</a>
+  <main id="content" class="page knowledge-page">
+    <nav class="section-label" aria-label="Breadcrumb"><a href="/">Home</a> / Search</nav>
+    <h1>Search</h1>
+    <p class="tagline">Find a page, project, skill, or docs topic on this site.</p>
+    <p>This search is deterministic: exact and partial keyword matches against a build-time index. It does not call an LLM and it does not invent pages. Press <kbd>/</kbd> from any page for the same search.</p>
+
+    <form id="site-search-form" class="site-search-page" action="/sites/search" method="get" role="search">
+      <label for="site-search-input">Search this site</label>
+      <div class="site-search-page__row">
+        <input id="site-search-input" name="q" type="search" placeholder="Where is the story page?" autocomplete="off" enterkeyhint="search">
+        <button type="submit">Search</button>
+      </div>
+    </form>
+
+    <div id="site-search-results" class="site-search-panel__results" aria-live="polite"></div>
+
+    <section aria-labelledby="examples">
+      <h2 id="examples">Try</h2>
+      <ul class="related-links">
+        <li><a href="/sites/search?q=Where%20is%20the%20story%20page">Where is the story page?</a></li>
+        <li><a href="/sites/search?q=LangGraph">LangGraph</a></li>
+        <li><a href="/sites/search?q=reinforcement%20learning">reinforcement learning</a></li>
+        <li><a href="/sites/search?q=GTM">GTM</a></li>
+        <li><a href="/sites/search?q=What%20is%20MCP">What is MCP?</a></li>
+        <li><a href="/sites/search?q=contact">contact</a></li>
+      </ul>
+    </section>
+
+    <p class="foot"><a href="/">Home</a> · <a href="/about">About</a> · <a href="/about/story">Story</a> · <a href="/sites/projects-and-learning">Projects &amp; Learning</a></p>
+  </main>
+  <script src="/scripts/site-chrome.js" defer></script>
+  <script src="/scripts/site-search.js?v=20261209" defer></script>
+</body>
+</html>
