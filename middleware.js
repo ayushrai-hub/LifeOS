@@ -41,6 +41,8 @@ const KNOWN_SEGMENTS = new Set([
   "templates",
   "packages",
   "sdk",
+  "cli",
+  "resume",
   "skills",
   ".well-known",
 ]);
@@ -106,6 +108,19 @@ function handle(request) {
   }
 
   const accept = request.headers.get("accept") || "";
+  // /mcp is the HTML index. Accept: application/json (without text/html) or ?format=json → plugin map.
+  if (barePath === "/mcp") {
+    const header = accept.toLowerCase();
+    const wantsJson =
+      url.searchParams.get("format") === "json" ||
+      (/application\/(json|mcp\+json)/.test(header) && !/text\/html/.test(header));
+    if (wantsJson) {
+      return rewrite(new URL("/mcp.json", request.url), {
+        headers: varyLink('</mcp.json>; rel="alternate"; type="application/json"'),
+      });
+    }
+  }
+
   const segment = url.pathname.split("/").filter(Boolean)[0] || "";
   const known = KNOWN_SEGMENTS.has(segment.toLowerCase()) || STATIC_FILE.test(url.pathname);
   if (!known && prefersMarkdown(accept)) {

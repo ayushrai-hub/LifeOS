@@ -32,8 +32,10 @@ function escapeAttr(value) {
 
 function mainBodyHash(html) {
   const match = html.match(/<main\b[^>]*>([\s\S]*?)<\/main>/i);
-  const body = match ? match[1] : html;
-  return crypto.createHash("sha256").update(body).digest("hex");
+  if (match) return crypto.createHash("sha256").update(match[1]).digest("hex");
+  // Pages without <main> (rare): hash everything after </head> so head meta edits stay safe.
+  const afterHead = html.split(/<\/head>/i).slice(1).join("</head>");
+  return crypto.createHash("sha256").update(afterHead || html).digest("hex");
 }
 
 function upsertMetaName(head, name, content) {

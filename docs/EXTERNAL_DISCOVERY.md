@@ -25,16 +25,17 @@ npx @smithery/cli mcp publish https://life.ayushrai.site/mcp/product -n <your-or
 - [ ] Smithery: `ayushrai0211/life-ayushrai` was published 2026-10-17 (https://smithery.ai/servers/ayushrai0211/life-ayushrai) and is linked from `/developers`, `/llms.txt`, homepage, and `/?mode=agent`. Rechecked 2026-11-16: the listing URL 404s. Republish with `npx @smithery/cli` so Ora can verify the listing.
 - [ ] mcp.so: optional; needs GitHub sign-in on the submit form.
 
-## npm + PyPI SDK/CLI (Discovery −1, Usability −3/−3)
+## npm + PyPI SDK/CLI (Discovery −1, Usability CLI partial)
 
-Packages are ready in-repo:
+Packages are ready in-repo, with dedicated docs pages:
 
+- HTML: https://life.ayushrai.site/sdk and https://life.ayushrai.site/cli
 - `packages/life-ayushrai` (npm + CLI `life-ayushrai`)
 - `packages/life_ayushrai` (PyPI + CLI `life-ayushrai`)
 
 Workflow: `.github/workflows/publish-sdk.yml` (`workflow_dispatch` or GitHub Release).
 
-Required repository secrets (missing as of 2026-10-16; publish failed with `ENEEDAUTH`):
+Required repository secrets (still missing as of 2026-12-09; `npm whoami` is 401):
 
 - `NPM_TOKEN`: npm automation token with publish rights
 - `PYPI_TOKEN`: PyPI API token
@@ -47,11 +48,11 @@ curl -sI https://registry.npmjs.org/life-ayushrai
 curl -sI https://pypi.org/pypi/life-ayushrai/json
 ```
 
-- [ ] npm: owner logged in as `ayushrai02` on 2026-10-17, but publishing returned E403 because the account has no two-factor authentication. Enable 2FA on npmjs.com, then publish.
+- [ ] npm: enable 2FA on npmjs.com for the publishing account, then publish
 - [ ] Add `NPM_TOKEN` and `PYPI_TOKEN` secrets
 - [ ] Run Publish SDK packages
 - [ ] Confirm package pages resolve and homepage/repository point at life.ayushrai.site / LifeOS
-- [ ] Status: **blocked** on registry secrets (local `npm whoami` and Actions publish both unauthenticated).
+- [ ] Status: **blocked** on registry secrets and npm 2FA (cannot finish from this repository alone)
 
 ## Go module (Usability multi-language SDK)
 

@@ -64,10 +64,25 @@ function main() {
     );
     assert.ok(!html.includes('href="../projects/'), "homepage must not use ../projects relative links");
     assert.ok(title.length <= 60, `title too long for search results: ${title.length}`);
+    assert.match(title, /life\.ayushrai\.site/i, "title names the domain for brand searches");
     assert.match(title, /Life and Work Blog Website/i, "title names the site type for brand searches");
     assert.match(desc, /life\.ayushrai\.site/, "description names the domain");
+    assert.match(desc, /personal website/i, "description supports personal-website brand queries");
     assert.match(html, /property="og:site_name" content="life\.ayushrai\.site"/);
     assert.match(html, /<h1[^>]*>Ayush Rai<\/h1>/, "visible H1 unchanged");
+  });
+
+  check("MCP SDK CLI pages name life.ayushrai.site in titles", () => {
+    for (const [file, needle] of [
+      ["sites/mcp/index.html", /life\.ayushrai\.site MCP/i],
+      ["sites/sdk/index.html", /life\.ayushrai\.site SDK/i],
+      ["sites/cli/index.html", /life\.ayushrai\.site CLI/i],
+    ]) {
+      const html = read(file);
+      const title = extract(html, /<title>([^<]*)<\/title>/i);
+      assert.match(title, needle, `${file} title`);
+      assert.match(html, /rel="canonical"/);
+    }
   });
 
   check("developer pages name the product and use slashless canonicals", () => {
@@ -80,6 +95,9 @@ function main() {
       "sites/sandbox/index.html": "/sandbox",
       "sites/about/index.html": "/about",
       "sites/privacy/index.html": "/privacy",
+      "sites/mcp/index.html": "/mcp",
+      "sites/sdk/index.html": "/sdk",
+      "sites/cli/index.html": "/cli",
     };
     for (const [rel, urlPath] of Object.entries(pages)) {
       const html = read(rel);

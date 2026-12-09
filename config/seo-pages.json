@@ -393,12 +393,32 @@
       "file": "discovery/auth.md"
     },
     {
+      "path": "/cli",
+      "file": "sites/cli/index.html",
+      "title": "life.ayushrai.site CLI; Ayush Rai",
+      "description": "Official life-ayushrai CLI for the life.ayushrai.site API: ask, sandbox, and async jobs without writing a custom HTTP client."
+    },
+    {
       "path": "/developers",
-      "file": "sites/developers/index.html"
+      "file": "sites/developers/index.html",
+      "title": "life.ayushrai.site API; developer portal; Ayush Rai",
+      "description": "life.ayushrai.site API docs: free sandbox, OpenAPI, auth, MCP, SDK, and CLI for Ayush Rai's public knowledge base."
     },
     {
       "path": "/developers/deprecation",
       "file": "sites/developers/deprecation/index.html"
+    },
+    {
+      "path": "/mcp",
+      "file": "sites/mcp/index.html",
+      "title": "life.ayushrai.site MCP servers; Ayush Rai",
+      "description": "Official Model Context Protocol (MCP) servers for life.ayushrai.site: product and docs endpoints, Smithery listing, and registry cards."
+    },
+    {
+      "path": "/sdk",
+      "file": "sites/sdk/index.html",
+      "title": "life.ayushrai.site SDK; Ayush Rai",
+      "description": "Official SDKs for the life.ayushrai.site API: JavaScript/TypeScript (npm life-ayushrai), Python (PyPI life-ayushrai), and Go (life.ayushrai.site/sdk/go)."
     },
     {
       "path": "/docs",

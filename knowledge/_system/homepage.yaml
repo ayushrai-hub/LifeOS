@@ -19,11 +19,11 @@ name: Ayush Rai
 brand: "Life and Work Blog Website."
 
 # Search / social title (visible H1 stays `name`).
-seo_title: "Ayush Rai; Life and Work Blog Website"
+seo_title: "Ayush Rai; life.ayushrai.site Life and Work Blog Website"
 
 tagline: "Indie Builder (Engineer) shipping products, services, then AI Engineer designing and shipping production LLM applications, RAG systems, and evaluation pipelines."
 
-seo_description: "life.ayushrai.site is the Life and Work Blog Website of Ayush Rai, AI Engineer in Bhopal: LLM applications, RAG systems, evaluation pipelines, projects, and career notes."
+seo_description: "life.ayushrai.site is Ayush Rai's personal website and public knowledge base in Bhopal: LLM applications, RAG systems, evaluation pipelines, projects, career notes, and a free read-only API."
 
 intro:
   - "Personal knowledge system: what I ship, what broke, and what I would do differently. Evidence lives in the pages below. Start wherever curiosity points."

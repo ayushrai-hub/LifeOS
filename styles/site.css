@@ -843,33 +843,24 @@ samp {
   opacity: 0.9;
 }
 
-.home-find,
 .home-ask {
   margin: 1.25rem 0 0;
 }
 
-.home-find label,
 .home-ask label {
   display: block;
   margin-bottom: 0.35rem;
 }
 
-.home-find input[type="search"],
 .home-ask input[type="search"] {
   font: inherit;
   width: min(100%, 28rem);
   margin-right: 0.5rem;
 }
 
-.home-find button,
 .home-ask button {
   margin-top: 0.35rem;
   margin-right: 0.35rem;
-}
-
-.home-find-hint {
-  margin: 0.35rem 0 0;
-  font-size: var(--text-small);
 }
 
 .site-search-page {

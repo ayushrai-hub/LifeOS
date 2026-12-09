@@ -176,8 +176,18 @@ const CASES = [
   },
   {
     q: "What is MCP?",
-    expectPathIncludes: "/developers",
+    expectTop: "/mcp",
     note: "MCP docs",
+  },
+  {
+    q: "SDK",
+    expectTop: "/sdk",
+    note: "SDK page",
+  },
+  {
+    q: "CLI",
+    expectTop: "/cli",
+    note: "CLI page",
   },
   {
     q: "Show me GTM work",

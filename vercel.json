@@ -118,9 +118,7 @@
     { "source": "/versioning", "destination": "/developers/deprecation", "permanent": false },
     { "source": "/developer", "destination": "/developers", "permanent": true },
     { "source": "/api-docs", "destination": "/developers", "permanent": false },
-    { "source": "/docs/api", "destination": "/developers", "permanent": false },
-    { "source": "/sdk", "destination": "/developers#sdk", "permanent": false },
-    { "source": "/cli", "destination": "/developers#sdk", "permanent": false }
+    { "source": "/docs/api", "destination": "/developers", "permanent": false }
   ],
   "rewrites": [
     {
@@ -238,8 +236,15 @@
     { "source": "/oauth/authorize/", "destination": "/api/agent?op=authorize" },
     { "source": "/sdk/go", "destination": "/packages/life-go/vanity" },
     { "source": "/sdk/go/:path*", "destination": "/packages/life-go/vanity" },
-    { "source": "/mcp", "destination": "/mcp.json" },
-    { "source": "/mcp/", "destination": "/mcp.json" },
+    { "source": "/mcp", "destination": "/sites/mcp" },
+    { "source": "/mcp/", "destination": "/sites/mcp" },
+    { "source": "/mcp/index.md", "destination": "/sites/mcp/index.md" },
+    { "source": "/sdk", "destination": "/sites/sdk" },
+    { "source": "/sdk/", "destination": "/sites/sdk" },
+    { "source": "/sdk/index.md", "destination": "/sites/sdk/index.md" },
+    { "source": "/cli", "destination": "/sites/cli" },
+    { "source": "/cli/", "destination": "/sites/cli" },
+    { "source": "/cli/index.md", "destination": "/sites/cli/index.md" },
     { "source": "/mcp/product", "destination": "/api/mcp?surface=product" },
     { "source": "/mcp/product/", "destination": "/api/mcp?surface=product" },
     { "source": "/mcp/knowledge", "destination": "/api/mcp?surface=product" },

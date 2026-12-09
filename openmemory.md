@@ -27,6 +27,7 @@ Owner-canonical professional profile (2026-07-24): **Ayush Rai**, Bhopal; roles 
 - **Favicon:** `assets/icons/favicon.svg` (geometric A monogram, ink on paper); also mirrored at `/favicon.svg`; linked site-wide via `<link rel="icon">`
 - **Site chrome:** Fixed top-right Search + B/W theme toggle (`scripts/site-chrome.js` loads `scripts/site-search.js`, styles in `site.css`)
 - **Site search:** Build-time index `npm run build:search` ← `config/seo-pages.json` + portfolio + skills + `knowledge/search/aliases.json` → `sites/search/index.json` (+ `data/search-index.json`). Client scoring in `scripts/site-search.js` (panel via `/` or Search button; page at `/sites/search`). Tests: `npm run check:search`. No LLM.
+- **Agent developer surfaces:** `/developers` (API portal), `/mcp` (HTML MCP index; `/mcp.json` plugin map), `/sdk`, `/cli`. WebMCP tools in `scripts/webmcp.js` (ask, contact, search_site, list_public_pages, get_developer_docs). API errors always JSON on `/api|/v1|/mcp|/oauth|/agent|/a2a` paths.
 - **Inner pages:** Narrower reading measure (`--measure` ~48rem), document aesthetic (Georgia, blue links, no cards)
 - **Canonical resume:** `knowledge/career/resume/canonical.json` → `npm run build:resume` → `/resume` (HTML + print CSS + `Ayush_Rai_Resume.pdf`). Role-specific lenses remain under `sites/career/resumes/`
 - **AI resume:** `sites/career/resumes/ai.html` filled from canonical FoCDoT / Outlier / flagship projects

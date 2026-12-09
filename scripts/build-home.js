@@ -725,13 +725,6 @@ ${recentHtml || '          <li class="muted">Nothing published yet.</li>'}
     </footer>`
         : ""
     }
-    <form class="home-find" action="/sites/search" method="get" role="search">
-      <label for="home-find-query">Find on this site</label>
-      <input id="home-find-query" name="q" type="search" placeholder="Where is the story page?" autocomplete="off" enterkeyhint="search">
-      <button type="submit">Search</button>
-      <button type="button" data-site-search-open>Quick search</button>
-    </form>
-    <p class="muted home-find-hint">Keyword search across pages, projects, and skills. Press <kbd>/</kbd> anywhere. No LLM.</p>
     <form class="home-ask" action="/ask" method="get" toolname="ask_ayush_rai" tooldescription="Ask a question about Ayush Rai's public profile, projects, writing, and contact details.">
       <label for="agent-query">Ask this site</label>
       <input id="agent-query" name="query" type="search" toolparamdescription="Natural-language question about Ayush Rai.">

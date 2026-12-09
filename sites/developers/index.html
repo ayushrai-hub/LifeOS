@@ -3,27 +3,28 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>life.ayushrai.site API and developer portal; Ayush Rai</title>
-  <meta name="description" content="Developer portal for life.ayushrai.site: quickstart, sandbox, OpenAPI, and auth.">
+  <title>life.ayushrai.site API; developer portal; Ayush Rai</title>
+  <meta name="description" content="life.ayushrai.site API docs: free sandbox, OpenAPI, auth, MCP, SDK, and CLI for Ayush Rai's public knowledge base.">
   <meta name="author" content="Ayush Rai">
   <meta name="theme-color" content="#ffffff">
-  <meta property="og:title" content="life.ayushrai.site API and developer portal; Ayush Rai">
-  <meta property="og:description" content="Quickstart, sandbox, and API map for Ayush Rai's public site.">
+  <meta property="og:title" content="life.ayushrai.site API; developer portal; Ayush Rai">
+  <meta property="og:description" content="life.ayushrai.site API docs: free sandbox, OpenAPI, auth, MCP, SDK, and CLI.">
   <meta property="og:type" content="website">
   <meta property="og:url" content="https://life.ayushrai.site/developers">
   <meta property="og:image" content="https://life.ayushrai.site/assets/images/portraits/ayush-rai--workspace-2024.jpg">
   <link rel="canonical" href="https://life.ayushrai.site/developers">
   <link rel="alternate" type="text/markdown" href="https://life.ayushrai.site/developers/index.md">
   <link rel="icon" href="/assets/icons/favicon.svg" type="image/svg+xml">
-  <link rel="stylesheet" href="/styles/site.css?v=20261016">
+  <link rel="stylesheet" href="/styles/site.css?v=20261209a">
   <script defer src="/_vercel/insights/script.js"></script>
 </head>
 <body>
   <a class="skip-link" href="#content">Skip to content</a>
   <main id="content" class="page knowledge-page">
-    <h1>life.ayushrai.site developer portal</h1>
-    <p class="tagline">Read the public site from a script. Nothing here writes data.</p>
+    <h1>life.ayushrai.site API</h1>
+    <p class="tagline">Developer portal for the free, read-only life.ayushrai.site API. Nothing here writes data.</p>
     <p>Looking for a human page? Use <a href="/sites/search">site search</a> (press <kbd>/</kbd> anywhere) or open <a href="/about/story">Story</a>, <a href="/sites/projects-and-learning">Projects &amp; Learning</a>, or <a href="/sites/contact">Contact</a>.</p>
+    <p><a href="/mcp">MCP</a> · <a href="/sdk">SDK</a> · <a href="/cli">CLI</a> · <a href="/openapi.json">OpenAPI</a> · <a href="/api/v1/sandbox/">Sandbox</a> · <a href="/auth.md">Auth</a></p>
 
     <section aria-labelledby="quickstart">
       <h2 id="quickstart">Quickstart</h2>
@@ -48,8 +49,14 @@ curl -sS https://life.ayushrai.site/api/v1/sandbox</code></pre>
   -d '{"queries":["Who is Ayush Rai?","projects"]}'</code></pre>
     </section>
 
+    <section aria-labelledby="errors">
+      <h2 id="errors">Errors</h2>
+      <p>API failures return JSON with <code>error.code</code>, <code>error.message</code>, <code>error.status</code>, <code>error.hint</code>, and links to docs. Unknown <code>/api</code>, <code>/v1</code>, <code>/mcp</code>, <code>/oauth</code>, and <code>/agent</code> paths never return HTML error pages. Clients that Prefer <code>application/problem+json</code> receive an RFC 9457-shaped body.</p>
+    </section>
+
     <section aria-labelledby="mcp">
       <h2 id="mcp">MCP</h2>
+      <p>Human index: <a href="/mcp">life.ayushrai.site MCP servers</a>. Plugin map: <a href="/mcp.json"><code>/mcp.json</code></a>.</p>
       <ul class="related-links">
         <li><a href="/mcp/product">Product server</a> for profile, contact, search, and booking links (<a href="/mcp/knowledge">/mcp/knowledge</a> alias).</li>
         <li><a href="/mcp/docs">Docs server</a> for the public page index.</li>
@@ -66,7 +73,7 @@ curl -sS https://life.ayushrai.site/api/v1/sandbox</code></pre>
 
     <section aria-labelledby="sdk">
       <h2 id="sdk">SDK and CLI</h2>
-      <p>Official CLI and dual-language SDK live under <a href="https://github.com/ayushrai-hub/LifeOS/tree/main/packages/life-ayushrai">packages/life-ayushrai</a> (npm + <code>life-ayushrai</code> CLI) and <a href="https://github.com/ayushrai-hub/LifeOS/tree/main/packages/life_ayushrai">packages/life_ayushrai</a> (PyPI). Both set <code>homepage</code> to <code>https://life.ayushrai.site/</code>. Publish via the GitHub Action <code>Publish SDK packages</code> after setting repository secrets <code>NPM_TOKEN</code> and <code>PYPI_TOKEN</code>.</p>
+      <p>Dedicated pages: <a href="/sdk">life.ayushrai.site SDK</a> and <a href="/cli">life.ayushrai.site CLI</a>. Source packages live under <a href="https://github.com/ayushrai-hub/LifeOS/tree/main/packages/life-ayushrai">packages/life-ayushrai</a> (npm + <code>life-ayushrai</code> CLI) and <a href="https://github.com/ayushrai-hub/LifeOS/tree/main/packages/life_ayushrai">packages/life_ayushrai</a> (PyPI). Both set <code>homepage</code> to <code>https://life.ayushrai.site/</code>. Publish via the GitHub Action <code>Publish SDK packages</code> after setting repository secrets <code>NPM_TOKEN</code> and <code>PYPI_TOKEN</code>.</p>
       <p>The Go SDK is published as a Go module at <a href="/sdk/go"><code>life.ayushrai.site/sdk/go</code></a> (<a href="https://github.com/ayushrai-hub/LifeOS/tree/main/packages/life-go">source</a>). The npm and PyPI packages are built and tested in the repository and are published once registry credentials are configured.</p>
       <pre><code>go get life.ayushrai.site/sdk/go
 npm install life-ayushrai

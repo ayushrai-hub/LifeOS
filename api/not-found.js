@@ -13,10 +13,34 @@ module.exports = function notFound(req, res) {
     '</sitemap.xml>; rel="sitemap", </llms.txt>; rel="describedby", </index.md>; rel="alternate"; type="text/markdown"'
   );
 
-  const wantsJson = /application\/(json|problem\+json)/i.test(accept) && !/text\/html/i.test(accept);
+  const wantsProblem = /application\/problem\+json/i.test(accept);
+  const wantsJson =
+    wantsProblem ||
+    (/application\/json/i.test(accept) && !/text\/html/i.test(accept));
+  // API and agent paths always return structured JSON errors (never HTML), even when
+  // a browser Accept header prefers text/html.
   if (API_PATH.test(missing) || wantsJson) {
-    res.setHeader("Content-Type", "application/json; charset=utf-8");
-    res.status(404).json(errorBody("not_found", `No API resource at ${missing}.`, 404));
+    const body = errorBody("not_found", `No API resource at ${missing}.`, 404);
+    res.setHeader(
+      "Content-Type",
+      wantsProblem
+        ? "application/problem+json; charset=utf-8"
+        : "application/json; charset=utf-8"
+    );
+    if (wantsProblem) {
+      res.status(404).json({
+        type: "https://life.ayushrai.site/developers/#errors",
+        title: body.error.code,
+        status: 404,
+        detail: body.error.message,
+        code: body.error.code,
+        hint: body.error.hint,
+        docs: body.error.docs,
+        auth: body.error.auth,
+      });
+      return;
+    }
+    res.status(404).json(body);
     return;
   }
 

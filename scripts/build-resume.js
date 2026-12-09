@@ -237,7 +237,7 @@ ${JSON.stringify(
 </head>
 <body class="resume-page">
   <a class="skip-link" href="#resume">Skip to resume</a>
-  <div class="resume-shell">
+  <main class="resume-shell">
     <header class="resume-toolbar no-print">
       <p class="resume-toolbar__brand"><a href="/">life.ayushrai.site</a> · Resume</p>
       <p class="resume-toolbar__actions">
@@ -279,7 +279,7 @@ ${projectsHtml(data.projects)}
 ${educationHtml(data.education)}
       </section>
     </article>
-  </div>
+  </main>
   <script>
     (function () {
       var btn = document.getElementById("resume-print");
@@ -555,31 +555,31 @@ async function main() {
   const pdfAbs = path.join(ROOT, pdfRel);
 
   if (CHECK) {
-    for (const [rel, expected] of [
-      [htmlRel, html],
-      [mdRel, md],
-    ]) {
-      if (!fs.existsSync(path.join(ROOT, rel))) {
-        console.error(`Missing ${rel}`);
-        process.exit(1);
-      }
-      if (read(rel) !== expected) {
-        console.error(`${rel} is stale. Run: node scripts/build-resume.js`);
-        process.exit(1);
-      }
+    if (!fs.existsSync(path.join(ROOT, mdRel)) || read(mdRel) !== md) {
+      console.error(`${mdRel} is stale. Run: node scripts/build-resume.js`);
+      process.exit(1);
+    }
+    if (!fs.existsSync(path.join(ROOT, htmlRel))) {
+      console.error(`Missing ${htmlRel}`);
+      process.exit(1);
+    }
+    // Head meta may be adjusted by scripts/seo/apply-meta.js; compare <main> only.
+    const existingMain = (read(htmlRel).match(/<main\b[^>]*>([\s\S]*?)<\/main>/i) || [])[1] || "";
+    const expectedMain = (html.match(/<main\b[^>]*>([\s\S]*?)<\/main>/i) || [])[1] || "";
+    if (existingMain !== expectedMain) {
+      console.error(`${htmlRel} main content is stale. Run: node scripts/build-resume.js`);
+      process.exit(1);
     }
     if (!fs.existsSync(pdfAbs)) {
       console.error(`Missing ${pdfRel}`);
       process.exit(1);
     }
     const probe = flatText(data);
-    // Ensure PDF is non-trivial and was produced for this content set
     const size = fs.statSync(pdfAbs).size;
     if (size < 2000) {
       console.error(`${pdfRel} looks empty`);
       process.exit(1);
     }
-    // Soft content check via required substrings listed beside the build
     const must = ["Ayush Rai", "FoCDoT", "SpiderWeb", "RevenueRoles", "Adaptive RAG", "8.47"];
     for (const m of must) {
       if (!probe.includes(m)) {

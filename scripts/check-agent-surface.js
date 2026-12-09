@@ -199,11 +199,12 @@ async function main() {
     assert.ok(!home.includes("FAQPage"), "FAQPage JSON-LD removed (not visible on page)");
     assert.match(home, /"@type": "Person"/);
     assert.match(home, /"@type": "WebSite"/);
-    assert.match(read("scripts/site-chrome.js"), /document\.modelContext/);
-    assert.match(read("scripts/site-chrome.js"), /navigator\.modelContext/);
-    assert.match(read("scripts/webmcp.js"), /document\.modelContext\.registerTool|ctx\.registerTool/);
+    assert.match(read("scripts/site-chrome.js"), /loadWebmcp|webmcp\.js/);
+    assert.match(read("scripts/webmcp.js"), /document\.modelContext/);
+    assert.match(read("scripts/webmcp.js"), /navigator\.modelContext/);
+    assert.match(read("scripts/webmcp.js"), /registerTool/);
     assert.match(home, /src="\/scripts\/webmcp\.js"/);
-    assert.match(home, /Life and Work Blog Website/);
+    assert.match(home, /life\.ayushrai\.site personal website|Life and Work Blog Website/);
     assert.match(home, /smithery\.ai\/servers\/ayushrai0211\/life-ayushrai/);
     assert.match(home, /href="\/openapi\.json"/);
     assert.match(home, /href="\/auth\.md"/);
@@ -418,6 +419,48 @@ async function main() {
     assert.ok(payload.error.hint, "JSON errors carry a resolution hint");
   });
 
+  const missingProblem = await invoke(notFound, {
+    url: "/api/not-found?path=api/v1/nope",
+    query: { path: "api/v1/nope" },
+    headers: { accept: "application/problem+json" },
+  });
+  check("problem+json 404 on API paths", () => {
+    assert.equal(missingProblem.statusCode, 404);
+    assert.match(missingProblem.headers["content-type"], /application\/problem\+json/);
+    const payload = JSON.parse(missingProblem.body);
+    assert.equal(payload.status, 404);
+    assert.equal(payload.code, "not_found");
+    assert.ok(payload.hint);
+  });
+
+  check("WebMCP registers search and catalog tools", () => {
+    const src = read("scripts/webmcp.js");
+    for (const name of [
+      "ask_ayush_rai",
+      "get_public_contact",
+      "search_site",
+      "list_public_pages",
+      "get_developer_docs",
+    ]) {
+      assert.match(src, new RegExp(`name:\\s*"${name}"`));
+    }
+    assert.match(src, /document\.modelContext/);
+    assert.match(src, /navigator\.modelContext/);
+    assert.match(src, /readOnlyHint:\s*true/);
+  });
+
+  check("MCP SDK CLI HTML indexes exist", () => {
+    for (const rel of ["sites/mcp/index.html", "sites/sdk/index.html", "sites/cli/index.html"]) {
+      const html = read(rel);
+      assert.match(html, /life\.ayushrai\.site/);
+      assert.match(html, /<h1>/);
+      assert.match(html, /rel="canonical"/);
+    }
+    assert.match(read("sites/mcp/index.html"), /MCP servers/);
+    assert.match(read("sites/sdk/index.html"), /SDK/);
+    assert.match(read("sites/cli/index.html"), /CLI/);
+  });
+
   check("JSON error bodies include resolution hints", () => {
     const { errorBody } = require("../agent/http");
     for (const code of ["not_found", "method_not_allowed", "invalid_batch", "batch_too_large", "job_not_found", "unknown_code"]) {
@@ -607,7 +650,9 @@ async function main() {
     assert.equal(config.services, undefined, "single-project deploy; no Vercel services key");
     const rewrite = (src) => config.rewrites.find((item) => item.source === src);
     assert.equal(rewrite("/oauth/register").destination, "/api/agent?op=register");
-    assert.equal(rewrite("/mcp").destination, "/mcp.json");
+    assert.equal(rewrite("/mcp").destination, "/sites/mcp");
+    assert.equal(rewrite("/sdk").destination, "/sites/sdk");
+    assert.equal(rewrite("/cli").destination, "/sites/cli");
     assert.equal(rewrite("/a2a/").destination, "/api/a2a");
     const markdownMiss = config.rewrites.find(
       (item) => item.source === "/:path(.*)" && Array.isArray(item.has)
@@ -616,7 +661,7 @@ async function main() {
     assert.equal(markdownMiss.has[0].value, "text/markdown");
     assert.equal(rewrite("/api/v1/:path*").destination, "/api/not-found?path=api/v1/:path*");
     const redirect = (src) => config.redirects.find((item) => item.source === src);
-    for (const src of ["/developer", "/api-docs", "/docs/api", "/sdk", "/cli", "/deprecation", "/versioning"]) {
+    for (const src of ["/developer", "/api-docs", "/docs/api", "/deprecation", "/versioning"]) {
       assert.ok(redirect(src), `missing redirect ${src}`);
     }
     assert.ok(read("sites/developers/deprecation/index.html").includes("Deprecation: @1792195200"));

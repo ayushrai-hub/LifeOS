@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>life.ayushrai.site CLI; Ayush Rai</title>
+  <meta name="description" content="Official life-ayushrai CLI for the life.ayushrai.site API: ask, sandbox, and async jobs without writing a custom HTTP client.">
+  <meta name="author" content="Ayush Rai">
+  <link rel="canonical" href="https://life.ayushrai.site/cli">
+  <link rel="icon" href="/assets/icons/favicon.svg" type="image/svg+xml">
+  <meta property="og:title" content="life.ayushrai.site CLI; Ayush Rai">
+  <meta property="og:description" content="Official CLI for the life.ayushrai.site API (npm and PyPI package life-ayushrai).">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://life.ayushrai.site/cli">
+  <meta property="og:image" content="https://life.ayushrai.site/assets/images/portraits/ayush-rai--workspace-2024.jpg">
+  <meta name="twitter:card" content="summary">
+  <meta name="twitter:title" content="life.ayushrai.site CLI; Ayush Rai">
+  <meta name="twitter:description" content="Official CLI for the life.ayushrai.site API (npm and PyPI package life-ayushrai).">
+  <script>
+    (function () {
+      try {
+        if (localStorage.getItem("theme") === "dark") {
+          document.documentElement.setAttribute("data-theme", "dark");
+        }
+      } catch (e) {}
+    })();
+  </script>
+  <link rel="stylesheet" href="/styles/site.css?v=20261209a">
+  <script defer src="/_vercel/insights/script.js"></script>
+</head>
+<body>
+  <a class="skip-link" href="#content">Skip to content</a>
+  <main id="content" class="page knowledge-page">
+    <nav class="section-label" aria-label="Breadcrumb"><a href="/">Home</a> / <a href="/developers/">Developers</a> / CLI</nav>
+    <h1>life.ayushrai.site CLI</h1>
+    <p class="tagline">Command-line client for the free, read-only life.ayushrai.site API.</p>
+    <p>The official CLI binary name is <code>life-ayushrai</code>. It ships with the JavaScript SDK (<a href="/sdk">/sdk</a>) and the Python package of the same name.</p>
+
+    <section aria-labelledby="install">
+      <h2 id="install">Install</h2>
+      <pre><code>npm install -g life-ayushrai
+# or without a global install:
+npx life-ayushrai --help
+
+pip install life-ayushrai
+life-ayushrai --help</code></pre>
+      <p class="muted">Until the npm and PyPI packages are published with registry tokens, run from source:</p>
+      <pre><code>git clone https://github.com/ayushrai-hub/LifeOS.git
+cd LifeOS/packages/life-ayushrai
+node bin/life.js ask "Who is Ayush Rai?"</code></pre>
+    </section>
+
+    <section aria-labelledby="commands">
+      <h2 id="commands">Commands</h2>
+      <pre><code>life-ayushrai ask "Who is Ayush Rai?"
+life-ayushrai sandbox
+life-ayushrai job "Who is Ayush Rai?" projects</code></pre>
+      <p>These call <code>/ask</code>, <code>/api/v1/sandbox</code>, and <code>/api/v1/jobs</code>. No paid key is required for the public-read surface. Self-serve bearer registration is documented in <a href="/auth.md">auth.md</a>.</p>
+    </section>
+
+    <section aria-labelledby="related">
+      <h2 id="related">Related</h2>
+      <ul class="related-links">
+        <li><a href="/sdk">life.ayushrai.site SDK</a></li>
+        <li><a href="/developers/">API developer portal</a></li>
+        <li><a href="/openapi.json">OpenAPI</a></li>
+        <li><a href="/mcp">MCP servers</a></li>
+        <li><a href="https://github.com/ayushrai-hub/LifeOS/tree/main/packages/life-ayushrai" rel="noopener noreferrer">CLI source</a></li>
+      </ul>
+    </section>
+
+    <p class="foot"><a href="/">Home</a> · <a href="/developers/">Developers</a> · <a href="/sdk">SDK</a></p>
+  </main>
+  <script src="/scripts/site-chrome.js" defer></script>
+</body>
+</html>

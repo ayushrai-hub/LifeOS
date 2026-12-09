@@ -85,61 +85,12 @@
     });
   }
 
-  function registerModelTools() {
-    if (window.__lifeWebmcp) return;
-    window.__lifeWebmcp = true;
-    var tools = [
-      {
-        name: "ask_ayush_rai",
-        description:
-          "Ask a question about Ayush Rai's public profile, projects, writing, and contact details. Returns the JSON answer from GET /ask.",
-        inputSchema: {
-          type: "object",
-          properties: {
-            query: {
-              type: "string",
-              description: "Natural-language question about Ayush Rai.",
-            },
-          },
-          required: ["query"],
-        },
-        annotations: {
-          readOnlyHint: true,
-          openWorldHint: false,
-          destructiveHint: false,
-        },
-        execute: async function (input) {
-          var query = input && input.query ? input.query : "";
-          var response = await fetch("/ask?query=" + encodeURIComponent(query));
-          return response.json();
-        },
-      },
-      {
-        name: "get_public_contact",
-        description:
-          "Return Ayush Rai's published email, phone, and booking links from the public /ask catalog.",
-        inputSchema: { type: "object", properties: {} },
-        annotations: {
-          readOnlyHint: true,
-          openWorldHint: false,
-          destructiveHint: false,
-        },
-        execute: async function () {
-          var response = await fetch(
-            "/ask?query=" + encodeURIComponent("How do I contact Ayush Rai?")
-          );
-          return response.json();
-        },
-      },
-    ];
-
-    if (document.modelContext && typeof document.modelContext.registerTool === "function") {
-      for (var i = 0; i < tools.length; i++) document.modelContext.registerTool(tools[i]);
-      return;
-    }
-    if (navigator.modelContext && typeof navigator.modelContext.registerTool === "function") {
-      for (var j = 0; j < tools.length; j++) navigator.modelContext.registerTool(tools[j]);
-    }
+  function loadWebmcp() {
+    if (window.__lifeWebmcp || document.querySelector('script[src*="webmcp.js"]')) return;
+    var s = document.createElement("script");
+    s.src = "/scripts/webmcp.js?v=20261209a";
+    s.defer = true;
+    document.head.appendChild(s);
   }
 
   function loadSiteSearch() {
@@ -154,7 +105,7 @@
     ensureChrome();
     applyTheme(getTheme());
     bindToggle();
-    registerModelTools();
+    loadWebmcp();
     loadSiteSearch();
   }
 

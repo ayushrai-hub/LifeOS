@@ -32,7 +32,6 @@ Classification of public navigation and developer surfaces on life.ayushrai.site
 ## Search entry points
 
 - Door: **Search** on homepage
-- Form: **Find on this site** on homepage
 - Chrome: **Search** button (all pages with site chrome)
 - Keyboard: `/` opens panel; Esc closes
 - Page: `/sites/search?q=…`

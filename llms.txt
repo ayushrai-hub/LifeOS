@@ -72,13 +72,16 @@ Do not use this site to send messages as Ayush, to collect secrets, or to answer
 
 ## Developer resources for life.ayushrai.site
 
-- [life.ayushrai.site developer portal](https://life.ayushrai.site/developers): quickstart, sandbox, SDK and CLI
-- [life.ayushrai.site OpenAPI spec](https://life.ayushrai.site/openapi.json): machine-readable API contract
+- [life.ayushrai.site API developer portal](https://life.ayushrai.site/developers): quickstart, sandbox, OpenAPI, auth
+- [life.ayushrai.site OpenAPI spec](https://life.ayushrai.site/openapi.json): machine-readable API contract (typed JSON errors)
+- [life.ayushrai.site MCP servers](https://life.ayushrai.site/mcp): human index for product and docs MCP
+- [life.ayushrai.site MCP plugin map](https://life.ayushrai.site/mcp.json): machine-readable MCP server URLs
+- [life.ayushrai.site SDK](https://life.ayushrai.site/sdk): JavaScript, Python, and Go clients
+- [life.ayushrai.site CLI](https://life.ayushrai.site/cli): `life-ayushrai` command-line client
 - [life.ayushrai.site auth guide](https://life.ayushrai.site/auth.md): public-read bearer flow
 - [Self-serve client registration](https://life.ayushrai.site/oauth/register): POST JSON (RFC 7591), free and instant
-- [API sandbox](https://life.ayushrai.site/api/v1/sandbox.md): zero-auth endpoint docs
-- [Async jobs API](https://life.ayushrai.site/api/v1/jobs.md): 202 Accepted + Location polling
-- [MCP servers](https://life.ayushrai.site/mcp): product and docs MCP endpoints
+- [API sandbox](https://life.ayushrai.site/api/v1/sandbox/): zero-auth catalog (`X-Sandbox: true`)
+- [Async jobs API](https://life.ayushrai.site/api/v1/jobs/): 202 Accepted + Location polling
 - [Smithery MCP listing](https://smithery.ai/servers/ayushrai0211/life-ayushrai): `ayushrai0211/life-ayushrai`
 - [Official MCP Registry listing](https://registry.modelcontextprotocol.io/v0/servers?search=site.ayushrai.life): `site.ayushrai.life/product`, `site.ayushrai.life/docs`
 - [Agent view](https://life.ayushrai.site/?mode=agent): HTML index of endpoints and auth (`&format=json` for JSON)
