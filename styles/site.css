@@ -999,51 +999,7 @@ html.site-search-open {
   overflow: hidden;
 }
 
-/* ── Publication chrome & editorial surfaces ─────────────────────────── */
-
-.pub-nav {
-  position: sticky;
-  top: 0;
-  z-index: 40;
-  display: flex;
-  flex-wrap: wrap;
-  gap: 0.35rem 1rem;
-  align-items: baseline;
-  padding: 0.65rem var(--page-pad-x);
-  margin: 0;
-  background: var(--color-chrome-bg);
-  border-bottom: 1px solid var(--color-border);
-  backdrop-filter: blur(8px);
-  font-family: var(--font-ui);
-  font-size: var(--text-small);
-  letter-spacing: 0.02em;
-}
-
-.pub-nav a {
-  color: var(--color-text);
-  text-decoration: none;
-  border-bottom: 1px solid transparent;
-}
-
-.pub-nav a:hover {
-  color: var(--color-link);
-  border-bottom-color: var(--color-link);
-}
-
-.pub-nav a[aria-current="page"] {
-  border-bottom-color: var(--color-border-strong);
-}
-
-.pub-nav__brand {
-  font-family: var(--font-display);
-  font-weight: 600;
-  margin-right: 0.5rem;
-  letter-spacing: -0.01em;
-}
-
-.pub-nav__spacer {
-  flex: 1 1 auto;
-}
+/* ── Editorial surfaces (no site-wide top nav; only Search + theme) ─── */
 
 .kicker {
   font-family: var(--font-ui);

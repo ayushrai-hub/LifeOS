@@ -48,49 +48,6 @@
     }
   }
 
-  var PUB_LINKS = [
-    { href: "/", label: "Ayush Rai", brand: true },
-    { href: "/sites/projects-and-learning", label: "Projects" },
-    { href: "/sites/skills", label: "Skills" },
-    { href: "/articles", label: "Articles" },
-    { href: "/sites/learning", label: "Learning" },
-    { href: "/about", label: "About" },
-    { href: "/resume", label: "Resume" },
-    { href: "/sites/contact", label: "Contact" },
-  ];
-
-  function ensurePubNav() {
-    if (document.querySelector(".pub-nav")) return;
-    var nav = document.createElement("nav");
-    nav.className = "pub-nav";
-    nav.setAttribute("aria-label", "Publication");
-    var path = (window.location && window.location.pathname) || "/";
-    for (var i = 0; i < PUB_LINKS.length; i++) {
-      var item = PUB_LINKS[i];
-      var a = document.createElement("a");
-      a.href = item.href;
-      a.textContent = item.label;
-      if (item.brand) a.className = "pub-nav__brand";
-      if (
-        item.href !== "/" &&
-        (path === item.href || path.indexOf(item.href + "/") === 0)
-      ) {
-        a.setAttribute("aria-current", "page");
-      }
-      if (item.href === "/" && (path === "/" || path === "")) {
-        a.setAttribute("aria-current", "page");
-      }
-      nav.appendChild(a);
-      if (item.brand) {
-        var spacer = document.createElement("span");
-        spacer.className = "pub-nav__spacer";
-        spacer.setAttribute("aria-hidden", "true");
-        nav.appendChild(spacer);
-      }
-    }
-    document.body.insertBefore(nav, document.body.firstChild);
-  }
-
   function ensureChrome() {
     var existing = document.querySelector(".site-chrome");
     if (existing) {
@@ -145,7 +102,6 @@
   }
 
   function start() {
-    ensurePubNav();
     ensureChrome();
     applyTheme(getTheme());
     bindToggle();
