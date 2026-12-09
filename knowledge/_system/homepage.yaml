@@ -39,12 +39,14 @@ doors_nav:
   - resume
   - contact
   - search
+  - other
 
 # Root-absolute paths so links work when the homepage is served at / (canonical).
 doors:
   about: "/about"
   story: "/about/story"
   search: "/sites/search"
+  other: "/other"
   work: "/sites/work"
   conferences: "/sites/conferences"
   interests: "/sites/interests"

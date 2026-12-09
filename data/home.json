@@ -12,6 +12,7 @@
     "about": "/about",
     "story": "/about/story",
     "search": "/sites/search",
+    "other": "/other",
     "work": "/sites/work",
     "conferences": "/sites/conferences",
     "interests": "/sites/interests",
@@ -60,7 +61,8 @@
     "story",
     "resume",
     "contact",
-    "search"
+    "search",
+    "other"
   ],
   "current_focus": [
     {

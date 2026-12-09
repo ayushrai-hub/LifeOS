@@ -1,0 +1,229 @@
+{
+  "id": "other.directory",
+  "title": "Other",
+  "slug": "other",
+  "updated": "2026-12-09",
+  "intro": "Everything that used to crowd the homepage doors, plus a few standalone resources. The homepage stays short; this page is the full directory. Each link is a real page on this site.",
+  "categories": [
+    {
+      "id": "engineering-indexes",
+      "label": "Engineering indexes",
+      "entries": [
+        {
+          "title": "Projects (repository index)",
+          "href": "/sites/projects",
+          "description": "Short index of public repositories. Full case studies with problem, approach, and Loom walkthroughs live on Projects and Learning."
+        },
+        {
+          "title": "Products",
+          "href": "/sites/products",
+          "description": "Product work framed by problems and shipped surfaces. Detailed write-ups point back to Projects and Learning case studies."
+        },
+        {
+          "title": "Engineering",
+          "href": "/sites/engineering",
+          "description": "Backend and systems notes: Python, FastAPI, APIs, and production AI infrastructure, with links into the deeper project pages."
+        },
+        {
+          "title": "Artificial Intelligence",
+          "href": "/sites/ai",
+          "description": "LLM applications, RAG systems, evaluation pipelines, and agent experiments, linked to the public evidence behind them."
+        },
+        {
+          "title": "Machine Learning",
+          "href": "/sites/ml",
+          "description": "Models, data, and experiments with public evidence rather than a generic skills dump."
+        },
+        {
+          "title": "Research",
+          "href": "/sites/research",
+          "description": "Research index that separates questions, experiments, and cautious claims from settled facts."
+        },
+        {
+          "title": "Open Source",
+          "href": "/sites/open-source",
+          "description": "Public repositories and open-source contributions collected in one place."
+        },
+        {
+          "title": "Systems",
+          "href": "/sites/systems",
+          "description": "Notes on how systems are designed, operated, and fail."
+        }
+      ]
+    },
+    {
+      "id": "learning-reading",
+      "label": "Learning and reading",
+      "entries": [
+        {
+          "title": "Learning",
+          "href": "/sites/learning",
+          "description": "What is being studied, practiced, and applied, tied to public evidence where it exists."
+        },
+        {
+          "title": "Currently reading",
+          "href": "/sites/currently-reading",
+          "description": "What is on the desk right now, with notes on what is being learned and built from it."
+        },
+        {
+          "title": "Reading",
+          "href": "/sites/reading",
+          "description": "Books, papers, and notes from reading over time."
+        },
+        {
+          "title": "Books",
+          "href": "/sites/books",
+          "description": "Reading list and book notes curated for this knowledge base."
+        },
+        {
+          "title": "Knowledge domains",
+          "href": "/sites/domains",
+          "description": "Domain index for topics studied, practiced, and documented in the personal knowledge system."
+        },
+        {
+          "title": "Autonomous AI",
+          "href": "/sites/autonomous-ai",
+          "description": "Notes on Grokbot, Hermes Agent, OpenClaw, and small language models. Current exploration, not a shipped product."
+        },
+        {
+          "title": "Conferences",
+          "href": "/sites/conferences",
+          "description": "Conference log: sessions, meetings, and what was learned when notes exist."
+        }
+      ]
+    },
+    {
+      "id": "writing-career",
+      "label": "Writing and career",
+      "entries": [
+        {
+          "title": "Writing",
+          "href": "/sites/writing",
+          "description": "Hub for durable essays and careful notes. Published pieces with permanent URLs live under Articles."
+        },
+        {
+          "title": "Blog",
+          "href": "/sites/blog",
+          "description": "Dated posts on engineering, AI systems, and related notes."
+        },
+        {
+          "title": "Notes",
+          "href": "/sites/notes",
+          "description": "Evergreen and working notes from the knowledge system."
+        },
+        {
+          "title": "Career",
+          "href": "/sites/career",
+          "description": "Work history, resume lenses, and career evidence for an AI Engineer based in Bhopal."
+        },
+        {
+          "title": "Resumes",
+          "href": "/sites/career/resumes",
+          "description": "Role-specific resume versions. The canonical ATS resume and PDF remain at /resume."
+        },
+        {
+          "title": "Certifications",
+          "href": "/sites/certifications",
+          "description": "Credentials with evidence, not decorative badges."
+        },
+        {
+          "title": "Portfolios",
+          "href": "/sites/portfolios",
+          "description": "Faceted portfolios across crafts and domains in the public work."
+        },
+        {
+          "title": "Timeline",
+          "href": "/sites/timeline",
+          "description": "Chronology of public work, learning, and career evidence."
+        },
+        {
+          "title": "Impact",
+          "href": "/sites/impact",
+          "description": "Outcomes that can be pointed to with public evidence only."
+        },
+        {
+          "title": "Speaking",
+          "href": "/sites/speaking",
+          "description": "Talks, presentations, and teaching sessions when they are documented."
+        }
+      ]
+    },
+    {
+      "id": "life-community",
+      "label": "Life and community",
+      "entries": [
+        {
+          "title": "Interests",
+          "href": "/sites/interests",
+          "description": "What happens beyond client and product work: fitness, travel, reading, writing, and ongoing personal projects."
+        },
+        {
+          "title": "Influences",
+          "href": "/sites/influences",
+          "description": "People whose work is studied across society, business, and leadership, with sources."
+        },
+        {
+          "title": "Communities",
+          "href": "/sites/communities",
+          "description": "Groups, events, and communities where there is a public record of showing up."
+        },
+        {
+          "title": "Leadership",
+          "href": "/sites/leadership",
+          "description": "Teams, mentoring, and standards shown in practice."
+        },
+        {
+          "title": "Management",
+          "href": "/sites/management",
+          "description": "Operating cadence, process, and delivery notes."
+        },
+        {
+          "title": "Business",
+          "href": "/sites/business",
+          "description": "Notes on how products create value and how businesses work."
+        },
+        {
+          "title": "Fitness",
+          "href": "/sites/fitness",
+          "description": "Training, habits, and what actually stuck."
+        },
+        {
+          "title": "Gallery",
+          "href": "/sites/gallery",
+          "description": "Photographs and visual notes documenting people, places, and work."
+        }
+      ]
+    },
+    {
+      "id": "site-agents",
+      "label": "Site and agent resources",
+      "entries": [
+        {
+          "title": "Developers",
+          "href": "/developers",
+          "description": "API portal: sandbox, OpenAPI, auth, MCP, SDK, CLI, and deprecation policy for the free read-only API."
+        },
+        {
+          "title": "MCP servers",
+          "href": "/mcp",
+          "description": "Official Model Context Protocol product and docs endpoints for this site."
+        },
+        {
+          "title": "SDK",
+          "href": "/sdk",
+          "description": "Official JavaScript, Python, and Go clients for the public API."
+        },
+        {
+          "title": "CLI",
+          "href": "/cli",
+          "description": "Official life-ayushrai command-line client for ask, sandbox, and jobs."
+        },
+        {
+          "title": "Privacy",
+          "href": "/privacy",
+          "description": "How theme preference, analytics, and traffic classification work on this static site."
+        }
+      ]
+    }
+  ]
+}

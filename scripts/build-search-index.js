@@ -144,6 +144,15 @@ const EXTRA_DOCS = [
     type: "page",
     keywords: ["articles", "writing", "blog"],
   },
+  {
+    id: "other",
+    path: "/other",
+    title: "Other",
+    description: "Directory of secondary pages kept off the minimal homepage.",
+    body: "other directory secondary pages archive index sitemap browsing",
+    type: "page",
+    keywords: ["other", "directory", "index"],
+  },
 ];
 
 function read(rel) {

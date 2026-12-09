@@ -29,8 +29,8 @@ html {
 
 :root {
   /* Black, white, and classic link blue (not multicolour) */
-  --color-bg: #ffffff;
-  --color-bg-subtle: #fafafa;
+  --color-bg: #f7f7f4;
+  --color-bg-subtle: #f0f0ec;
   --color-text: #111111;
   --color-text-muted: #555555;
   --color-border: #dddddd;
@@ -38,11 +38,17 @@ html {
   --color-link: #0000ee;
   --color-link-visited: #551a8b;
   --color-focus: #0b57d0;
-  --color-chrome-bg: rgba(255, 255, 255, 0.92);
+  --color-chrome-bg: rgba(247, 247, 244, 0.94);
   --color-chrome-border: #dddddd;
   --color-button-bg: #111111;
   --color-button-text: #ffffff;
   --color-rule: #111111;
+
+  /* Technical-paper dotted grid (radial-gradient, no image assets) */
+  --dot-size: 1px;
+  --dot-spacing: 22px;
+  --dot-color: #b8b8b0;
+  --dot-opacity: 0.45;
 
   /* Distinctive editorial stack (no Inter/Roboto/system-ui default look) */
   --font-display: "Iowan Old Style", "Palatino Linotype", Palatino, "Book Antiqua", Georgia, serif;
@@ -93,6 +99,8 @@ html[data-theme="dark"] {
   --color-button-bg: #f2f2f2;
   --color-button-text: #111111;
   --color-rule: #f2f2f2;
+  --dot-color: #6a6a6a;
+  --dot-opacity: 0.35;
 }
 
 html[data-theme="dark"] pre,
@@ -111,7 +119,15 @@ html[data-theme="dark"] .draft-banner {
 body {
   margin: 0;
   padding: 0;
-  background: var(--color-bg);
+  background-color: var(--color-bg);
+  background-image: radial-gradient(
+    circle,
+    color-mix(in srgb, var(--dot-color) calc(var(--dot-opacity) * 100%), transparent) var(--dot-size),
+    transparent var(--dot-size)
+  );
+  background-size: var(--dot-spacing) var(--dot-spacing);
+  background-repeat: repeat;
+  background-attachment: fixed;
   color: var(--color-text);
   font-family: var(--font-body);
   font-size: var(--text-body);
@@ -120,6 +136,16 @@ body {
   word-wrap: break-word;
   overflow-wrap: break-word;
   hyphens: auto;
+}
+
+@supports not (background: color-mix(in srgb, #000 50%, transparent)) {
+  body {
+    background-image: radial-gradient(circle, rgba(184, 184, 176, 0.45) var(--dot-size), transparent var(--dot-size));
+  }
+
+  html[data-theme="dark"] body {
+    background-image: radial-gradient(circle, rgba(106, 106, 106, 0.35) var(--dot-size), transparent var(--dot-size));
+  }
 }
 
 img,
@@ -1000,6 +1026,29 @@ html.site-search-open {
 }
 
 /* ── Editorial surfaces (no site-wide top nav; only Search + theme) ─── */
+
+.other-list {
+  list-style: none;
+  padding: 0;
+  margin: 0 0 var(--space-5);
+}
+
+.other-item {
+  padding: var(--space-3) 0;
+  border-bottom: 1px solid var(--color-border);
+  margin: 0;
+}
+
+.other-item__title {
+  font-family: var(--font-display);
+  font-size: var(--text-h3);
+  margin: 0 0 var(--space-1);
+}
+
+.other-item p {
+  margin: 0;
+  color: var(--color-text);
+}
 
 .kicker {
   font-family: var(--font-ui);

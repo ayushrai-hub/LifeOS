@@ -491,6 +491,7 @@ const DOOR_LABELS = {
   work: "Work",
   about: "About",
   contact: "Contact",
+  other: "Other",
 };
 
 function renderHtml(home) {
@@ -653,7 +654,7 @@ function renderHtml(home) {
     })();
   </script>
   <link rel="icon" href="/assets/icons/favicon.svg" type="image/svg+xml">
-  <link rel="stylesheet" href="/styles/site.css?v=20261209q">
+  <link rel="stylesheet" href="/styles/site.css?v=20261209r">
 ${schemaHtml}
   <script defer src="/_vercel/insights/script.js" data-deferred="insights"></script>
 </head>
