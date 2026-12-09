@@ -101,3 +101,7 @@ venv/
 AGENTS.md
 
 .env*
+
+# Local scratch
+.tmp*
+*.tmp.*

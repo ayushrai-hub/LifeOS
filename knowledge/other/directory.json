@@ -222,6 +222,11 @@
           "title": "Privacy",
           "href": "/privacy",
           "description": "How theme preference, analytics, and traffic classification work on this static site."
+        },
+        {
+          "title": "Links",
+          "href": "/links",
+          "description": "External websites, booking, GitHub, products, and checked public profiles, with status notes."
         }
       ]
     }

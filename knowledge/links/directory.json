@@ -1,0 +1,285 @@
+{
+  "id": "links.directory",
+  "title": "Links",
+  "slug": "links",
+  "updated": "2026-12-09",
+  "intro": "Public websites, booking, GitHub, products, and profiles. Status notes follow what has been checked. This page lives under the life site so the repository root stays clean.",
+  "categories": [
+    {
+      "id": "portfolio-websites",
+      "label": "Portfolio and websites",
+      "entries": [
+        {
+          "title": "Main site (AI Engineer × Revenue × GTM)",
+          "href": "https://www.ayushrai.site/",
+          "description": "Primary public site for AI engineering, revenue, and GTM work."
+        },
+        {
+          "title": "GTM engineering page",
+          "href": "https://www.ayushrai.site/gtm",
+          "description": "GTM-focused page on the main site."
+        },
+        {
+          "title": "Projects showcase",
+          "href": "https://project-showcase-ayushr.vercel.app/",
+          "description": "What, why, how, and limits for public projects."
+        },
+        {
+          "title": "Skills portfolio",
+          "href": "https://skills-portfolio-ayushrai.vercel.app/",
+          "description": "Skills tied to public projects."
+        },
+        {
+          "title": "Profiles / links hub",
+          "href": "https://profiles.ayushrai.site/",
+          "description": "Standalone links and profiles page."
+        },
+        {
+          "title": "Projects subdomain",
+          "href": "https://projects.ayushrai.site/",
+          "description": "Projects surface on the ayushrai.site domain."
+        },
+        {
+          "title": "Skills subdomain",
+          "href": "https://skills.ayushrai.site/",
+          "description": "Skills surface on the ayushrai.site domain."
+        },
+        {
+          "title": "Life blog (this site)",
+          "href": "https://life.ayushrai.site/",
+          "description": "Engineering publication and personal knowledge base."
+        },
+        {
+          "title": "Reading and build log (Vercel path)",
+          "href": "https://thelifeofayush.vercel.app/sites/www/",
+          "description": "Loads; prefer the canonical life.ayushrai.site URL when sharing."
+        },
+        {
+          "title": "Netlify copy of main site",
+          "href": "https://ayush-rai-work.netlify.app/",
+          "description": "Looks like a duplicate of the main site. Prefer www.ayushrai.site."
+        },
+        {
+          "title": "Notion portfolio",
+          "href": "https://determined-hyssop-8bb.notion.site/Ayush-s-Portfolio-5d069b2fa8b64d7e8b939a0c9b946e7b",
+          "description": "Public Notion portfolio. Same page as the notion.so link."
+        },
+        {
+          "title": "Notion: GTM",
+          "href": "https://determined-hyssop-8bb.notion.site/GTM-3c7e61c70a528000b9a7d6227bf54757",
+          "description": "Public Notion GTM notes."
+        }
+      ]
+    },
+    {
+      "id": "booking",
+      "label": "Booking",
+      "entries": [
+        {
+          "title": "Cal.com (15 minutes)",
+          "href": "https://cal.com/ayush-rai-02/15min",
+          "description": "Primary booking link for a short call."
+        },
+        {
+          "title": "Topmate",
+          "href": "https://topmate.io/ayush_rai02",
+          "description": "Mentoring, career guidance, and consultations."
+        },
+        {
+          "title": "Calendly",
+          "href": "https://calendly.com/ayushrai0211",
+          "description": "Older alternate scheduler. Prefer Cal.com when possible."
+        }
+      ]
+    },
+    {
+      "id": "github-priority",
+      "label": "GitHub (priority for recruiters)",
+      "entries": [
+        {
+          "title": "GitHub profile",
+          "href": "https://github.com/ayushrai-hub",
+          "description": "Public profile and repositories."
+        },
+        {
+          "title": "REVENUE-INTELLIGENCE-ENGINE",
+          "href": "https://github.com/ayushrai-hub/REVENUE-INTELLIGENCE-ENGINE",
+          "description": "Prototype on synthetic data. Not production-grade."
+        },
+        {
+          "title": "RevenueRoles",
+          "href": "https://github.com/ayushrai-hub/RevenueRoles",
+          "description": "Public repository. Do not claim the product site is live."
+        },
+        {
+          "title": "GTM-Strato (ICP Finder)",
+          "href": "https://github.com/ayushrai-hub/GTM-Strato",
+          "description": "Public prototype. Not verified market research."
+        },
+        {
+          "title": "Loom: GTM-Strato walkthrough",
+          "href": "https://www.loom.com/share/285ed7d8d59f4e27af8e116131dad4d5",
+          "description": "Recorded walkthrough for the GTM-Strato prototype."
+        },
+        {
+          "title": "The Open Framework",
+          "href": "https://github.com/ayushrai-hub/the-open-framework",
+          "description": "Demo build; project postponed."
+        },
+        {
+          "title": "SpiderWeb",
+          "href": "https://github.com/ayushrai-hub/SpiderWeb",
+          "description": "Public repository. Build state not reviewed here."
+        },
+        {
+          "title": "MailU",
+          "href": "https://github.com/ayushrai-hub/MailU",
+          "description": "Public repository."
+        },
+        {
+          "title": "adaptive-rag",
+          "href": "https://github.com/ayushrai-hub/adaptive-rag",
+          "description": "Public repository."
+        },
+        {
+          "title": "AGENYRA",
+          "href": "https://github.com/ayushrai-hub/AGENYRA",
+          "description": "Project postponed."
+        },
+        {
+          "title": "AGENYRA_product",
+          "href": "https://github.com/ayushrai-hub/AGENYRA_product",
+          "description": "Project postponed."
+        },
+        {
+          "title": "LifeOS",
+          "href": "https://github.com/ayushrai-hub/LifeOS",
+          "description": "Source repository for this life site."
+        },
+        {
+          "title": "Shiksha-Mitra",
+          "href": "https://github.com/ayushrai-hub/Shiksha-Mitra",
+          "description": "Public code. Live deploy claimed only when a case study says so."
+        }
+      ]
+    },
+    {
+      "id": "products",
+      "label": "Products and apps",
+      "entries": [
+        {
+          "title": "TheDreamProtocol (Gumroad)",
+          "href": "https://ayushrai5.gumroad.com/l/yjqcyy",
+          "description": "Gumroad listing loads. Confirm it remains intended as public."
+        }
+      ]
+    },
+    {
+      "id": "platforms",
+      "label": "Platforms and profiles (checked)",
+      "entries": [
+        {
+          "title": "Kaggle",
+          "href": "https://www.kaggle.com/ayushrai02",
+          "description": "Public Kaggle profile."
+        },
+        {
+          "title": "Hugging Face",
+          "href": "https://huggingface.co/ayushrai02",
+          "description": "Public Hugging Face profile."
+        },
+        {
+          "title": "Codewars",
+          "href": "https://www.codewars.com/users/ayushrai-hub",
+          "description": "Public Codewars profile."
+        },
+        {
+          "title": "Peerlist",
+          "href": "https://peerlist.io/ayushrai0211",
+          "description": "Public Peerlist profile."
+        },
+        {
+          "title": "Wellfound",
+          "href": "https://wellfound.com/u/ayush-rai-27",
+          "description": "Public Wellfound profile."
+        },
+        {
+          "title": "Behance",
+          "href": "https://www.behance.net/ayushrai17",
+          "description": "Public Behance profile."
+        },
+        {
+          "title": "Product Hunt",
+          "href": "https://www.producthunt.com/@ayush_rai02",
+          "description": "Public Product Hunt profile."
+        },
+        {
+          "title": "Arc",
+          "href": "https://arc.dev/@ayushrai188327",
+          "description": "Public Arc profile."
+        },
+        {
+          "title": "Himalayas",
+          "href": "https://himalayas.app/@ayushrai02",
+          "description": "Public Himalayas profile."
+        },
+        {
+          "title": "Medium",
+          "href": "https://medium.com/@ayushrai0211",
+          "description": "Quiet for now; profile still loads."
+        },
+        {
+          "title": "Substack",
+          "href": "https://substack.com/@ayushrai02",
+          "description": "Public Substack profile."
+        },
+        {
+          "title": "about.me",
+          "href": "https://about.me/ayush_rai02",
+          "description": "Public about.me page."
+        },
+        {
+          "title": "Linktree",
+          "href": "https://linktr.ee/ayush_rai02",
+          "description": "Aggregated public links. Prefer this life site Links page when sharing a curated list."
+        }
+      ]
+    },
+    {
+      "id": "hold-or-blocked",
+      "label": "Hold, blocked, or not listed as live",
+      "entries": [
+        {
+          "title": "Older project showcase (Vercel)",
+          "href": "https://ayushrai-project-showcase.vercel.app/",
+          "description": "Crawler-blocked in the audit. Prefer project-showcase-ayushr.vercel.app."
+        },
+        {
+          "title": "Older profiles (Vercel)",
+          "href": "https://profiles-ayushrai.vercel.app/",
+          "description": "Crawler-blocked in the audit. Prefer profiles.ayushrai.site."
+        },
+        {
+          "title": "AGENYRA product site",
+          "href": "https://agenyra-product.vercel.app/",
+          "description": "Crawler-blocked. Project postponed."
+        },
+        {
+          "title": "PolyNest",
+          "href": "https://poly-nest.vercel.app/",
+          "description": "Crawler-blocked in the audit."
+        },
+        {
+          "title": "ShootYourShot",
+          "href": "https://shootyourshot-gun.vercel.app/",
+          "description": "Crawler-blocked in the audit."
+        },
+        {
+          "title": "revenueroles.in",
+          "href": "https://revenueroles.in/",
+          "description": "HOLD until live. Do not claim a public site until it answers."
+        }
+      ]
+    }
+  ]
+}

@@ -153,6 +153,15 @@ const EXTRA_DOCS = [
     type: "page",
     keywords: ["other", "directory", "index"],
   },
+  {
+    id: "links",
+    path: "/links",
+    title: "Links",
+    description: "Public websites, booking, GitHub, products, and checked profiles.",
+    body: "links profiles github booking portfolios platforms linktree",
+    type: "page",
+    keywords: ["links", "profiles", "github"],
+  },
 ];
 
 function read(rel) {

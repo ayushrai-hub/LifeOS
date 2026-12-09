@@ -52,6 +52,7 @@ const SITES_ROOTS = new Set([
   "skills",
   "articles",
   "other",
+  "links",
 ]);
 
 const SKIP_MARKDOWN =

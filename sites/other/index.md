@@ -56,3 +56,4 @@ HTML page: https://life.ayushrai.site/other
 - [SDK](https://life.ayushrai.site/sdk): Official JavaScript, Python, and Go clients for the public API.
 - [CLI](https://life.ayushrai.site/cli): Official life-ayushrai command-line client for ask, sandbox, and jobs.
 - [Privacy](https://life.ayushrai.site/privacy): How theme preference, analytics, and traffic classification work on this static site.
+- [Links](https://life.ayushrai.site/links): External websites, booking, GitHub, products, and checked public profiles, with status notes.

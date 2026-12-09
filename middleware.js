@@ -51,6 +51,7 @@ const KNOWN_SEGMENTS = new Set([
   "skills",
   "articles",
   "other",
+  "links",
   "site.md",
   "site.json",
   ".well-known",
