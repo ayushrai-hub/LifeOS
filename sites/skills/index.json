@@ -148,6 +148,11 @@
           "application": "HTTP surfaces for [Adaptive RAG](/sites/projects-and-learning/adaptive-rag) and the [GTM-Strato](/sites/projects-and-learning/gtm-strato) prototype."
         },
         {
+          "skill": "Flask",
+          "docs": "https://flask.palletsprojects.com/",
+          "application": "Server-rendered RBAC and booking flows in [Trekking Management Application](/sites/projects-and-learning/trekking-management-app)."
+        },
+        {
           "skill": "Python services",
           "docs": "https://docs.python.org/3/",
           "application": "Local server, CLI pipeline, and Vercel handler in [Massify](/sites/projects-and-learning/massify)."

@@ -309,6 +309,12 @@
       "description": "An early digital public infrastructure concept for civil-society coordination, published as a front-end prototype rather than as live national infrastructure. Active work is postponed."
     },
     {
+      "file": "sites/projects-and-learning/trekking-management-app/index.html",
+      "path": "/sites/projects-and-learning/trekking-management-app",
+      "title": "Trekking Management Application; case study; Ayush Rai",
+      "description": "Flask web app for managing treks, staff, and trekker bookings with role-based access for Admin, Trek Staff, and User."
+    },
+    {
       "file": "sites/reading/index.html",
       "path": "/sites/reading",
       "title": "Reading; Ayush Rai",

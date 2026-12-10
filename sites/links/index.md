@@ -40,6 +40,8 @@ HTML page: https://life.ayushrai.site/links
 | [Loom: GTM-Strato walkthrough](https://www.loom.com/share/285ed7d8d59f4e27af8e116131dad4d5) | https://www.loom.com/share/285ed7d8d59f4e27af8e116131dad4d5 | Recorded walkthrough for the GTM-Strato prototype. |
 | [The Open Framework](https://github.com/ayushrai-hub/the-open-framework) | https://github.com/ayushrai-hub/the-open-framework | Demo build; project postponed. |
 | [SpiderWeb](https://github.com/ayushrai-hub/SpiderWeb) | https://github.com/ayushrai-hub/SpiderWeb | Public repository. Build state not reviewed here. |
+| [Trekking Management Application](https://github.com/ayushrai-hub/treeking-management-app) | https://github.com/ayushrai-hub/treeking-management-app | Flask trek booking app with Admin, Staff, and User roles. Public code; no hosted URL claimed here. |
+| [Loom: Trekking Management walkthrough](https://www.loom.com/share/5570b14ab6564c17bed1018d7d84a198) | https://www.loom.com/share/5570b14ab6564c17bed1018d7d84a198 | Recorded walkthrough for the Trekking Management Application. |
 | [MailU](https://github.com/ayushrai-hub/MailU) | https://github.com/ayushrai-hub/MailU | Public repository. |
 | [adaptive-rag](https://github.com/ayushrai-hub/adaptive-rag) | https://github.com/ayushrai-hub/adaptive-rag | Public repository. |
 | [AGENYRA](https://github.com/ayushrai-hub/AGENYRA) | https://github.com/ayushrai-hub/AGENYRA | Project postponed. |

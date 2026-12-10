@@ -132,6 +132,16 @@
           "description": "Public repository. Build state not reviewed here."
         },
         {
+          "title": "Trekking Management Application",
+          "href": "https://github.com/ayushrai-hub/treeking-management-app",
+          "description": "Flask trek booking app with Admin, Staff, and User roles. Public code; no hosted URL claimed here."
+        },
+        {
+          "title": "Loom: Trekking Management walkthrough",
+          "href": "https://www.loom.com/share/5570b14ab6564c17bed1018d7d84a198",
+          "description": "Recorded walkthrough for the Trekking Management Application."
+        },
+        {
           "title": "MailU",
           "href": "https://github.com/ayushrai-hub/MailU",
           "description": "Public repository."

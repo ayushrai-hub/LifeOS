@@ -6,7 +6,7 @@
   "status": "published",
   "visibility": "public",
   "created": "2026-12-08",
-  "updated": "2026-12-08",
+  "updated": "2026-12-11",
   "author": "person.owner",
   "version": "1.0.0",
   "schema": "knowledge/portfolio/README.md",
@@ -321,6 +321,49 @@
       "related": [
         "mailu",
         "massify"
+      ]
+    },
+    {
+      "id": "trekking-management-app",
+      "kind": "project",
+      "title": "Trekking Management Application",
+      "summary": "Flask web app for managing treks, staff, and trekker bookings with role-based access for Admin, Trek Staff, and User.",
+      "status": "public-code",
+      "date": "2026",
+      "role": "Builder",
+      "loom": {
+        "url": "https://www.loom.com/share/5570b14ab6564c17bed1018d7d84a198",
+        "caption": "Walkthrough: roles, trek CRUD, staff approval, booking, and status gates",
+        "learn": "See Admin, Staff, and User flows, overbooking prevention, and how staff stay gated until approved",
+        "related": "Flask RBAC, booking systems, Jinja2 and Bootstrap"
+      },
+      "problem": "Trek operators need one place for trek inventory, staff assignment, trekker bookings, and role boundaries. Spreadsheets and ad-hoc forms do not enforce slots, status, or who may approve staff.",
+      "built": "A public Flask application with Jinja2 templates and Bootstrap 5. Blueprints cover auth, admin, staff, user, and an optional JSON API. SQLite is created by scripts/init_db.py. Demo staff, users, and treks can be seeded locally. pytest covers the flows against an in-memory database.",
+      "approach": "Keep core flows server-rendered and free of required JavaScript. Enforce RBAC in three roles. Staff cannot use the staff dashboard until an Admin approves them. Booking is gated by trek status and open slots. Trek delete with bookings closes the trek and cancels active bookings instead of hard-deleting history. Chart UI stays optional; aggregates are available as JSON at /api/stats.",
+      "howItWorks": "Admin seeds exist after init. Staff register and wait for Admin approval. Users search Open treks with free slots and book. Staff update slots and status, manage participants, and start or complete treks. Passwords are hashed. Flash messages and responsive Bootstrap handle the UI. Architecture and API notes live in the repository docs.",
+      "contributions": "Application design, Flask blueprints, RBAC, booking rules, SQLite setup and seed scripts, optional REST API, tests, and the public repository.",
+      "learned": "Role gates and status gates matter more than a chart library. Closing a trek with cancelled bookings preserves history better than a hard delete.",
+      "next": "Keep the case study aligned with the repository. No hosted public URL is claimed here.",
+      "stack": [
+        "Python",
+        "Flask",
+        "Jinja2",
+        "Bootstrap",
+        "SQLite"
+      ],
+      "links": [
+        {
+          "label": "GitHub",
+          "href": "https://github.com/ayushrai-hub/treeking-management-app"
+        },
+        {
+          "label": "Loom walkthrough",
+          "href": "https://www.loom.com/share/5570b14ab6564c17bed1018d7d84a198"
+        }
+      ],
+      "related": [
+        "medvoice",
+        "shiksha-mitra"
       ]
     },
     {

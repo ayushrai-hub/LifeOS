@@ -23,6 +23,7 @@ Things people can use, or will be able to.
 Engineering systems with a public repository or write-up.
 
 - [SpiderWeb](https://life.ayushrai.site/sites/projects-and-learning/spiderweb): Turn a LinkedIn data-export ZIP into a searchable map of people, companies, roles, and conversations, with counts taken from the export rather than estimated.
+- [Trekking Management Application](https://life.ayushrai.site/sites/projects-and-learning/trekking-management-app): Flask web app for managing treks, staff, and trekker bookings with role-based access for Admin, Trek Staff, and User.
 - [Adaptive RAG](https://life.ayushrai.site/sites/projects-and-learning/adaptive-rag): Agentic retrieval-augmented generation with LangGraph: query rewriting, relevance grading, web-search fallback, and routing between retrieval, search, and plain reasoning.
 - [MailU](https://life.ayushrai.site/sites/projects-and-learning/mailu): Local email intelligence: Gmail API sync, zero-shot categorization, semantic search, and RAG chat over your own mail on a local model.
 - [OpenAI-RLHF](https://life.ayushrai.site/sites/projects-and-learning/openai-rlhf): An archive of coding-evaluation tasks with a task generator, test runner, and validation tooling. It is not an RLHF trainer.

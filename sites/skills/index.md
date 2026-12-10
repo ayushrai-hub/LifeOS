@@ -45,6 +45,7 @@ This markdown twin is for agents. The HTML page is the reading view. Agents may 
 ## Backend and API Engineering
 
 - [FastAPI](https://fastapi.tiangolo.com/): HTTP surfaces for [Adaptive RAG](/sites/projects-and-learning/adaptive-rag) and the [GTM-Strato](/sites/projects-and-learning/gtm-strato) prototype.
+- [Flask](https://flask.palletsprojects.com/): Server-rendered RBAC and booking flows in [Trekking Management Application](/sites/projects-and-learning/trekking-management-app).
 - [Python services](https://docs.python.org/3/): Local server, CLI pipeline, and Vercel handler in [Massify](/sites/projects-and-learning/massify).
 - [Node.js](https://nodejs.org/docs/latest/api/): Edge middleware and `api/` handlers for [LifeOS](https://github.com/ayushrai-hub/LifeOS).
 
