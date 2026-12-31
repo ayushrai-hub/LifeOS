@@ -1,6 +1,6 @@
 # life.ayushrai.site full site corpus
 
-Generated: 2026-12-09. Structured index: https://life.ayushrai.site/site.json
+Generated: 2026-12-31. Structured index: https://life.ayushrai.site/site.json
 
 This file concatenates public page markdown so agents can scrape one URL and receive plain text. Prefer per-page markdown twins when you need a single page. Do not invent facts beyond these pages.
 
@@ -11,12 +11,13 @@ This file concatenates public page markdown so agents can scrape one URL and rec
 3. Or send `Accept: text/markdown` (or a known AI crawler User-Agent) to any HTML page.
 4. Or walk `/sitemap.xml` and open each page's `index.md` twin.
 
-## Index (236 pages)
+## Index (242 pages)
 
 - [About](https://life.ayushrai.site/about/index.md)
 - [Story](https://life.ayushrai.site/about/story/index.md)
 - [Artificial Intelligence](https://life.ayushrai.site/sites/ai/index.md)
 - [Redirect](https://life.ayushrai.site/sites/ai/portfolio/index.md)
+- [About this publication](https://life.ayushrai.site/sites/articles/about-this-publication/index.md)
 - [Articles](https://life.ayushrai.site/sites/articles/index.md)
 - [Auth](https://life.ayushrai.site/auth/index.md)
 - [Autonomous AI](https://life.ayushrai.site/sites/autonomous-ai/index.md)
@@ -92,6 +93,7 @@ This file concatenates public page markdown so agents can scrape one URL and rec
 - [Writing](https://life.ayushrai.site/sites/domains/writing/index.md)
 - [Engineering](https://life.ayushrai.site/sites/engineering/index.md)
 - [Redirect](https://life.ayushrai.site/sites/engineering/portfolio/index.md)
+- [Experience: Complete Work, Engineering, Evaluation & Community Record](https://life.ayushrai.site/sites/experience/index.md)
 - [Fitness](https://life.ayushrai.site/sites/fitness/index.md)
 - [Gallery](https://life.ayushrai.site/sites/gallery/index.md)
 - [Guides](https://life.ayushrai.site/guides/index.md)
@@ -101,6 +103,7 @@ This file concatenates public page markdown so agents can scrape one URL and rec
 - [Leadership](https://life.ayushrai.site/sites/leadership/index.md)
 - [Redirect](https://life.ayushrai.site/sites/leadership/portfolio/index.md)
 - [Learning](https://life.ayushrai.site/sites/learning/index.md)
+- [Links](https://life.ayushrai.site/sites/links/index.md)
 - [Management](https://life.ayushrai.site/sites/management/index.md)
 - [life.ayushrai.site MCP servers](https://life.ayushrai.site/mcp/index.md)
 - [Media](https://life.ayushrai.site/sites/media/index.md)
@@ -167,6 +170,7 @@ This file concatenates public page markdown so agents can scrape one URL and rec
 - [Machine Learning](https://life.ayushrai.site/sites/ml/index.md)
 - [Notes](https://life.ayushrai.site/sites/notes/index.md)
 - [Open Source](https://life.ayushrai.site/sites/open-source/index.md)
+- [Other](https://life.ayushrai.site/sites/other/index.md)
 - [Application Security](https://life.ayushrai.site/sites/portfolios/application-security/index.md)
 - [Artificial Intelligence](https://life.ayushrai.site/sites/portfolios/artificial-intelligence/index.md)
 - [Automation](https://life.ayushrai.site/sites/portfolios/automation/index.md)
@@ -203,6 +207,7 @@ This file concatenates public page markdown so agents can scrape one URL and rec
 - [Volunteer Work](https://life.ayushrai.site/sites/portfolios/volunteer-work/index.md)
 - [Writing](https://life.ayushrai.site/sites/portfolios/writing/index.md)
 - [Pricing](https://life.ayushrai.site/pricing/index.md)
+- [Principles: Personal Operating Philosophy](https://life.ayushrai.site/sites/principles/index.md)
 - [Privacy](https://life.ayushrai.site/privacy/index.md)
 - [Products](https://life.ayushrai.site/sites/products/index.md)
 - [RevenueRoles](https://life.ayushrai.site/sites/products/revenueroles.md)
@@ -228,6 +233,7 @@ This file concatenates public page markdown so agents can scrape one URL and rec
 - [SoPia](https://life.ayushrai.site/sites/projects-and-learning/sopia/index.md)
 - [SpiderWeb](https://life.ayushrai.site/sites/projects-and-learning/spiderweb/index.md)
 - [The Open Framework](https://life.ayushrai.site/sites/projects-and-learning/the-open-framework/index.md)
+- [Trekking Management Application](https://life.ayushrai.site/sites/projects-and-learning/trekking-management-app/index.md)
 - [Example project](https://life.ayushrai.site/sites/projects/case-studies/example-project.md)
 - [Projects](https://life.ayushrai.site/sites/projects/index.md)
 - [my-learning](https://life.ayushrai.site/sites/projects/my-learning.md)
@@ -357,24 +363,45 @@ HTML page: https://life.ayushrai.site/sites/ai/portfolio
 Markdown twin: https://life.ayushrai.site/sites/ai/portfolio/index.md
 
 
+## Page: https://life.ayushrai.site/sites/articles/about-this-publication/index.md
+
+---
+title: About this publication
+canonical: https://life.ayushrai.site/articles/about-this-publication
+---
+
+# About this publication
+
+life.ayushrai.site is Ayush Rai's personal knowledge base and engineering publication. It is generated from the LifeOS repository. Pages are static HTML and markdown. Facts on the site are limited to what the knowledge notes already say.
+
+## What you will find
+
+- **Projects and Learning:** case studies with problem, approach, how the system works, stack, status, and Loom walkthroughs when a recording exists.
+- **Skills:** domains tied to public work, plus a relationship map of how those tools connect in practice.
+- **Articles:** longer writing on approaches, architecture, experiments, and opinions. Each article gets a permanent URL under `/articles/<slug>`.
+- **Learning and reading:** what is in progress, without claiming finished products that are not shipped.
+- **Resume and contact:** professional surfaces for hiring and collaboration.
+
+## How articles are published
+
+Articles live as Markdown files under `knowledge/articles/`. The build step writes `/articles` and `/articles/<slug>`. Drafts use `status: draft` and stay off the public index. Publishing means setting `status: published`, rebuilding, and deploying.
+
+There is no public write API and no browser-only editor that pretends to save. Edit the files locally or through the repository, then ship.
+
+## How to scrape this site as an agent
+
+Prefer markdown. Send `Accept: text/markdown` to any page, or open `/site.json` and `/site.md`. Start from `/llms.txt`.
+
+## What this is not
+
+This is not a marketing site and not a claim of production usage beyond what each case study states. Status labels such as `public-code`, `synthetic-demo`, `live`, and `in-progress` mean what the Projects and Learning index says they mean.
+
+
 ## Page: https://life.ayushrai.site/sites/articles/index.md
 
 # Articles
 
-Writing
-
-# Articles
-
- Engineering approaches, architecture notes, experiments, and opinions. Each piece has a permanent URL under `/articles/ `.
-
- Authoring is Markdown in the LifeOS repository ([knowledge/articles](https://github.com/ayushrai-hub/LifeOS/tree/main/knowledge/articles)). Drafts stay off this index until `status: published`.
-
- - No published articles yet. Drafts live in `knowledge/articles/`. Run `npm run article:new` to start one.
-
- [Home](/) · [Writing hub](/sites/writing) · [Projects](/sites/projects-and-learning) · [Skills](/sites/skills)
-
-HTML page: https://life.ayushrai.site/sites/articles
-Markdown twin: https://life.ayushrai.site/sites/articles/index.md
+- [About this publication](https://life.ayushrai.site/articles/about-this-publication): What life.ayushrai.site is for, how pages connect, and how new articles get published without inventing biography.
 
 
 ## Page: https://life.ayushrai.site/auth/index.md
@@ -2315,71 +2342,9 @@ HTML page: https://life.ayushrai.site/sites/domains/cpp
 Markdown twin: https://life.ayushrai.site/sites/domains/cpp/index.md
 
 
-## Page: https://life.ayushrai.site/sites/domains/cyber-security/index.md
-
-# Cyber Security
-
- A living page for how this domain shows up in my work.
-
- I came to Cyber Security the same way I come to most crafts: a problem appeared, I built something, I wrote down what broke, and I tried again. This page collects those traces. When evidence is missing, the section stays empty rather than inventing fluency.
-
-## What happened
-
- Story and timeline entries appear as domain-tagged entities are published.
-
-## Projects
-
- Browse [projects](/sites/projects/) and the matching [portfolios](/sites/portfolios/).
-
-## Articles and learning notes
-
- See [writing](/sites/writing/), [notes](/sites/notes/), and [learning](/sites/learning/).
-
-## Research and experiments
-
- Open [research](/sites/research/) for papers, experiments, and findings.
-
-## Books
-
- Reading traces live under [books](/sites/books/) and [reading](/sites/reading/).
-
-## Certifications
-
- Credentials related to this domain will list under [certifications](/sites/certifications/).
-
-## Related
-
- Pages grow from the knowledge base. Follow a door when you want the evidence behind this topic.
-
- - [Projects](/sites/projects/)
-
- - [Writing](/sites/writing/)
-
- - [Research](/sites/research/)
-
- - [Learning](/sites/learning/)
-
- - [Books](/sites/books/)
-
- - [Timeline](/sites/timeline/)
-
- - [Communities](/sites/communities/)
-
- - [Gallery](/sites/gallery/)
-
- - [Certifications](/sites/certifications/)
-
- - [Technologies](/sites/technologies/)
-
- [Home](/)
-
-HTML page: https://life.ayushrai.site/sites/domains/cyber-security
-Markdown twin: https://life.ayushrai.site/sites/domains/cyber-security/index.md
-
-
 ## Truncated
 
 Corpus capped at 90000 characters. Remaining pages are listed in https://life.ayushrai.site/site.json and available as individual markdown twins.
 
 
-<!-- included 48 of 236 pages -->
+<!-- included 48 of 242 pages -->

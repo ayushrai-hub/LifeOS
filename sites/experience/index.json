@@ -1,0 +1,393 @@
+{
+  "id": "career.experience-archive",
+  "type": "experience_archive",
+  "title": "Experience",
+  "subtitle": "Complete Work, Engineering, Evaluation & Community Record",
+  "slug": "experience",
+  "status": "published",
+  "visibility": "public",
+  "author": "person.owner",
+  "version": "1.0.0",
+  "created": "2026-12-31",
+  "updated": "2026-12-31",
+  "intro": "A complete, evidence-based record of every documented work experience, contractual engineering engagement, frontier AI evaluation program, mentoring role, broadcast stint, and early student community role. Every entry sticks strictly to verified records in LifeOS: qualitative impact is stated plainly, no quantitative metrics are invented, and program contributions are kept distinct from full-time employment.",
+  "summary_stats": [
+    {
+      "label": "Primary base",
+      "value": "Bhopal, Madhya Pradesh, India"
+    },
+    {
+      "label": "Core focus",
+      "value": "Production LLM apps, RAG, agents, evaluation, backend APIs"
+    },
+    {
+      "label": "Documented tracks",
+      "value": "8 roles + 1 unified RLHF/evaluation expertise track"
+    },
+    {
+      "label": "Canonical resume",
+      "value": "/resume (HTML + PDF)",
+      "href": "/resume"
+    }
+  ],
+  "tracks": [
+    {
+      "id": "engineering",
+      "label": "Engineering & AI"
+    },
+    {
+      "id": "evaluation",
+      "label": "AI Evaluation Programs"
+    },
+    {
+      "id": "mentoring",
+      "label": "Mentoring & Community"
+    },
+    {
+      "id": "media-campus",
+      "label": "Media & Campus Roles"
+    }
+  ],
+  "experiences": [
+    {
+      "id": "independent-ai-engineer",
+      "entity_id": "resume.canonical",
+      "track": "engineering",
+      "role": "Independent AI Engineer & Builder",
+      "organization": "Independent / LifeOS",
+      "employment_type": "Independent",
+      "period": "Aug 2025 - Present",
+      "start": "2025-08",
+      "end": null,
+      "location": "Bhopal, Madhya Pradesh, India",
+      "summary": "Designing, shipping, and documenting end-to-end AI systems, multi-service products, evaluation workflows, and public developer infrastructure.",
+      "responsibilities": [
+        "Built Adaptive RAG, an agentic retrieval system using LangGraph routing, FastAPI, Qdrant vector search, MongoDB session state, and web-search fallbacks.",
+        "Architected RevenueRoles, a multi-service revenue-role intelligence platform spanning Next.js, TypeScript, Python FastAPI, PostgreSQL/Supabase, and Inngest background pipelines.",
+        "Designed SpiderWeb, a multi-tenant professional relationship intelligence platform with Next.js, Fastify, PostgreSQL, Redis/BullMQ workers, RBAC, and audit logging.",
+        "Built and documented GTM and AI engineering experiments including Massify (The Dream Protocol RevenueOS), GTM-Strato (ICP Finder prototype), Revenue Intelligence Engine (synthetic-data prototype), MailU, and Shiksha-Mitra.",
+        "Built and maintained LifeOS (life.ayushrai.site), a zero-framework personal knowledge base with Markdown content negotiation, OpenAPI spec, MCP servers, and JS/Python/Go client SDKs."
+      ],
+      "impact": [
+        "Shipped inspectable public repositories, live developer surfaces, and structured case studies with explicit caveats and architecture tradeoffs."
+      ],
+      "skills": [
+        "LLM Applications",
+        "RAG",
+        "LangGraph",
+        "AI Agents",
+        "FastAPI",
+        "Next.js",
+        "TypeScript",
+        "PostgreSQL",
+        "Qdrant",
+        "MCP"
+      ],
+      "links": [
+        {
+          "label": "Projects & Learning",
+          "href": "/sites/projects-and-learning"
+        },
+        {
+          "label": "Proof of Work",
+          "href": "/sites/work"
+        }
+      ],
+      "notes": "Listed on the canonical resume (knowledge/career/resume/canonical.json) from Aug 2025 onward."
+    },
+    {
+      "id": "outlier",
+      "entity_id": "experience.outlier-generative-ai-engineer",
+      "track": "engineering",
+      "role": "Generative AI Engineer",
+      "organization": "Outlier",
+      "employment_type": "Contract",
+      "period": "Aug 2025 - Present",
+      "start": "2025-08",
+      "end": null,
+      "location": "Remote",
+      "summary": "Contractual RLHF-focused Generative AI Engineer specializing in high-quality data curation, advanced prompting, code error analysis, and systematic LLM evaluations.",
+      "responsibilities": [
+        "Specialized in RLHF through high-quality data curation, prompt engineering, and systematic model evaluations.",
+        "Analyzed complex coding and STEM problems and refined model-generated outputs for technical accuracy.",
+        "Developed and optimized training datasets for LLMs focusing on code generation, analysis, and validation.",
+        "Designed and implemented advanced prompting strategies for Python and JavaScript reasoning tasks.",
+        "Conducted code reviews, debugging, and structured error analysis of AI-generated solutions.",
+        "Engineered data pipelines and automated workflows to maintain training dataset quality.",
+        "Reviewed annotation quality and contributed to reviewer and data-quality workflows where engagements required it."
+      ],
+      "impact": [
+        "Improved reliability and technical accuracy of evaluated model outputs through structured error analysis and dataset quality assurance (qualitative; no fabricated metrics)."
+      ],
+      "skills": [
+        "RLHF",
+        "Prompt Engineering",
+        "Model Evaluation",
+        "Data Curation",
+        "Python",
+        "JavaScript",
+        "Code Review"
+      ],
+      "links": [
+        {
+          "label": "OpenAI-RLHF project notes",
+          "href": "/sites/projects-and-learning"
+        },
+        {
+          "label": "RLHF & Model Evaluation track",
+          "href": "#rlhf-and-model-evaluation"
+        }
+      ],
+      "notes": "Contractual role documented in knowledge/career/experience/outlier-generative-ai-engineer.md."
+    },
+    {
+      "id": "focdot-technologies",
+      "entity_id": "experience.focdot-software-developer",
+      "track": "engineering",
+      "role": "AI Software Engineer (AI Engineer)",
+      "organization": "FoCDoT Technologies Pvt. Ltd.",
+      "employment_type": "Full-time",
+      "period": "Apr 2024 - Aug 2025",
+      "start": "2024-04",
+      "end": "2025-08",
+      "location": "Bhopal, Madhya Pradesh, India",
+      "summary": "Primary long-term engineering role building production LLM applications, RAG architectures, agentic workflows, evaluation pipelines, and backend APIs.",
+      "responsibilities": [
+        "Built and iterated on production AI-powered applications and automation workflows, owning problem definition, technical design, implementation, testing, deployment, and refinement.",
+        "Designed Retrieval-Augmented Generation (RAG) architectures and AI-assisted decision platforms.",
+        "Built agentic workflows with multi-step orchestration, conditional routing, retrieval, tool/API interaction, state management, fallback paths, and structured outputs.",
+        "Developed LLM evaluation and human-feedback workflows using explicit rubrics, response comparison, error categorization, quality criteria, and prompt iteration.",
+        "Developed backend services using Python, FastAPI, REST APIs, SQL, external API integrations, and structured data processing.",
+        "Performed AI readiness assessments, worked directly with founders and CXOs, led solution architecture, and mentored contributors where engagements required it."
+      ],
+      "impact": [
+        "Delivered multiple production AI systems and improved reliability of AI outputs.",
+        "Contributed to client revenue through end-to-end AI product and strategy engagements.",
+        "Received 'Best Work' recognition twice for high-quality AI solutions and critical milestones (achievement.focdot-best-work-twice)."
+      ],
+      "skills": [
+        "Production LLM Apps",
+        "RAG",
+        "Agentic Workflows",
+        "AI Evaluation",
+        "Python",
+        "FastAPI",
+        "LangChain",
+        "OpenAI API",
+        "Solution Architecture"
+      ],
+      "links": [
+        {
+          "label": "Canonical Resume",
+          "href": "/resume"
+        },
+        {
+          "label": "Skills Index",
+          "href": "/sites/skills"
+        }
+      ],
+      "notes": "Canonical resume (2026-10-05) dates this role Apr 2024 - Aug 2025; earlier LinkedIn import used title Software Developer before canonical positioning as AI Software Engineer / AI Engineer."
+    },
+    {
+      "id": "rlhf-and-model-evaluation",
+      "entity_id": "expertise.rlhf-and-model-evaluation",
+      "track": "evaluation",
+      "role": "RLHF & Frontier Model Evaluation Programs (Unified Expertise Track)",
+      "organization": "Outlier AI, Scale AI, Turing, Snorkel AI, Airdawgs Labs (Program Contexts)",
+      "employment_type": "Evaluation Programs (not separate full-time employment)",
+      "period": "Ongoing Expertise Track",
+      "start": "2024-04",
+      "end": null,
+      "location": "Remote",
+      "summary": "Unified model evaluation, human feedback, and coding-agent benchmarking work across frontier AI evaluation platforms and partner programs.",
+      "responsibilities": [
+        "RLHF, preference ranking, pairwise response comparison, and supervised fine-tuning (SFT) dataset work.",
+        "Code evaluation, STEM reasoning evaluation, failure-mode taxonomy, and systematic error analysis.",
+        "Coding-agent evaluation task authoring and oracle/rubric verification (including Harbor and Terminus task contexts).",
+        "Calibration, annotation standards, quality review, and mentoring contributors on reviewer workflows."
+      ],
+      "impact": [
+        "Built durable expertise in evaluation methodology, human feedback pipelines, dataset quality assurance, and judging AI reliability rigorously."
+      ],
+      "skills": [
+        "RLHF",
+        "SFT",
+        "Preference Ranking",
+        "Pairwise Comparison",
+        "Code Evaluation",
+        "Calibration",
+        "Reviewer Workflows",
+        "Annotation Standards"
+      ],
+      "links": [
+        {
+          "label": "Currently Reading & Agent Eval",
+          "href": "/sites/currently-reading"
+        },
+        {
+          "label": "AI Philosophy",
+          "href": "/principles#no-accuracy-without-harness"
+        }
+      ],
+      "notes": "Documented in knowledge/career/expertise/rlhf-and-model-evaluation.md. Organizations listed are evaluation/feedback program contexts, not separate full-time employer claims."
+    },
+    {
+      "id": "topmate-mentor",
+      "entity_id": "experience.topmate-mentor",
+      "track": "mentoring",
+      "role": "Mentor",
+      "organization": "Topmate (topmate.io)",
+      "employment_type": "Mentoring",
+      "period": "Jan 2026 - Present",
+      "start": "2026-01",
+      "end": null,
+      "location": "Remote",
+      "summary": "Public mentoring surface on topmate.io for 1:1 sessions with students, engineers, and builders.",
+      "responsibilities": [
+        "Conducts 1:1 mentoring conversations through Topmate.",
+        "Shares practical guidance on AI engineering, building projects with real evidence, and navigating early career paths."
+      ],
+      "impact": [
+        "Supports ongoing knowledge sharing and uses mentoring as a forcing function for clear communication."
+      ],
+      "skills": [
+        "Mentoring",
+        "Technical Communication",
+        "Career Guidance"
+      ],
+      "links": [
+        {
+          "label": "Contact & Booking",
+          "href": "/sites/contact"
+        }
+      ],
+      "notes": "Documented in knowledge/career/experience/topmate-mentor.md. Session counts and ratings are intentionally omitted until verified in LifeOS."
+    },
+    {
+      "id": "all-india-radio",
+      "entity_id": "experience.all-india-radio-broadcast-assistant",
+      "track": "media-campus",
+      "role": "Broadcast Assistant",
+      "organization": "All India Radio",
+      "employment_type": "Media / Broadcast",
+      "period": "May 2025 - Sep 2025",
+      "start": "2025-05",
+      "end": "2025-09",
+      "location": "Bhopal, Madhya Pradesh, India",
+      "summary": "Broadcast Assistant stint at All India Radio in Bhopal, alongside parallel interest in public speaking, voice, and storytelling.",
+      "responsibilities": [
+        "Served as Broadcast Assistant at All India Radio, Bhopal (May 2025 - September 2025)."
+      ],
+      "impact": [
+        "Detailed role bullets and program notes are not yet expanded in LifeOS; kept strictly factual with no invented responsibilities."
+      ],
+      "skills": [
+        "Broadcasting",
+        "Communication",
+        "Public Speaking"
+      ],
+      "links": [],
+      "notes": "Documented in knowledge/career/experience/all-india-radio-broadcast-assistant.md from LinkedIn career record."
+    },
+    {
+      "id": "rasor-web-developer",
+      "entity_id": "experience.rasor-web-developer",
+      "track": "media-campus",
+      "role": "Web Developer",
+      "organization": "RaSoR (Ramanujan Society of Research, IIT Madras BS)",
+      "employment_type": "Student Research Society",
+      "period": "Sep 2023 - Feb 2024",
+      "start": "2023-09",
+      "end": "2024-02",
+      "location": "Chennai, Tamil Nadu, India (Remote)",
+      "summary": "Web development contributor for RaSoR, a student research society within the IIT Madras BS degree community.",
+      "responsibilities": [
+        "Worked on HTML and CSS web pages for the society.",
+        "Learned and practiced React.js fundamentals through society web work."
+      ],
+      "impact": [
+        "Built foundational frontend habits in HTML, CSS, and React."
+      ],
+      "skills": [
+        "HTML",
+        "CSS",
+        "React.js"
+      ],
+      "links": [],
+      "notes": "Documented in knowledge/career/experience/rasor-web-developer.md."
+    },
+    {
+      "id": "uipath-student-developer-champion",
+      "entity_id": "experience.uipath-student-developer-champion",
+      "track": "mentoring",
+      "role": "UiPath Student Developer Champion",
+      "organization": "UiPath",
+      "employment_type": "Student Ambassador / Program",
+      "period": "Oct 2022 - Jul 2023",
+      "start": "2022-10",
+      "end": "2023-07",
+      "location": "Bhopal, Madhya Pradesh, India",
+      "summary": "Selected as a UiPath Student Developer Champion in Bhopal, exploring Robotic Process Automation (RPA) and student developer community initiatives.",
+      "responsibilities": [
+        "Represented the UiPath Student Developer Champion program in Bhopal (October 2022 - July 2023)."
+      ],
+      "impact": [
+        "Early exposure to workflow automation (RPA) and developer community leadership. Detailed event metrics are not recorded in source and are not invented."
+      ],
+      "skills": [
+        "RPA",
+        "UiPath",
+        "Automation",
+        "Developer Community"
+      ],
+      "links": [],
+      "notes": "Documented in knowledge/career/experience/uipath-student-developer-champion.md."
+    },
+    {
+      "id": "kanha-house-webops",
+      "entity_id": "experience.kanha-house-webops-member",
+      "track": "media-campus",
+      "role": "WebOps Member",
+      "organization": "Kanha House, IIT Madras",
+      "employment_type": "Student Community",
+      "period": "Sep 2022 - Jul 2023",
+      "start": "2022-09",
+      "end": "2023-07",
+      "location": "Bhopal, Madhya Pradesh, India (Remote)",
+      "summary": "WebOps Member collaborating with the social media and web operations team of Kanha House in the IIT Madras BS community.",
+      "responsibilities": [
+        "Worked with the social media and web operations team of Kanha House."
+      ],
+      "impact": [
+        "Early team collaboration and community operations experience."
+      ],
+      "skills": [
+        "WebOps",
+        "Social Media Operations",
+        "Team Collaboration"
+      ],
+      "links": [],
+      "notes": "Documented in knowledge/career/experience/kanha-house-webops-member.md."
+    }
+  ],
+  "education_context": [
+    {
+      "institution": "Lakshmi Narain College of Technology (LNCT / LNCTS), Bhopal",
+      "credential": "B.Tech in Computer Science and Engineering",
+      "period": "Sep 2020 - Jul 2024",
+      "detail": "Graduated with 8.47 / 10 CGPA."
+    },
+    {
+      "institution": "IIT Madras (BS in Data Science)",
+      "credential": "Explored Data Science program (stepped away)",
+      "period": "2022 - 2024",
+      "detail": "Participated in Kanha House WebOps and RaSoR research society; later chose to step away to focus on engineering and building."
+    },
+    {
+      "institution": "The Takshashila Institution",
+      "credential": "Public Policy Analysis (GCPP44, explored / dropped)",
+      "period": "Sep 2025 - Dec 2025",
+      "detail": "Explored public policy analysis to build institutional and regulatory literacy alongside AI engineering. Public policy notes live at /sites/work/public-policy."
+    }
+  ]
+}

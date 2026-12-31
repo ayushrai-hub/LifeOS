@@ -1,8 +1,8 @@
 {
-  "generated_at": "2026-12-09",
+  "generated_at": "2026-12-31",
   "origin": "https://life.ayushrai.site",
   "version": 1,
-  "page_count": 236,
+  "page_count": 242,
   "how_to_scrape": [
     "Prefer Accept: text/markdown on any HTML URL; middleware returns the markdown twin.",
     "Or fetch each markdown_url listed here.",
@@ -39,10 +39,17 @@
       "path": "sites/ai/portfolio/index.md"
     },
     {
+      "title": "About this publication",
+      "html_url": "https://life.ayushrai.site/sites/articles/about-this-publication",
+      "markdown_url": "https://life.ayushrai.site/sites/articles/about-this-publication/index.md",
+      "chars": 1831,
+      "path": "sites/articles/about-this-publication/index.md"
+    },
+    {
       "title": "Articles",
       "html_url": "https://life.ayushrai.site/sites/articles",
       "markdown_url": "https://life.ayushrai.site/sites/articles/index.md",
-      "chars": 695,
+      "chars": 215,
       "path": "sites/articles/index.md"
     },
     {
@@ -564,6 +571,13 @@
       "path": "sites/engineering/portfolio/index.md"
     },
     {
+      "title": "Experience: Complete Work, Engineering, Evaluation & Community Record",
+      "html_url": "https://life.ayushrai.site/sites/experience",
+      "markdown_url": "https://life.ayushrai.site/sites/experience/index.md",
+      "chars": 11574,
+      "path": "sites/experience/index.md"
+    },
+    {
       "title": "Fitness",
       "html_url": "https://life.ayushrai.site/sites/fitness",
       "markdown_url": "https://life.ayushrai.site/sites/fitness/index.md",
@@ -625,6 +639,13 @@
       "markdown_url": "https://life.ayushrai.site/sites/learning/index.md",
       "chars": 1825,
       "path": "sites/learning/index.md"
+    },
+    {
+      "title": "Links",
+      "html_url": "https://life.ayushrai.site/sites/links",
+      "markdown_url": "https://life.ayushrai.site/sites/links/index.md",
+      "chars": 8237,
+      "path": "sites/links/index.md"
     },
     {
       "title": "Management",
@@ -1089,6 +1110,13 @@
       "path": "sites/open-source/index.md"
     },
     {
+      "title": "Other",
+      "html_url": "https://life.ayushrai.site/sites/other",
+      "markdown_url": "https://life.ayushrai.site/sites/other/index.md",
+      "chars": 7206,
+      "path": "sites/other/index.md"
+    },
+    {
       "title": "Application Security",
       "html_url": "https://life.ayushrai.site/sites/portfolios/application-security",
       "markdown_url": "https://life.ayushrai.site/sites/portfolios/application-security/index.md",
@@ -1341,6 +1369,13 @@
       "path": "sites/pricing/index.md"
     },
     {
+      "title": "Principles: Personal Operating Philosophy",
+      "html_url": "https://life.ayushrai.site/sites/principles",
+      "markdown_url": "https://life.ayushrai.site/sites/principles/index.md",
+      "chars": 69125,
+      "path": "sites/principles/index.md"
+    },
+    {
       "title": "Privacy",
       "html_url": "https://life.ayushrai.site/privacy",
       "markdown_url": "https://life.ayushrai.site/privacy/index.md",
@@ -1414,7 +1449,7 @@
       "title": "Projects & Learning",
       "html_url": "https://life.ayushrai.site/sites/projects-and-learning",
       "markdown_url": "https://life.ayushrai.site/sites/projects-and-learning/index.md",
-      "chars": 6442,
+      "chars": 6677,
       "path": "sites/projects-and-learning/index.md"
     },
     {
@@ -1516,6 +1551,13 @@
       "path": "sites/projects-and-learning/the-open-framework/index.md"
     },
     {
+      "title": "Trekking Management Application",
+      "html_url": "https://life.ayushrai.site/sites/projects-and-learning/trekking-management-app",
+      "markdown_url": "https://life.ayushrai.site/sites/projects-and-learning/trekking-management-app/index.md",
+      "chars": 2489,
+      "path": "sites/projects-and-learning/trekking-management-app/index.md"
+    },
+    {
       "title": "Example project",
       "html_url": "https://life.ayushrai.site/sites/projects/case-studies/example-project",
       "markdown_url": "https://life.ayushrai.site/sites/projects/case-studies/example-project.md",
@@ -1526,7 +1568,7 @@
       "title": "Projects",
       "html_url": "https://life.ayushrai.site/sites/projects",
       "markdown_url": "https://life.ayushrai.site/sites/projects/index.md",
-      "chars": 2123,
+      "chars": 2283,
       "path": "sites/projects/index.md"
     },
     {
@@ -1596,7 +1638,7 @@
       "title": "Skills",
       "html_url": "https://life.ayushrai.site/skills",
       "markdown_url": "https://life.ayushrai.site/skills/index.md",
-      "chars": 10591,
+      "chars": 7591,
       "path": "sites/skills/index.md"
     },
     {

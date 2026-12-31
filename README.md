@@ -1,84 +1,60 @@
-# Personal Knowledge Base (PKB)
+# LifeOS
 
-This repository is a **long-term personal knowledge system**. The website is one optional consumer; not the source of truth.
+Personal knowledge base, static engineering publication, and read-only agent surface for Ayush Rai, served at [life.ayushrai.site](https://life.ayushrai.site/).
 
-## Start here
-
-1. [docs/KNOWLEDGE_SYSTEM.md](docs/KNOWLEDGE_SYSTEM.md)
-2. [docs/FILE_STRUCTURE.md](docs/FILE_STRUCTURE.md)
-3. [docs/ENTITY_MODEL.md](docs/ENTITY_MODEL.md)
-4. [docs/RELATIONSHIP_MODEL.md](docs/RELATIONSHIP_MODEL.md)
-5. [docs/CONTENT_WORKFLOW.md](docs/CONTENT_WORKFLOW.md)
+`knowledge/` is the single source of truth. The website is generated as static HTML, Markdown, and JSON with zero frontend frameworks, plus Vercel middleware and serverless functions.
 
 ## Layout
 
-| Path | Role |
-|------|------|
-| `/knowledge` | Canonical facts, narratives, identity, media, graph |
-| `/docs` | Operating manuals |
-| `/data/imports` | Original spreadsheets/exports (provenance) |
-| `/scripts/knowledge` | Validate + import |
-| `/sites` | Website consumer (presentation only) |
-| `/discovery` | Agent docs served at root URLs via `vercel.json` rewrites (`/auth.md`, `/openapi.json`, `/pricing.md`, ...) |
-| `/api`, `/agent`, `middleware.js` | Serverless endpoints, negotiation, agent mode |
+| Path | Purpose |
+| --- | --- |
+| `knowledge/` | Canonical entities, narratives, principles, articles, books, career, and work data |
+| `sites/` | Generated public HTML, Markdown twins (`index.md`), and JSON twins (`index.json`) |
+| `scripts/` | Build generators, SEO/search indexers, and QA checks |
+| `api/`, `agent/`, `middleware.js` | Vercel serverless endpoints, content negotiation (`Accept: text/markdown`), and agent mode |
+| `discovery/` | Agent discovery docs served at root URLs via `vercel.json` rewrites (`/openapi.json`, `/auth.md`, `/site.json`, `/site.md`) |
+| `packages/` | Client SDKs and CLIs (`life-ayushrai` for JS/Node, `life_ayushrai` for Python, `life-go` for Go) |
+| `docs/` | Architecture and content workflow documentation |
 
-## Principles
+## Local Development
 
-- One fact, one place
-- Reference by entity `id`; never duplicate
-- Evidence over marketing language
-- Uncertain identity data → `/knowledge/review`, never silent delete
-
-## Commands
+Requires Node.js 24 (`engines.node: 24.x`).
 
 ```bash
-npm run validate       # knowledge validation (Node)
-npm run build:site     # generate resumes, portfolios, domains from data/site-catalog.json
-npm run qa             # static QA (em dashes, viewport, catalog coverage); exits 1 on failure
-npm run check:agent    # agent surface checks (negotiation, discovery, jobs, trust pages)
-npm run local            # full local site on http://localhost:3000 (vercel dev: middleware, rewrites, api/)
-npm start              # static-only preview (Python http.server; no rewrites or api/)
-node scripts/build-home.js   # regenerate homepage from knowledge/_system/homepage.yaml
-npm run build:collections    # work index, books, influences from knowledge/{work,books,influences}/*.json
+npm install
+npm run local   # Full preview on http://localhost:3000 via vercel dev (rewrites, middleware, api/)
 ```
 
-Adding work, books, people, essays, and policy case studies: [docs/workflows/ADDING_LIFE_CONTENT.md](docs/workflows/ADDING_LIFE_CONTENT.md).
+`npm start` runs a plain static HTTP server without rewrites, middleware, or `/api` routes.
 
-Browse the homepage at `/` under `npm run local`. Public site: https://life.ayushrai.site/. Developer portal: https://life.ayushrai.site/developers/.
-
-## Agent skills (skills.sh)
+## Build & Verification
 
 ```bash
-npx skills add ayushrai-hub/LifeOS
+npm run build:home         # Regenerate homepage (sites/www/index.html, index.md)
+npm run build:principles   # Regenerate /principles from knowledge/principles/principles.json
+npm run build:articles     # Regenerate /articles from knowledge/articles/*.md
+npm run build:collections  # Regenerate work, portfolio, conferences, skills, autonomous-ai
+npm run build:search       # Rebuild site search index
+npm run build:seo          # Rebuild metadata, sitemap.xml, and search index
+npm run qa                 # Static QA (no em dashes, viewports, catalog coverage)
+npm run check:agent        # Verify negotiation, discovery, MCP, OAuth, and API routes
+npm run check:search       # Verify search index and ranking tests
+npm run validate           # Validate knowledge entities
 ```
 
-See [skills/README.md](skills/README.md).
+## Agent & Developer Surfaces
 
-## SDK / CLI packages
+- **Agent entrypoints:** [llms.txt](llms.txt), [AGENTS.md](AGENTS.md), [Developer Portal](https://life.ayushrai.site/developers), [OpenAPI](https://life.ayushrai.site/openapi.json)
+- **Content negotiation:** Any page returns Markdown with `Accept: text/markdown`, a known AI crawler User-Agent, or `?format=md`.
+- **Skills:** `npx skills add ayushrai-hub/LifeOS` ([skills/README.md](skills/README.md))
 
-- JavaScript: [packages/life-ayushrai](packages/life-ayushrai) (`life-ayushrai` CLI)
-- Python: [packages/life_ayushrai](packages/life_ayushrai)
+## Deployment
 
-Publish with owner registry auth (`npm publish` / `python -m build && twine upload`).
+Deployed on Vercel as a single static + serverless project configured in [vercel.json](vercel.json) (not Vercel Services mode). There is no remote build step that regenerates static pages; run the relevant `npm run build:*` script and commit updated files under `sites/` before pushing.
 
-## Website consumer
+## Editing Rules
 
-The site is a knowledge graph in HTML: no mega-menu, inline blue links, multiple resumes and portfolios, domain pages, certifications, and media entities. Edit `data/site-catalog.json`, then run `npm run build:site`.
-
-## Deploy (Vercel)
-
-- `middleware.js` rewrites `/` → `sites/www/` and 308s `/sites/www` → `/`
-- `vercel.json` maps root agent URLs to files in `discovery/`
-- Content chronology lives in knowledge entities + `knowledge/_system/site-status.yaml`
-
-```bash
-npx vercel
-```
-
-## Identity spreadsheet
-
-Drop the master online-presence file into `data/imports/` and run the import script.
-
-## Filling personal data
-
-Provide biography facts, work dates, certifications, and resume details. Until then, entity sections stay empty on purpose; nothing is invented.
+- Update facts in `knowledge/` first, then regenerate `sites/`.
+- Do not invent metrics, audience sizes, employer impact numbers, or private addresses.
+- Do not use em dashes (U+2014); `npm run qa` fails on them.
+- Keep `knowledge/github/repositories/expert-o/` and secrets uncommitted (enforced by `.gitignore` and `.vercelignore`).

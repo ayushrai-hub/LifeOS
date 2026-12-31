@@ -9,6 +9,18 @@
       "description": "Where Ayush Rai grew up in Seoni, Madhya Pradesh, why his family moved for English-medium education, and the questions he keeps working on."
     },
     {
+      "file": "sites/principles/index.html",
+      "path": "/principles",
+      "title": "Principles; Personal Operating Philosophy; Ayush Rai",
+      "description": "Ayush Rai's living personal philosophy archive: 60 principles across 12 categories, personal operating system, influences, open questions, and honest areas of growth."
+    },
+    {
+      "file": "sites/experience/index.html",
+      "path": "/experience",
+      "title": "Experience; Complete Work Record; Ayush Rai",
+      "description": "Complete, evidence-based record of Ayush Rai's work experiences: Independent AI Engineer, Outlier, FoCDoT Technologies, RLHF/model evaluation programs, Topmate mentoring, All India Radio, RaSoR, UiPath, and Kanha House."
+    },
+    {
       "file": "sites/resume/index.html",
       "path": "/resume",
       "title": "Resume; Ayush Rai",

@@ -83,6 +83,14 @@
       "headers": [{ "key": "Content-Type", "value": "application/json; charset=utf-8" }]
     },
     {
+      "source": "/sites/principles/index.json",
+      "headers": [{ "key": "Content-Type", "value": "application/json; charset=utf-8" }]
+    },
+    {
+      "source": "/sites/experience/index.json",
+      "headers": [{ "key": "Content-Type", "value": "application/json; charset=utf-8" }]
+    },
+    {
       "source": "/assets/(.*)",
       "headers": [
         { "key": "Cache-Control", "value": "public, max-age=31536000, immutable" }
@@ -183,6 +191,12 @@
     { "source": "/links", "destination": "/sites/links" },
     { "source": "/links/", "destination": "/sites/links" },
     { "source": "/links/:path*", "destination": "/sites/links/:path*" },
+    { "source": "/principles", "destination": "/sites/principles" },
+    { "source": "/principles/", "destination": "/sites/principles" },
+    { "source": "/principles/:path*", "destination": "/sites/principles/:path*" },
+    { "source": "/experience", "destination": "/sites/experience" },
+    { "source": "/experience/", "destination": "/sites/experience" },
+    { "source": "/experience/:path*", "destination": "/sites/experience/:path*" },
     { "source": "/about", "destination": "/sites/about" },
     { "source": "/about/", "destination": "/sites/about" },
     { "source": "/about/:path*", "destination": "/sites/about/:path*" },

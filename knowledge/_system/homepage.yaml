@@ -33,6 +33,8 @@ doors_nav:
   - projects-and-learning
   - skills
   - articles
+  - principles
+  - experience
   - work
   - about
   - story
@@ -44,6 +46,8 @@ doors_nav:
 # Root-absolute paths so links work when the homepage is served at / (canonical).
 doors:
   about: "/about"
+  principles: "/principles"
+  experience: "/experience"
   story: "/about/story"
   search: "/sites/search"
   other: "/other"
