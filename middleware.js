@@ -58,7 +58,7 @@ const KNOWN_SEGMENTS = new Set([
 ]);
 
 export const config = {
-  runtime: "edge",
+  runtime: "nodejs",
   matcher: ["/((?!assets/|styles/|scripts/|_vercel/|llms\\.txt$|robots\\.txt$|sitemap\\.xml$).*)"],
 };
 

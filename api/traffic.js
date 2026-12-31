@@ -159,10 +159,14 @@ module.exports = async function traffic(req, res) {
   const storage = await saveSummary(summary);
 
   try {
-    await track("client_class", {
-      client_class: classified.class,
-      family: classified.family,
-    });
+    await track(
+      "client_class",
+      {
+        client_class: classified.class,
+        family: classified.family,
+      },
+      { headers: req.headers }
+    );
   } catch {
     // Analytics may be unavailable in local preview.
   }
